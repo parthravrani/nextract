@@ -1,141 +1,20 @@
 ---
-layout: product-page
-title: "Target Scraper: Products, Prices & Reviews Data Extraction"
-description: "Extract Target product data, prices, reviews, inventory via API. Real-time scraping for USA retail giant. In-store and online data."
-keywords: "Target scraper, Target data extraction, Target product API, Target price tracking, Target inventory, Target reviews scraping"
-category: "E Commerce"
-platform: "Target"
-region: "USA"
-breadcrumbs:
-  - name: "Home"
-    url: "/"
-  - name: "E Commerce"
-    url: "/e-commerce"
-  - name: "Target"
-    url: "/brands/target-scraper"
+layout: "solution"
+title: "Target Price, Promotion & Pickup Data | Nextract"
+description: "Target product prices, sale labels, store pickup status and owned-brand data for US retail pricing and category teams."
+h1: "Target data for US category teams"
+short_name: "Target"
+answer: "Set up scoped, compliant custom feeds of public Target listings, with price, promotion, rating and pickup availability. Owned brands can be tagged, so you can compare them with national brands in the same category."
+fields_title: "What Target data can you get?"
+uses_title: "How teams use Target data"
+watch_title: "What to know about Target data"
+boundary: "member accounts, personal offers or purchase data."
+parent_url: "/e-commerce/"
+parent_name: "E-commerce"
+fields: [{"name": "Product", "detail": "TCIN, title, brand, UPC when shown, category and variants."}, {"name": "Price", "detail": "Regular, sale and clearance price."}, {"name": "Promotion", "detail": "Public offer text, dates and conditions."}, {"name": "Pickup", "detail": "Store pickup and delivery status by location."}, {"name": "Owned brands", "detail": "Target brands tagged from an agreed list."}, {"name": "Ratings", "detail": "Score, count and secondary ratings when displayed."}]
+uses: [{"name": "Owned brand comparison", "detail": "Track the price gap between Target brands and yours."}, {"name": "Seasonal resets", "detail": "See new and clearance items around school and holiday seasons."}, {"name": "Promotion checks", "detail": "Confirm that agreed offers are visible."}, {"name": "Regional availability", "detail": "Compare pickup status across selected stores."}]
+watch: [{"name": "Offers may need membership", "detail": "Public price and member offer are kept separate."}, {"name": "Price can depend on store", "detail": "We record the selected store with each check."}, {"name": "Colour variants differ", "detail": "Clearance may apply to one colour only."}]
+faqs: [{"q": "Can Target prices be tracked by store?", "a": "Yes, where the site shows a price or pickup message for the selected store."}, {"q": "Can you identify Target owned brands?", "a": "Yes. They are tagged from a list agreed with your team."}, {"q": "Are member deals included?", "a": "Only when the terms are public. Personalised offers are not collected."}]
+related: [{"name": "Walmart", "url": "/walmart/"}, {"name": "Home improvement", "url": "/services/home-improvement-scraping/"}]
+sample: "{\n  \"tcin\": \"80000001\",\n  \"title\": \"Cotton Bath Towel\",\n  \"brand\": \"Sample Home\",\n  \"price\": 8.0,\n  \"regular_price\": 10.0,\n  \"currency\": \"USD\",\n  \"store\": \"Minneapolis North\",\n  \"pickup\": \"Ready today\",\n  \"rating\": 4.4\n}"
 ---
-
-## Target Data Scraping Services
-
-Extract comprehensive product data, pricing intelligence, customer reviews, and marketplace information from Target. Access real-time data across all product categories.
-
-## What We Extract from Target
-
-### Product Information
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Pricing Data
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Customer Reviews
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Seller Information
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Inventory & Stock
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-
-## API Endpoints
-
-```
-GET /api/v1/target/product/{id}
-GET /api/v1/target/search?q={query}
-GET /api/v1/target/category/{category_id}
-GET /api/v1/target/reviews/{id}
-GET /api/v1/target/trending
-GET /api/v1/target/best-sellers
-```
-
-## Use Cases
-
-### For E-commerce Businesses
-- **Price Monitoring**: Track competitor pricing strategies
-- **Product Research**: Identify trending products and market gaps
-- **Brand Monitoring**: Track brand presence and unauthorized sellers
-- **Market Intelligence**: Analyze competitive landscape
-
-### For Sellers
-- **Competitive Pricing**: Optimize prices based on market data
-- **Listing Optimization**: Analyze top-performing listings
-- **Review Monitoring**: Track product reviews and ratings
-- **Performance Tracking**: Monitor sales velocity and rankings
-
-## Geographic Coverage
-
-- **Primary Markets**: USA
-- **Coverage**: USA markets, multiple languages supported
-- **Languages**: Multi-language support
-- **Currency**: Local currency pricing
-
-## Technical Specifications
-
-### Data Freshness
-- **Product/Restaurant Data**: Real-time updates
-- **Price Updates**: Every 15-30 minutes
-- **Inventory/Availability**: Every 30 minutes
-- **Reviews**: Hourly updates
-
-### API Performance
-- **Response Time**: <300ms average
-- **Rate Limits**: Up to 100 requests/second
-- **Uptime**: 99.9% SLA
-- **Data Formats**: JSON, CSV, XML
-
-## Code Examples
-
-### Python
-
-<div class="code-block bg-gray-900 text-gray-100 p-6 my-6 overflow-x-auto">
-<pre><code class="language-python">
-import nextract
-
-client = nextract.Client(api_key='your_api_key')
-
-# Get data
-data = client.target.get_product('product_id')
-print(f"Title: {data['title']}")
-print(f"Price: {data['price']}")
-print(f"Rating: {data['rating']}")
-
-# Search
-results = client.target.search(query='search_term')
-for item in results:
-    print(f"{item['title']} - {item['price']}")
-</code></pre>
-</div>
-
-### Node.js
-
-<div class="code-block bg-gray-900 text-gray-100 p-6 my-6 overflow-x-auto">
-<pre><code class="language-javascript">
-const Nextract = require('nextract');
-const client = new Nextract.Client('your_api_key');
-
-// Get data
-const data = await client.target.getProduct('product_id');
-console.log(`Title: ${data.title}`);
-console.log(`Price: ${data.price}`);
-</code></pre>
-</div>
-
-## Data Quality
-
-- **Accuracy**: 99.5%+ data accuracy
-- **Completeness**: All publicly available data captured
-- **Validation**: Automated quality checks
-- **Monitoring**: 24/7 system monitoring
-
-## Compliance
-
-- **Legal**: Fully compliant with local regulations
-- **Privacy**: GDPR and CCPA compliant
-- **Security**: SOC 2 Type II certified
-- **Fair Use**: Respectful crawling with rate limiting
-

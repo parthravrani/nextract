@@ -1,193 +1,81 @@
 ---
 layout: default
-title: "How Teams Use Nextract — Commerce Intelligence in Action"
-description: "See how FMCG brands, D2C sellers, category managers, and analytics teams use Nextract to track prices, stock, and competitor activity across 30+ marketplaces."
-keywords: "nextract case studies, commerce intelligence use cases, ecommerce data examples, price tracking results, FMCG data intelligence, D2C competitor monitoring"
+title: "Example Workflows: How Teams Use Web Data | Nextract"
+description: "Six example workflows for brands, sellers, agencies and data teams, showing what to track, how often and which action to take next."
 permalink: /case-studies/
-og_title: "How Teams Use Nextract"
-og_description: "Real use cases: how FMCG brands, D2C sellers, and analytics teams use Nextract for price tracking, catalogue monitoring, and competitor intelligence."
+flows:
+  - team: "FMCG brand"
+    title: "Catch a stockout before the weekly report"
+    problem: "A key product goes out of stock in a few cities, but national figures still look healthy."
+    track: "Availability and price for priority products at fixed locations."
+    schedule: "Two or three checks a day"
+    action: "Send repeated gaps to the supply team, with the product, city and time."
+    link: "/competitor-stockout-monitoring/"
+  - team: "D2C seller"
+    title: "Reprice only the products that need it"
+    problem: "The team checks competitor prices by hand and still misses important changes."
+    track: "Matched competitor price, offer and stock status."
+    schedule: "Daily, with a weekly review"
+    action: "Review products where the price gap passes your chosen limit."
+    link: "/intelligence/price-intelligence/"
+  - team: "Category manager"
+    title: "Bring search visibility into the review meeting"
+    problem: "Teams discuss search rank using screenshots that cannot be compared."
+    track: "Organic and sponsored position for an agreed keyword list."
+    schedule: "Daily checks, weekly average"
+    action: "Move content or ad effort to terms where share is falling."
+    link: "/share-of-search/"
+  - team: "Restaurant group"
+    title: "Keep menus consistent across outlets"
+    problem: "Dish prices and opening hours differ between apps without approval."
+    track: "Menu, price, options and hours for every outlet."
+    schedule: "Weekly, and after each menu change"
+    action: "Correct wrong sizes, old prices and missing best sellers first."
+    link: "/blog/menu-price-parity-food-delivery/"
+  - team: "Hotel revenue team"
+    title: "Compare the same room on every channel"
+    problem: "A lower public rate appears on another channel, but the terms may be different."
+    track: "Rate, room type, meal plan and cancellation terms by stay date."
+    schedule: "Daily for the next 90 days"
+    action: "Investigate only the gaps where the room and terms truly match."
+    link: "/services/hotel-scraping/"
+  - team: "Data or AI team"
+    title: "Feed a model with clean, dated records"
+    problem: "Mixed formats and duplicates take more time than the model itself."
+    track: "Normalised product records with source, date and category."
+    schedule: "Scheduled refresh with version numbers"
+    action: "Test on a sample, then add the feed to your data pipeline."
+    link: "/ai-data-solutions/"
 ---
-
 {% include sol-styles.html %}
-
 <style>
-.cs-card {
-    border: 1px solid #e4e4e7;
-    border-radius: 14px;
-    overflow: hidden;
-    background: #fff;
-    display: flex;
-    flex-direction: column;
-    transition: box-shadow 0.2s, border-color 0.2s;
-}
-.cs-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.07); border-color: #c4c4ca; }
-.cs-card-body { padding: 1.75rem; flex: 1; }
-.cs-tag {
-    display: inline-flex; align-items: center;
-    font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
-    padding: 0.2rem 0.65rem; border-radius: 999px;
-    background: #f4f4f5; color: #52525b; border: 1px solid #e4e4e7;
-}
-.cs-stats {
-    display: grid; grid-template-columns: 1fr 1fr 1fr;
-    border-top: 1px solid #f0f0f0;
-}
-.cs-stat {
-    padding: 1rem 0.75rem;
-    text-align: center;
-    border-right: 1px solid #f0f0f0;
-}
-.cs-stat:last-child { border-right: none; }
-.cs-stat-num {
-    font-size: 1.6rem; font-weight: 900; letter-spacing: -0.04em;
-    color: #09090b; line-height: 1;
-}
-.cs-stat-word {
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.01em;
-    color: #09090b; line-height: 1.2;
-}
-.cs-stat-lbl {
-    font-size: 10px; font-weight: 600; letter-spacing: 0.06em;
-    text-transform: uppercase; color: #a1a1aa; margin-top: 0.3rem;
-}
-.cs-accent { color: var(--blue); }
+.wf-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:1.5rem; }
+.wf { background:#fff; border:1px solid #e4e4e7; padding:1.75rem; display:flex; flex-direction:column; }
+.wf h2 { font-size:1.2rem; font-weight:900; letter-spacing:-0.02em; line-height:1.3; margin:0.4rem 0 1rem; color:#09090b; }
+.wf dt { font-size:0.8rem; font-weight:800; color:#09090b; margin-top:0.9rem; }
+.wf dd { font-size:0.88rem; line-height:1.65; color:#52525b; margin:0.15rem 0 0; }
+.wf a { margin-top:1.4rem; font-size:0.88rem; font-weight:700; color:#2563eb; }
+@media(max-width:400px){ .wf-grid { grid-template-columns:1fr; } }
 </style>
-
-<!-- HERO -->
-<section style="background:var(--dk);color:#fff;padding:7rem 0 5rem;position:relative;">
-    <div style="background:radial-gradient(ellipse at 70% 20%, rgba(59,130,246,0.18) 0%, transparent 55%),var(--dk);position:absolute;inset:0;"></div>
-    <div class="nx-wrap" style="position:relative;z-index:1;">
-        <div class="nx-label" style="color:#52525b;">Use cases</div>
-        <h1 style="font-size:clamp(2.4rem,5vw,3.8rem);font-weight:900;line-height:1.1;letter-spacing:-0.03em;max-width:720px;margin-bottom:1.25rem;">
-            How teams use<br/>
-            <span class="nx-grad">Nextract in practice.</span>
-        </h1>
-        <p style="font-size:1.05rem;color:#d4d4d8;max-width:580px;line-height:1.8;">
-            From FMCG brands tracking shelf presence to D2C sellers watching competitor pricing — here's how different teams put Nextract's commerce data to work.
-        </p>
-    </div>
+<main>
+<section style="background:radial-gradient(ellipse at 70% 20%,rgba(59,130,246,0.18) 0%,transparent 55%),#09090b;padding:6rem 0 5rem;">
+  <div class="nx-wrap">
+    <h1 style="font-size:clamp(2.3rem,4.8vw,3.7rem);font-weight:900;line-height:1.08;letter-spacing:-0.035em;max-width:46rem;margin-bottom:1.25rem;color:#f4f4f5;">From raw data to <span class="nx-grad">a clear next step.</span></h1>
+    <p style="font-size:1.08rem;color:#d4d4d8;max-width:42rem;line-height:1.75;">These are example workflows, not customer stories. Each one shows a common problem, what to track and what your team can do with the result.</p>
+  </div>
 </section>
-
-<!-- USE CASES -->
-<section style="background:#fafafa;padding:5rem 0;">
-    <div class="nx-wrap">
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem;">
-
-            <!-- Case 1: FMCG brand -->
-            <div class="cs-card">
-                <div class="cs-card-body">
-                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1rem;flex-wrap:wrap;">
-                        <span class="cs-tag">FMCG Brand</span>
-                        <span class="cs-tag">Amazon Digital Shelf</span>
-                    </div>
-                    <h3 style="font-size:1rem;font-weight:800;color:#09090b;line-height:1.35;margin-bottom:0.75rem;">"We found out our hero ASIN was out of stock on Amazon — before our distributor did."</h3>
-                    <p style="font-size:0.845rem;color:#71717a;line-height:1.72;">An FMCG personal care brand uses Nextract's digital shelf monitoring to track availability, Buy Box, and listing health across Amazon and Flipkart daily. Stock alerts are routed directly to the supply chain team's Slack channel — no manual checking.</p>
-                </div>
-                <div class="cs-stats">
-                    <div class="cs-stat"><div class="cs-stat-num cs-accent">3</div><div class="cs-stat-lbl">Platforms</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">Daily</div><div class="cs-stat-lbl">Refresh</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">API</div><div class="cs-stat-lbl">Delivery</div></div>
-                </div>
-            </div>
-
-            <!-- Case 2: D2C brand -->
-            <div class="cs-card">
-                <div class="cs-card-body">
-                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1rem;flex-wrap:wrap;">
-                        <span class="cs-tag">D2C Brand</span>
-                        <span class="cs-tag">Price Intelligence</span>
-                    </div>
-                    <h3 style="font-size:1rem;font-weight:800;color:#09090b;line-height:1.35;margin-bottom:0.75rem;">"We repriced 400 SKUs every Monday morning based on Friday's competitive data."</h3>
-                    <p style="font-size:0.845rem;color:#71717a;line-height:1.72;">A D2C kitchenware brand pulls weekly competitor pricing via the Nextract API and feeds it into their internal pricing tool. Their pricing team reviews and applies changes — without building or maintaining any scraper infrastructure.</p>
-                </div>
-                <div class="cs-stats">
-                    <div class="cs-stat"><div class="cs-stat-num cs-accent">400+</div><div class="cs-stat-lbl">SKUs tracked</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">Weekly</div><div class="cs-stat-lbl">Reports</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">Excel</div><div class="cs-stat-lbl">Delivery</div></div>
-                </div>
-            </div>
-
-            <!-- Case 3: Category manager -->
-            <div class="cs-card">
-                <div class="cs-card-body">
-                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1rem;flex-wrap:wrap;">
-                        <span class="cs-tag">Category Manager</span>
-                        <span class="cs-tag">Amazon · Flipkart</span>
-                    </div>
-                    <h3 style="font-size:1rem;font-weight:800;color:#09090b;line-height:1.35;margin-bottom:0.75rem;">"Share of search finally became a number we could bring into a review meeting."</h3>
-                    <p style="font-size:0.845rem;color:#71717a;line-height:1.72;">A category manager at a FMCG distributor uses Nextract's share-of-search tracking to report brand keyword rankings weekly in leadership reviews. Trend visibility replaced manual screenshot collections.</p>
-                </div>
-                <div class="cs-stats">
-                    <div class="cs-stat"><div class="cs-stat-num cs-accent">2</div><div class="cs-stat-lbl">Platforms</div></div>
-                    <div class="cs-stat"><div class="cs-stat-num cs-accent">60+</div><div class="cs-stat-lbl">Keywords</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">Dashboard</div><div class="cs-stat-lbl">Delivery</div></div>
-                </div>
-            </div>
-
-            <!-- Case 4: Analytics team -->
-            <div class="cs-card">
-                <div class="cs-card-body">
-                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1rem;flex-wrap:wrap;">
-                        <span class="cs-tag">Analytics Team</span>
-                        <span class="cs-tag">Enterprise</span>
-                    </div>
-                    <h3 style="font-size:1rem;font-weight:800;color:#09090b;line-height:1.35;margin-bottom:0.75rem;">"We replaced a 3-person data ops task with a scheduled Nextract feed into our warehouse."</h3>
-                    <p style="font-size:0.845rem;color:#71717a;line-height:1.72;">A data team at a retail analytics firm receives daily structured data directly to their S3 bucket via Nextract's enterprise delivery. Their Looker dashboards refresh automatically — no manual data pulls.</p>
-                </div>
-                <div class="cs-stats">
-                    <div class="cs-stat"><div class="cs-stat-word">S3</div><div class="cs-stat-lbl">Destination</div></div>
-                    <div class="cs-stat"><div class="cs-stat-num cs-accent">8+</div><div class="cs-stat-lbl">Platforms</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">Daily</div><div class="cs-stat-lbl">Refresh</div></div>
-                </div>
-            </div>
-
-            <!-- Case 5: Agency -->
-            <div class="cs-card">
-                <div class="cs-card-body">
-                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1rem;flex-wrap:wrap;">
-                        <span class="cs-tag">Retail Agency</span>
-                        <span class="cs-tag">Multi-brand</span>
-                    </div>
-                    <h3 style="font-size:1rem;font-weight:800;color:#09090b;line-height:1.35;margin-bottom:0.75rem;">"We now include competitive pricing benchmarks in every client report — automatically."</h3>
-                    <p style="font-size:0.845rem;color:#71717a;line-height:1.72;">A retail media agency uses Nextract's API to pull competitor data for 12 brand clients, generating automated Excel reports per client each Monday. One subscription replaces individual scraper projects per client.</p>
-                </div>
-                <div class="cs-stats">
-                    <div class="cs-stat"><div class="cs-stat-num cs-accent">12</div><div class="cs-stat-lbl">Brand clients</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">Weekly</div><div class="cs-stat-lbl">Reports</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">API</div><div class="cs-stat-lbl">Delivery</div></div>
-                </div>
-            </div>
-
-            <!-- Case 6: ML team -->
-            <div class="cs-card">
-                <div class="cs-card-body">
-                    <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1rem;flex-wrap:wrap;">
-                        <span class="cs-tag">AI / ML Team</span>
-                        <span class="cs-tag">Enterprise</span>
-                    </div>
-                    <h3 style="font-size:1rem;font-weight:800;color:#09090b;line-height:1.35;margin-bottom:0.75rem;">"Training a pricing model needs price data — Nextract gave us a structured feed we could actually use."</h3>
-                    <p style="font-size:0.845rem;color:#71717a;line-height:1.72;">An ML team building an internal pricing model uses Nextract's enterprise delivery to receive structured price and product data in JSON Lines format. The consistent schema eliminated all pre-processing work.</p>
-                </div>
-                <div class="cs-stats">
-                    <div class="cs-stat"><div class="cs-stat-word">JSON</div><div class="cs-stat-lbl">Format</div></div>
-                    <div class="cs-stat"><div class="cs-stat-num cs-accent">5+</div><div class="cs-stat-lbl">Platforms</div></div>
-                    <div class="cs-stat"><div class="cs-stat-word">BigQuery</div><div class="cs-stat-lbl">Destination</div></div>
-                </div>
-            </div>
-
-        </div>
+<section style="background:#fafafa;padding:4.5rem 0;">
+  <div class="nx-wrap">
+    <div class="wf-grid">
+      {% for f in page.flows %}<article class="wf"><span style="font-size:0.85rem;font-weight:700;color:#c2410c;">{{ f.team }}</span><h2>{{ f.title }}</h2><dl style="margin:0;flex:1;"><dt>Problem</dt><dd>{{ f.problem }}</dd><dt>What to track</dt><dd>{{ f.track }}</dd><dt>Schedule</dt><dd>{{ f.schedule }}</dd><dt>Next step</dt><dd>{{ f.action }}</dd></dl><a href="{{ f.link | relative_url }}">See the data for this workflow</a></article>{% endfor %}
     </div>
+  </div>
 </section>
-
-<!-- CTA -->
-<section style="background:var(--dk);padding:5rem 0;">
-    <div class="nx-wrap" style="text-align:center;">
-        <div class="nx-label" style="color:#52525b;text-align:center;margin-bottom:0.75rem;">Your use case</div>
-        <h2 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;letter-spacing:-0.03em;color:#f4f4f5;margin-bottom:1rem;">What would you track?</h2>
-        <p style="color:#71717a;font-size:0.95rem;margin-bottom:2rem;max-width:420px;margin-left:auto;margin-right:auto;line-height:1.7;">Start with 5,000 free credits and see what the data looks like for your products.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
-            <a href="https://app.getnextract.com/register" class="btn-dk-primary">Get started <i class="ri-arrow-right-line"></i></a>
-            <a href="{{ '/enterprise/' | relative_url }}" class="btn-dk-ghost">Enterprise options</a>
-        </div>
-    </div>
+<section style="background:#09090b;padding:4.5rem 0;text-align:center;">
+  <div class="nx-wrap">
+    <h2 style="font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;letter-spacing:-0.035em;color:#f4f4f5;margin:0 0 1rem;">Have a different workflow?</h2>
+    <p style="color:#a1a1aa;max-width:34rem;margin:0 auto 2rem;line-height:1.7;">Tell us the decision you need to make. We will suggest the data and send a sample.</p>
+    <a href="{{ '/contact/' | relative_url }}" class="btn-dk-primary">Request a sample <i class="ri-arrow-right-line"></i></a>
+  </div>
 </section>
+</main>

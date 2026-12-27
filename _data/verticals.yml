@@ -1,0 +1,121 @@
+# Drives the footer, the industries hub and llms.txt. Add a vertical or platform here once its page exists.
+- name: "E-commerce"
+  url: /e-commerce/
+  platforms:
+    - {name: "Amazon", url: /amazon/}
+    - {name: "Flipkart", url: /flipkart/}
+    - {name: "Walmart", url: /walmart/}
+    - {name: "eBay", url: /ebay/}
+    - {name: "Etsy", url: /etsy/}
+    - {name: "Target", url: /brands/target-scraper/}
+    - {name: "Meesho", url: /brands/meesho-data/}
+    - {name: "Noon", url: /brands/noon-data/}
+    - {name: "Shopify stores", url: /brands/shopify-scraper/}
+- name: "Quick commerce"
+  url: /quick-commerce/
+  platforms:
+    - {name: "Blinkit", url: /blinkit/}
+    - {name: "Zepto", url: /zepto/}
+    - {name: "Swiggy Instamart", url: /swiggy-instamart/}
+    - {name: "Flipkart Minutes", url: /brands/flipkart-minutes-data/}
+    - {name: "BB Now", url: /brands/bb-now-data/}
+    - {name: "Amazon Fresh", url: /brands/amazon-fresh-data/}
+- name: "Grocery and FMCG"
+  url: /services/grocery-scraping/
+  platforms:
+    - {name: "BigBasket", url: /bigbasket/}
+    - {name: "JioMart", url: /brands/jiomart-data/}
+    - {name: "DMart Ready", url: /brands/dmart-ready-data/}
+    - {name: "Instacart", url: /brands/instacart-scraper/}
+    - {name: "Kroger", url: /brands/kroger-data/}
+    - {name: "Tesco", url: /brands/tesco-data/}
+- name: "Food delivery"
+  url: /services/restaurant-scraping/
+  platforms:
+    - {name: "Zomato", url: /zomato/}
+    - {name: "Swiggy", url: /swiggy/}
+    - {name: "Toing", url: /brands/toing-data/}
+    - {name: "Uber Eats", url: /ubereats/}
+    - {name: "DoorDash", url: /doordash/}
+    - {name: "Deliveroo", url: /brands/deliveroo-data/}
+    - {name: "Grubhub", url: /brands/grubhub-data/}
+    - {name: "Just Eat", url: /brands/just-eat-data/}
+    - {name: "Talabat", url: /brands/talabat-data/}
+- name: "Electronics"
+  url: /services/electronics-scraping/
+  platforms:
+    - {name: "Croma", url: /brands/croma-data/}
+    - {name: "Reliance Digital", url: /brands/reliance-digital-data/}
+    - {name: "Vijay Sales", url: /brands/vijay-sales-data/}
+    - {name: "Best Buy", url: /brands/best-buy-scraper/}
+- name: "Fashion and beauty"
+  url: /services/fashion-beauty-scraping/
+  platforms:
+    - {name: "Myntra", url: /brands/myntra-data/}
+    - {name: "AJIO", url: /brands/ajio-data/}
+    - {name: "Nykaa", url: /brands/nykaa-data/}
+    - {name: "Sephora", url: /brands/sephora-data/}
+    - {name: "ASOS", url: /brands/asos-data/}
+- name: "Pharmacy and health"
+  url: /services/healthcare-scraping/
+  platforms:
+    - {name: "Tata 1mg", url: /brands/tata-1mg-data/}
+    - {name: "PharmEasy", url: /brands/pharmeasy-data/}
+    - {name: "Apollo 24|7", url: /brands/apollo-247-data/}
+    - {name: "Netmeds", url: /brands/netmeds-data/}
+- name: "Hotels"
+  url: /services/hotel-scraping/
+  platforms:
+    - {name: "Booking.com", url: /brands/booking-com-data/}
+    - {name: "Airbnb", url: /brands/airbnb-data/}
+    - {name: "Agoda", url: /brands/agoda-data/}
+    - {name: "Expedia", url: /brands/expedia-data/}
+- name: "Travel and flights"
+  url: /services/travel-scraping/
+  platforms:
+    - {name: "MakeMyTrip", url: /brands/makemytrip-data/}
+    - {name: "Skyscanner", url: /brands/skyscanner-data/}
+    - {name: "Kayak", url: /brands/kayak-data/}
+- name: "Home improvement"
+  url: /services/home-improvement-scraping/
+  platforms:
+    - {name: "Home Depot", url: /brands/home-depot-data/}
+    - {name: "Lowe's", url: /brands/lowes-data/}
+    - {name: "IKEA", url: /brands/ikea-data/}
+- name: "Automotive"
+  url: /services/automotive-scraping/
+  platforms:
+    - {name: "CarDekho", url: /brands/cardekho-data/}
+    - {name: "Cars24", url: /brands/cars24-data/}
+- name: "Car rental"
+  url: /services/car-rental-scraping/
+- name: "Real estate"
+  url: /services/real-estate-scraping/
+- name: "Finance and cards"
+  url: /services/finance-scraping/
+- name: "Insurance"
+  url: /services/insurance-data-scraping/
+- name: "Jobs and hiring"
+  url: /services/jobs-scraping/
+- name: "Companies and locations"
+  url: /services/b2b-directory-scraping/
+- name: "Industrial and MRO"
+  url: /services/industrial-data-scraping/
+- name: "Luxury and resale"
+  url: /services/luxury-resale-scraping/
+- name: "Events and tickets"
+  url: /services/events-ticketing-scraping/
+- name: "Gaming and sports"
+  url: /services/gaming-data-scraping/
+- name: "Streaming and OTT"
+  url: /services/streaming-data-scraping/
+- name: "News and media"
+  url: /services/news-media-scraping/
+- name: "Public conversations"
+  url: /services/social-media-scraping/
+- name: "App stores"
+  url: /services/mobile-app-scraping/
+- name: "Fuel and energy"
+  url: /services/energy-fuel-data-scraping/
+- name: "Public records"
+  url: /services/government-data-scraping/

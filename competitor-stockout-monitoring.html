@@ -1,126 +1,21 @@
 ---
-layout: default
-title: "Competitor Stockout Detection — Know When to Strike"
-description: "Monitor competitor inventory across Amazon, Flipkart, and Walmart. Get alerted within hours when a competitor's SKU goes out of stock — capture the demand."
-keywords: "competitor stockout monitoring, amazon stockout tracking, oos detection, inventory monitoring ecommerce, out of stock alerts, competitor inventory signals"
-og_description: "Know within hours when a competitor goes out of stock. Capture demand during the window that matters."
-twitter_description: "Real-time competitor stockout detection for brands, sellers, and repricers on Amazon, Flipkart, and Walmart."
-canonical_url: "https://nextract.dev/competitor-stockout-monitoring/"
+layout: solution
+title: "Competitor Stockout Monitoring for Online Marketplaces | Nextract"
+description: "See when and where competing products go out of stock, how long the gap lasts, and which of your products could meet the demand."
+permalink: /competitor-stockout-monitoring/
+h1: "Know when a competitor goes out of stock"
+short_name: "Competitor stockouts"
+parent_name: "E-commerce"
+parent_url: "/e-commerce/"
+answer: "Competitor stockout monitoring checks the public availability of rival products on a schedule. It records when each product becomes unavailable, where, and when it returns, so your team can respond while shoppers are looking for an alternative."
+boundary: "private stock counts, seller account data or supplier information."
+fields_title: "What do we track?"
+fields: [{"name": "Availability", "detail": "Available, unavailable or limited at each check."}, {"name": "Gap length", "detail": "First seen out of stock, last seen in stock and total time away."}, {"name": "Location", "detail": "Status by city or pincode where the store shows it."}, {"name": "Delivery promise", "detail": "A longer delivery date can be an early warning."}, {"name": "Seller changes", "detail": "Which sellers still offer the product, and at what price."}, {"name": "Your matching product", "detail": "Your own price and stock beside the rival product."}]
+uses_title: "What can your team do with it?"
+uses: [{"name": "Move ad budget", "detail": "Support your closest product while the rival is unavailable."}, {"name": "Protect your stock", "detail": "Send supply to the areas where demand may shift."}, {"name": "Plan range", "detail": "Find products that rivals often fail to keep in stock."}, {"name": "Brief account teams", "detail": "Take dated evidence into retailer meetings."}]
+watch: [{"name": "One failed check is not a stockout", "detail": "We look for repeated results before calling it a gap."}, {"name": "Variants differ", "detail": "One size may be missing while the product page still looks available."}, {"name": "Delisted is different", "detail": "A removed page may be a range decision, not a supply problem."}]
+faqs: [{"q": "Why track competitor stockouts?", "a": "Shoppers look for an alternative when a rival product is unavailable. An early alert gives you time to check your own stock, ads and price."}, {"q": "Can you tell why a product is out of stock?", "a": "No. We can show when and where it was unavailable, but not the private reason."}, {"q": "How is availability rate calculated?", "a": "Divide the checks where a product was available by all checks. If it was in stock for 54 of 60 checks, availability was 90%."}, {"q": "Should I raise prices when a rival is out of stock?", "a": "Not automatically. Check your own stock, brand policy and local pricing rules first."}]
+platforms: [{"name": "Amazon", "url": "/amazon/"}, {"name": "Flipkart", "url": "/flipkart/"}, {"name": "Walmart", "url": "/walmart/"}]
+related: [{"name": "Dark store availability", "url": "/dark-store-intelligence/"}, {"name": "Price intelligence", "url": "/buy-box-monitoring/"}, {"name": "Share of search", "url": "/share-of-search/"}]
+sample: "{\n  \"competitor_sku\": \"SAMPLE-RIVAL-01\",\n  \"your_sku\": \"SAMPLE-OWN-07\",\n  \"location\": \"Pune\",\n  \"status\": \"out_of_stock\",\n  \"first_seen_out\": \"2026-12-19T08:00:00+05:30\",\n  \"hours_out\": 26,\n  \"your_status\": \"in_stock\"\n}"
 ---
-
-<main>
-    <section class="min-h-[90vh] flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-orange-50">
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/10 blur-[120px] animate-pulse"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange-600/10 blur-[120px] animate-pulse" style="animation-delay: 1s;"></div>
-        </div>
-        <div class="container mx-auto px-6 max-w-7xl relative z-10">
-            <div class="max-w-6xl mx-auto">
-                <div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-gray-200 px-4 py-2 mb-6">
-                    <div class="w-2 h-2 bg-orange-600 animate-pulse"></div>
-                    <span class="text-xs font-semibold text-gray-700">E-commerce Use Case • Competitive Timing</span>
-                </div>
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-6">Stockout Detection</div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-gray-900 mb-8 leading-[1.05] tracking-tight">
-                    When a competitor goes dark,<br/>
-                    <span class="bg-gradient-to-r from-blue-600 to-orange-600 bg-clip-text text-transparent">that's your window.</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl leading-relaxed">
-                    Competitor stockouts are some of the highest-ROI opportunities in e-commerce. The demand is already there — the seller just vanished. We monitor inventory signals across marketplaces and alert you within hours so you can actually capture it.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
-                    <a href="https://app.getnextract.com/register" class="px-10 py-5 bg-gray-900 text-white font-bold text-lg hover:bg-blue-600 transition-all">Get started</a>
-                    <a href="/enterprise/" class="px-10 py-5 border-2 border-gray-900 text-gray-900 font-bold text-lg hover:bg-gray-900 hover:text-white transition-all">Enterprise solutions →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Signals -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Inventory Signals</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">More than "out of stock"</h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Marketplaces rarely say "OOS" outright. We read the signals that actually indicate low or zero inventory.</p>
-            </div>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                <div class="p-10 bg-gray-50 border border-gray-200 hover:border-blue-600 transition-all">
-                    <div class="w-14 h-14 rounded-full bg-blue-50 flex items-center justify-center mb-6"><i class="ri-forbid-line text-blue-600 text-2xl"></i></div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Unavailable / OOS flags</h3>
-                    <p class="text-gray-600 leading-relaxed">Direct platform indicators — with context on whether it's temporary or permanent delisting.</p>
-                </div>
-                <div class="p-10 bg-gray-50 border border-gray-200 hover:border-blue-600 transition-all">
-                    <div class="w-14 h-14 rounded-full bg-blue-50 flex items-center justify-center mb-6"><i class="ri-truck-line text-blue-600 text-2xl"></i></div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Delivery delay spikes</h3>
-                    <p class="text-gray-600 leading-relaxed">Sudden shifts from same-day to 7+ days are almost always an inventory problem.</p>
-                </div>
-                <div class="p-10 bg-gray-50 border border-gray-200 hover:border-orange-600 transition-all">
-                    <div class="w-14 h-14 rounded-full bg-orange-50 flex items-center justify-center mb-6"><i class="ri-subtract-line text-orange-600 text-2xl"></i></div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Quantity caps</h3>
-                    <p class="text-gray-600 leading-relaxed">Amazon's "max 2 per order" trick — the classic signal of constrained stock at the seller.</p>
-                </div>
-                <div class="p-10 bg-gray-50 border border-gray-200 hover:border-blue-600 transition-all">
-                    <div class="w-14 h-14 rounded-full bg-blue-50 flex items-center justify-center mb-6"><i class="ri-swap-box-line text-blue-600 text-2xl"></i></div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Seller rotation</h3>
-                    <p class="text-gray-600 leading-relaxed">When the main seller disappears and an FBM seller quietly inherits the listing, something's off.</p>
-                </div>
-                <div class="p-10 bg-gray-50 border border-gray-200 hover:border-orange-600 transition-all">
-                    <div class="w-14 h-14 rounded-full bg-orange-50 flex items-center justify-center mb-6"><i class="ri-price-tag-2-line text-orange-600 text-2xl"></i></div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Price surges</h3>
-                    <p class="text-gray-600 leading-relaxed">A 40% overnight price jump is often a stockout signal from the algorithm, not a real pricing decision.</p>
-                </div>
-                <div class="p-10 bg-gray-50 border border-gray-200 hover:border-blue-600 transition-all">
-                    <div class="w-14 h-14 rounded-full bg-blue-50 flex items-center justify-center mb-6"><i class="ri-map-pin-time-line text-blue-600 text-2xl"></i></div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Location coverage drops</h3>
-                    <p class="text-gray-600 leading-relaxed">A SKU available in 10 pin codes yesterday and 2 today? That's a distribution hole to fill.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Who -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Who This Is For</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Where it matters</h2>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <div class="p-10 border-l-4 border-blue-600 bg-white"><h3 class="text-xl font-bold text-gray-900 mb-3">Brand sales teams</h3><p class="text-gray-600">Push to ecom accounts when the competitor goes out of stock — the demand is sitting right there.</p></div>
-                <div class="p-10 border-l-4 border-orange-600 bg-white"><h3 class="text-xl font-bold text-gray-900 mb-3">3P sellers & agencies</h3><p class="text-gray-600">Feed your repricer and ad stack with timely OOS signals to lean in on visibility and bid.</p></div>
-                <div class="p-10 border-l-4 border-blue-600 bg-white"><h3 class="text-xl font-bold text-gray-900 mb-3">Category managers</h3><p class="text-gray-600">Time assortment, promotions, and inventory pushes around competitor gaps.</p></div>
-                <div class="p-10 border-l-4 border-orange-600 bg-white"><h3 class="text-xl font-bold text-gray-900 mb-3">Supply chain analysts</h3><p class="text-gray-600">Read your competitors' distribution health from the outside to stress-test your own.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Related -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-12 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Related</div>
-                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6 leading-tight">Go deeper</h2>
-            </div>
-            <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-                <a href="/buy-box-monitoring/" class="p-8 bg-gray-50 border border-gray-200 hover:border-blue-600 transition-all block">
-                    <div class="text-xs font-bold text-blue-600 uppercase mb-2">Use Case</div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">Buy Box Monitoring</h3>
-                    <p class="text-sm text-gray-600">Tie stockouts to Buy Box shifts.</p>
-                </a>
-                <a href="/share-of-search/" class="p-8 bg-gray-50 border border-gray-200 hover:border-orange-600 transition-all block">
-                    <div class="text-xs font-bold text-orange-600 uppercase mb-2">Use Case</div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">Share of Search</h3>
-                    <p class="text-sm text-gray-600">See who ranks when a competitor goes out of stock.</p>
-                </a>
-                <a href="/catalogue-monitoring/" class="p-8 bg-gray-50 border border-gray-200 hover:border-blue-600 transition-all block">
-                    <div class="text-xs font-bold text-blue-600 uppercase mb-2">Use Case</div>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">Catalogue Monitoring</h3>
-                    <p class="text-sm text-gray-600">Keep listings accurate end to end.</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    {% include contact-section.html %}
-</main>

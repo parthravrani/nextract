@@ -1,97 +1,20 @@
 ---
-layout: default
-title: "Uber Eats Menu, Pricing & Restaurant Data"
-description: "Extract Uber Eats restaurant listings, menus, pricing, delivery zones, and customer ratings across global markets."
-keywords: "uber eats scraper, uber eats data, uber eats menu data, uber eats restaurant data, uber eats data extraction"
-og_description: "Extract Uber Eats restaurant listings, menus, pricing, delivery zones. Custom scraping across global markets."
-twitter_description: "Extract Uber Eats restaurant listings, menus, pricing. Custom scraping for global food delivery intelligence."
-canonical_url: "https://nextract.dev/ubereats/"
+layout: "solution"
+title: "Uber Eats Menu & Restaurant Data | Nextract"
+description: "Uber Eats menus, prices, promotions and delivery estimates across cities and countries, in one consistent format for restaurant teams."
+h1: "Uber Eats data across cities and countries"
+short_name: "Uber Eats"
+answer: "Track publicly visible Uber Eats restaurant and menu data through custom feeds for the cities you select. Currencies, menu categories and item names are standardised, which helps international chains compare markets."
+fields_title: "What Uber Eats data can you get?"
+uses_title: "How teams use Uber Eats data"
+watch_title: "What to know about Uber Eats data"
+boundary: "customer accounts, order data, courier information or merchant dashboards."
+parent_url: "/services/restaurant-scraping/"
+parent_name: "Food delivery"
+fields: [{"name": "Restaurant", "detail": "Name, address, cuisine, price level and opening hours."}, {"name": "Menu items", "detail": "Category, name, description, price and options."}, {"name": "Promotions", "detail": "Buy one get one, spend-and-save and delivery offers."}, {"name": "Delivery details", "detail": "Fee and time estimate visible for an address."}, {"name": "Rating", "detail": "Average score and rating volume."}, {"name": "Market fields", "detail": "Country, city, currency and menu language."}]
+uses: [{"name": "International pricing", "detail": "Compare a menu across countries in local and converted currency."}, {"name": "Promotion review", "detail": "See which offer formats each market prefers."}, {"name": "Virtual brand mapping", "detail": "Find several brands listed at one kitchen address."}, {"name": "Expansion research", "detail": "Compare cuisine choice and price between cities."}]
+watch: [{"name": "Markets use different labels", "detail": "Offers and fee names are mapped to common fields."}, {"name": "Translations can blur items", "detail": "We keep the original name beside any translated version."}, {"name": "Shared addresses need checking", "detail": "Two brands at one address may be a food court, not a virtual kitchen."}]
+faqs: [{"q": "Can you collect data from several countries?", "a": "Yes, after checking each market. The same fields are used, with local currency and language retained."}, {"q": "Can virtual restaurants be identified?", "a": "We can flag brands that share an address. Your team should confirm before treating them as one kitchen."}, {"q": "Can menus be translated?", "a": "Yes. Machine translation can be added while keeping the original text."}]
+related: [{"name": "DoorDash", "url": "/doordash/"}, {"name": "Deliveroo", "url": "/brands/deliveroo-data/"}]
+sample: "{\n  \"restaurant\": \"Sample Noodle Bar\",\n  \"city\": \"London\",\n  \"country\": \"GB\",\n  \"item\": \"Chicken Ramen\",\n  \"price\": 12.5,\n  \"currency\": \"GBP\",\n  \"promotion\": \"Spend 20, save 5\",\n  \"eta_min\": 25,\n  \"rating\": 4.6,\n  \"language\": \"en\"\n}"
 ---
-
-<main>
-    <!-- Hero -->
-    <section class="min-h-[90vh] flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-green-50 via-white to-orange-50">
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-green-600/10 blur-[120px] animate-pulse"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange-600/10 blur-[120px] animate-pulse" style="animation-delay: 1s;"></div>
-        </div>
-        <div class="container mx-auto px-6 max-w-7xl relative z-10">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-sm font-bold text-green-600 uppercase tracking-widest mb-6">Uber Eats Data</div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-gray-900 mb-8 leading-[1.05] tracking-tight">
-                    Uber Eats Menu, Pricing<br/>
-                    <span class="bg-gradient-to-r from-green-600 to-orange-600 bg-clip-text text-transparent">& Restaurant Data</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl leading-relaxed">
-                    Extract restaurant listings, menus, pricing, delivery zones, and customer ratings across global markets.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
-                    <a href="https://app.getnextract.com/register" class="px-10 py-5 bg-gray-900 text-white font-bold text-lg hover:bg-blue-600 transition-all">Get started</a>
-                    <a href="/enterprise/" class="px-10 py-5 border-2 border-gray-900 text-gray-900 font-bold text-lg hover:bg-gray-900 hover:text-white transition-all">Enterprise solutions →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- What Data We Extract -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-green-600 uppercase tracking-widest mb-4">What you get</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Uber Eats Data Fields</h2>
-            </div>
-            <div class="max-w-4xl mx-auto">
-                <p class="text-xl text-gray-600 mb-8">Restaurant data, menu items, prices, delivery fees, ratings, delivery coverage, promotional offers, service availability — for global food delivery market research and restaurant onboarding intelligence.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Use Cases -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Use Cases</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">How Teams Use Uber Eats Data</h2>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Global Food Delivery Market Research</h3><p class="text-gray-600">Compare markets across countries.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Restaurant Onboarding Intelligence</h3><p class="text-gray-600">Understand restaurant landscape before launch.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Pricing Benchmarks</h3><p class="text-gray-600">Compare menu and delivery pricing.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Multi-Market Delivery Zone Analysis</h3><p class="text-gray-600">Map coverage across regions.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Get Started -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Get started</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Up and running in minutes</h2>
-            </div>
-            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-                <div><div class="text-6xl font-black text-gray-200 mb-6">01</div><h3 class="text-xl font-bold text-gray-900 mb-3">Create an account</h3><p class="text-gray-600">Create an account and buy a prepaid pack. Leftover tokens expire at cycle end.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">02</div><h3 class="text-xl font-bold text-gray-900 mb-3">Add your products</h3><p class="text-gray-600">Drop in ASINs, keywords, or categories you want to track.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">03</div><h3 class="text-xl font-bold text-gray-900 mb-3">Pick your delivery</h3><p class="text-gray-600">API, Dashboard, or scheduled Excel — your choice.</p></div>
-                <div><div class="text-6xl font-black text-blue-600 mb-6">04</div><h3 class="text-xl font-bold text-gray-900 mb-3">Data on autopilot</h3><p class="text-gray-600">Fresh data lands on your schedule, every time.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Nextract -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-green-600 uppercase tracking-widest mb-4">Why Nextract</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Built for Uber Eats</h2>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-green-50 flex items-center justify-center"><i class="ri-global-line text-green-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Global Coverage</h3><p class="text-gray-600">US, UK, Australia, India, and more.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center"><i class="ri-database-2-line text-blue-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Structured Output</h3><p class="text-gray-600">JSON, CSV, or your format.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-green-50 flex items-center justify-center"><i class="ri-restaurant-line text-green-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Restaurant & Menu Data</h3><p class="text-gray-600">Full menus, pricing, ratings.</p></div></div>
-            </div>
-        </div>
-    </section>
-
-    {% include contact-section.html %}
-</main>

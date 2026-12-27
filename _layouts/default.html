@@ -22,9 +22,6 @@
     <meta name="author" content="{{ site.title }}">
     {% assign nx_unlisted = false %}
     {% if page.noindex or page.hidden %}{% assign nx_unlisted = true %}{% endif %}
-    {% assign nx_url = page.url | downcase %}
-    {% assign nx_needles = "quick-commerce,blinkit,zepto,instamart,bigbasket,food-delivery,swiggy,zomato,doordash,ubereats,uber-eats,dark-store,ghost-kitchen,jiomart,delivery-eta,delivery-zone,menu-sentiment,restaurant-search,restaurant-delivery,grocery-assortment,deliveroo,instacart" | split: "," %}
-    {% for n in nx_needles %}{% if nx_url contains n %}{% assign nx_unlisted = true %}{% endif %}{% endfor %}
     {% if nx_unlisted %}
     <meta name="robots" content="noindex, nofollow">
     <meta name="googlebot" content="noindex, nofollow">
@@ -86,7 +83,7 @@
       "legalName": "Nextract",
       "url": "https://nextract.dev",
       "logo": "https://nextract.dev/assets/images/logo.png",
-      "description": "Nextract is a commerce intelligence platform. Track prices, stock, Buy Box, rankings, and competitor activity across Amazon and major e-commerce marketplaces — via dashboard, API, or Excel.",
+      "description": "Nextract provides self-serve e-commerce data by dashboard, API or Excel, and custom web data projects for industries such as food delivery, travel, real estate, finance and automotive.",
       "email": "hello@nextract.dev",
       "telephone": "{{ site.phone_sales }}",
       "address": {
@@ -160,9 +157,7 @@
       "about": {
         "@type": "Organization",
         "name": "{{ site.title }}"
-      },
-      "datePublished": "{{ site.time | date: '%Y-%m-%d' }}",
-      "dateModified": "{{ site.time | date: '%Y-%m-%d' }}"
+      }
     }
     </script>
     
@@ -210,63 +205,6 @@
       "provider": {
         "@type": "Organization",
         "name": "{{ site.title }}"
-      },
-      "areaServed": "Worldwide",
-      "description": "{{ page.description }}"
-    }
-    </script>
-    {% endif %}
-    
-    {% if page.url == '/e-commerce/' %}
-    <!-- Service Schema for E-commerce Solution Page -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "serviceType": "E-commerce Data Extraction & Scraping API",
-      "name": "E-commerce Data Solutions | Amazon, Flipkart, Walmart Scraping API",
-      "provider": {
-        "@type": "Organization",
-        "name": "{{ site.title }}",
-        "url": "{{ site.canonical_url }}"
-      },
-      "areaServed": "Worldwide",
-      "description": "{{ page.description }}"
-    }
-    </script>
-    {% endif %}
-    
-    {% if page.url == '/quick-commerce/' %}
-    <!-- Service Schema for Quick Commerce Solution Page -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "serviceType": "Quick Commerce Data Extraction & Scraping API",
-      "name": "Quick Commerce Data Solutions | Blinkit, Zepto, Amazon Fresh Scraping API",
-      "provider": {
-        "@type": "Organization",
-        "name": "{{ site.title }}",
-        "url": "{{ site.canonical_url }}"
-      },
-      "areaServed": "Worldwide",
-      "description": "{{ page.description }}"
-    }
-    </script>
-    {% endif %}
-    
-    {% if page.url == '/food-delivery/' %}
-    <!-- Service Schema for Food Delivery Solution Page -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "serviceType": "Food Delivery Data Extraction & Scraping API",
-      "name": "Food Delivery Data Solutions | Zomato, Swiggy, DoorDash Scraping API",
-      "provider": {
-        "@type": "Organization",
-        "name": "{{ site.title }}",
-        "url": "{{ site.canonical_url }}"
       },
       "areaServed": "Worldwide",
       "description": "{{ page.description }}"
@@ -426,60 +364,9 @@
     </script>
     {% endunless %}
     
-    {% if page.url == '/faq/' %}
-    <!-- FAQPage Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is Nextract's web scraping API?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nextract provides enterprise-grade web scraping and custom data extraction services. We build custom APIs and datasets for your needs — no pre-built or ready-made products; every solution is designed and delivered for your use case."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does Nextract ensure data quality?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nextract uses advanced scraping technology with automatic retry mechanisms, proxy rotation, and data validation to ensure high accuracy and reliability."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Nextract compliant with data protection regulations?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We're committed to security and compliance. We're working towards GDPR compliance and other certifications. We follow data protection best practices and respect website terms of service."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What platforms does Nextract support?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nextract supports Amazon, Flipkart, Walmart, eBay, Etsy, Croma, and other major e-commerce marketplaces — plus custom extraction for enterprise."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How quickly can I get started with Nextract?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We deliver custom solutions typically within 2-4 weeks. Request a consultation or sample data to get started; we'll scope your requirements and build the right data pipeline for you."
-          }
-        }
-      ]
-    }
-    </script>
-    {% endif %}
 
     <!-- Tailwind CSS (Compiled) -->
-    <link rel="stylesheet" href="{{ '/assets/css/tailwind.min.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/tailwind.min.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
     
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -1126,6 +1013,12 @@
     </style>
 
     {% seo title=false %}
+    <style>
+    @media (max-width: 760px) {
+        section [style*="grid-template-columns:1fr 1fr"],
+        section [style*="grid-template-columns:repeat(3,1fr)"] { grid-template-columns: minmax(0,1fr) !important; }
+    }
+    </style>
 </head>
 <body class="antialiased">
     {% if site.show_offers and page.minimal != true %}
@@ -1170,12 +1063,13 @@
     {% include mobile-menu.html %}
     {% endunless %}
     
-    {% if page.layout == 'product-page' %}
+    {% if page.layout == 'product-page' or page.layout == 'solution' %}
         {{ content }}
     {% elsif page.collection == 'intelligence' or page.collection == 'services' or page.collection == 'scrapers' or page.collection == 'apis' or page.collection == 'datasets' %}
         {% include product-page.html %}
     {% else %}
         {{ content }}
+    {% if page.faqs and page.layout == 'default' %}{% include page-extra.html faqs=page.faqs %}{% endif %}
     {% endif %}
 
     {% unless page.minimal %}
@@ -1208,7 +1102,7 @@
             <div class="p-8 md:p-12">
                 <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Get In Touch</div>
                 <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">Contact Us</h2>
-                <p class="text-gray-600 mb-8">Have questions? We're here to help. Fill out the form below and we'll get back to you within 2 hours.</p>
+                <p class="text-gray-600 mb-8">Have questions? We're here to help. Fill out the form below and we'll get back to you within one business day.</p>
                 
                 <form action="https://formspree.io/f/xwpreeld" method="POST" class="space-y-6" id="contact-form-modal">
                     <div>
@@ -1228,7 +1122,7 @@
                             <select id="modal-interest" name="interest" required class="w-full px-4 py-4 border border-gray-200 focus:outline-none focus:border-blue-600 transition-all text-gray-900">
                             <option value="">Select an option</option>
                             <option value="api">Self-Service API</option>
-                            <option value="custom">Custom Scraping Solutions</option>
+                            <option value="custom">Custom Solutions</option>
                             <option value="managed">Managed Services</option>
                             <option value="ai-training-data">AI Training Data</option>
                             <option value="amazon-data">Amazon Data</option>
@@ -1253,7 +1147,7 @@
                             Download Pitch Deck
                         </a>
                     </div>
-                    <p class="text-xs text-gray-600 text-center">We'll respond within 2 hours</p>
+                    <p class="text-xs text-gray-600 text-center">We'll respond within one business day. We use your details to reply. See the <a href="{{ '/privacy/' | relative_url }}" class="text-blue-600 font-semibold">Privacy Policy</a>.</p>
                 </form>
             </div>
         </div>
@@ -1261,7 +1155,7 @@
     {% endunless %}
     
     {% unless page.minimal %}
-    <script src="{{ '/assets/js/script.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/script.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
     {% endunless %}
 </body>
 </html>

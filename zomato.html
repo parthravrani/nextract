@@ -1,97 +1,20 @@
 ---
-layout: default
-title: "Zomato Restaurant, Menu & Delivery Data"
-description: "Extract Zomato restaurant listings, menus, pricing, ratings, reviews, and delivery zone data. Track data across food delivery market intelligence."
-keywords: "zomato scraper, zomato data, zomato restaurant data, zomato menu data, zomato data extraction"
-og_description: "Extract Zomato restaurant listings, menus, pricing, ratings, reviews. Track data across food delivery market intelligence."
-twitter_description: "Extract Zomato restaurant listings, menus, pricing. Custom scraping for food delivery intelligence."
-canonical_url: "https://nextract.dev/zomato/"
+layout: "solution"
+title: "Zomato Restaurant, Menu & Rating Data | Nextract"
+description: "Zomato menus, dish prices, dining and delivery ratings, offers and outlet details by city, structured for restaurant and food brands."
+h1: "Zomato data for delivery and dining decisions"
+short_name: "Zomato"
+answer: "Track publicly visible Zomato data through custom feeds on restaurants, menus, prices, offers and ratings. Delivery and dining ratings are stored separately, since an outlet can do well in one and poorly in the other."
+fields_title: "What Zomato data can you get?"
+uses_title: "How teams use Zomato data"
+watch_title: "What to know about Zomato data"
+boundary: "reviewer profiles, diner contact details, bookings or restaurant partner accounts."
+parent_url: "/services/restaurant-scraping/"
+parent_name: "Food delivery"
+fields: [{"name": "Restaurant", "detail": "Name, locality, cuisines, cost for two, hours and features."}, {"name": "Two ratings", "detail": "Delivery and dining scores with their own counts."}, {"name": "Menu prices", "detail": "Dish, category, price, dietary label and add-ons."}, {"name": "Offers", "detail": "Delivery promotions and visible dining offers."}, {"name": "Service status", "detail": "Open, closed or temporarily unavailable."}, {"name": "Collections", "detail": "Public lists in which a restaurant appears."}]
+uses: [{"name": "Rating diagnosis", "detail": "See whether a problem is in the kitchen, delivery or dining room."}, {"name": "Locality research", "detail": "Compare cuisine mix and price before opening an outlet."}, {"name": "Menu engineering", "detail": "Study portion, combo and add-on pricing at similar restaurants."}, {"name": "Brand consistency", "detail": "Check that every outlet shows the correct menu and hours."}]
+watch: [{"name": "Two scores can disagree", "detail": "Blending delivery and dining ratings hides the cause of a problem."}, {"name": "Chains reuse names", "detail": "Outlet, locality and address are all needed for correct matching."}, {"name": "Menus change by time", "detail": "Breakfast and late-night menus need separate checks."}]
+faqs: [{"q": "Can delivery and dining ratings be separated?", "a": "Yes. Each score and rating count is its own field."}, {"q": "Can I collect menu data for a full city?", "a": "Yes, after agreeing the cuisines, localities and number of restaurants. A sample area is the best way to begin."}, {"q": "Are review texts included?", "a": "Ratings and themes are the default. We do not supply reviewer names or profiles."}]
+related: [{"name": "Swiggy", "url": "/swiggy/"}]
+sample: "{\n  \"restaurant\": \"Sample Tandoor\",\n  \"locality\": \"Banjara Hills\",\n  \"city\": \"Hyderabad\",\n  \"cost_for_two\": 900,\n  \"currency\": \"INR\",\n  \"delivery_rating\": 4.1,\n  \"delivery_count\": 5600,\n  \"dining_rating\": 3.8,\n  \"dining_count\": 940,\n  \"open\": true\n}"
 ---
-
-<main>
-    <!-- Hero -->
-    <section class="min-h-[90vh] flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-green-50 via-white to-orange-50">
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-green-600/10 blur-[120px] animate-pulse"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange-600/10 blur-[120px] animate-pulse" style="animation-delay: 1s;"></div>
-        </div>
-        <div class="container mx-auto px-6 max-w-7xl relative z-10">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-sm font-bold text-green-600 uppercase tracking-widest mb-6">Zomato Data</div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-gray-900 mb-8 leading-[1.05] tracking-tight">
-                    Zomato Restaurant,<br/>
-                    <span class="bg-gradient-to-r from-green-600 to-orange-600 bg-clip-text text-transparent">Menu & Delivery Data</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl leading-relaxed">
-                    Extract restaurant listings, menus, pricing, ratings, reviews, and delivery zone data. Track data across food delivery market intelligence.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
-                    <a href="https://app.getnextract.com/register" class="px-10 py-5 bg-gray-900 text-white font-bold text-lg hover:bg-blue-600 transition-all">Get started</a>
-                    <a href="/enterprise/" class="px-10 py-5 border-2 border-gray-900 text-gray-900 font-bold text-lg hover:bg-gray-900 hover:text-white transition-all">Enterprise solutions →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- What Data We Extract -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-green-600 uppercase tracking-widest mb-4">What you get</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Zomato Data Fields</h2>
-            </div>
-            <div class="max-w-4xl mx-auto">
-                <p class="text-xl text-gray-600 mb-8">Restaurant names, cuisines, ratings, review counts, menus, item prices, delivery time estimates, delivery zones, Gold/Pro offers, order minimums — for restaurant competitor analysis and menu pricing benchmarks.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Use Cases -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Use Cases</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">How Teams Use Zomato Data</h2>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Restaurant Competitor Analysis</h3><p class="text-gray-600">Monitor competitor positioning and ratings.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Menu Pricing Benchmarks</h3><p class="text-gray-600">Compare item prices across restaurants.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Delivery Zone Mapping</h3><p class="text-gray-600">Map delivery coverage by area.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Market Entry Research</h3><p class="text-gray-600">Analyze restaurant landscape for new cities.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Get Started -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Get started</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Up and running in minutes</h2>
-            </div>
-            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-                <div><div class="text-6xl font-black text-gray-200 mb-6">01</div><h3 class="text-xl font-bold text-gray-900 mb-3">Create an account</h3><p class="text-gray-600">Create an account and buy a prepaid pack. Leftover tokens expire at cycle end.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">02</div><h3 class="text-xl font-bold text-gray-900 mb-3">Add your products</h3><p class="text-gray-600">Drop in ASINs, keywords, or categories you want to track.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">03</div><h3 class="text-xl font-bold text-gray-900 mb-3">Pick your delivery</h3><p class="text-gray-600">API, Dashboard, or scheduled Excel — your choice.</p></div>
-                <div><div class="text-6xl font-black text-blue-600 mb-6">04</div><h3 class="text-xl font-bold text-gray-900 mb-3">Data on autopilot</h3><p class="text-gray-600">Fresh data lands on your schedule, every time.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Nextract -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-green-600 uppercase tracking-widest mb-4">Why Nextract</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Built for Zomato</h2>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-green-50 flex items-center justify-center"><i class="ri-restaurant-line text-green-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Food Delivery Focus</h3><p class="text-gray-600">We extract from Zomato's web and app.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center"><i class="ri-database-2-line text-blue-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Structured Output</h3><p class="text-gray-600">JSON, CSV, or your format.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-green-50 flex items-center justify-center"><i class="ri-map-pin-line text-green-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Indian Market Coverage</h3><p class="text-gray-600">Cities and towns across India.</p></div></div>
-            </div>
-        </div>
-    </section>
-
-    {% include contact-section.html %}
-</main>

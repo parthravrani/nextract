@@ -1,97 +1,21 @@
 ---
-layout: default
-title: "Walmart Product Data, Pricing & Reviews"
-description: "Extract Walmart product listings, pricing, reviews, seller data, and category catalogues. Custom scraping pipelines for marketplace intelligence."
-keywords: "walmart scraper, walmart product data, walmart pricing, walmart scraping, walmart data extraction, walmart marketplace"
-og_description: "Extract Walmart product listings, pricing, reviews, seller data. Custom scraping pipelines for Walmart.com and marketplace intelligence."
-twitter_description: "Extract Walmart product listings, pricing, reviews, seller data. Custom scraping pipelines for Walmart.com."
-canonical_url: "https://nextract.dev/walmart/"
+layout: "solution"
+title: "Walmart Price, Stock & Marketplace Data | Nextract"
+description: "Walmart product, price, rollback, seller, store stock and rating data for brands, resellers and retail analysts. Dashboard, Excel or API."
+h1: "Walmart data for online and in-store pricing"
+short_name: "Walmart"
+answer: "Monitor publicly available Walmart product, price, seller and availability data. It separates items sold by Walmart from items sold by marketplace sellers, so you know whose price you are comparing."
+fields_title: "What Walmart data can you get?"
+uses_title: "How teams use Walmart data"
+watch_title: "What to know about Walmart data"
+boundary: "shopper accounts, receipts, membership details or supplier portal data."
+self_serve: true
+parent_url: "/e-commerce/"
+parent_name: "E-commerce"
+fields: [{"name": "Product", "detail": "Item ID, title, brand, UPC when shown, category and specifications."}, {"name": "Price", "detail": "Current price, previous price, rollback or clearance label and unit price."}, {"name": "Seller type", "detail": "Sold by Walmart or by a named marketplace seller."}, {"name": "Fulfilment", "detail": "Shipping, pickup and delivery options."}, {"name": "Store availability", "detail": "Stock message for a chosen store or ZIP code."}, {"name": "Ratings", "detail": "Average score, count and star split."}]
+uses: [{"name": "Rollback tracking", "detail": "Measure how long lower prices last and how deep they go."}, {"name": "Seller monitoring", "detail": "Find third-party sellers on your brand's products."}, {"name": "Store checks", "detail": "Compare public availability in priority ZIP codes."}, {"name": "Grocery comparison", "detail": "Use unit prices to compare pack sizes fairly."}]
+watch: [{"name": "Store and online prices may differ", "detail": "Each record states which one was collected."}, {"name": "Marketplace offers vary", "detail": "Seller, shipping cost and condition should be checked before comparison."}, {"name": "Stock messages are not counts", "detail": "\"In stock\" does not reveal the number of units."}]
+faqs: [{"q": "Can you separate Walmart from marketplace sellers?", "a": "Yes. The seller name and type are stored with every offer."}, {"q": "Can prices be collected by ZIP code?", "a": "Yes, when Walmart displays local price or availability for that ZIP code."}, {"q": "Can I match products with Amazon?", "a": "Yes. We use UPC when available, then brand, model, size and title."}]
+related: [{"name": "Target", "url": "/brands/target-scraper/"}, {"name": "Grocery and FMCG", "url": "/services/grocery-scraping/"}]
+sample: "{\n  \"item_id\": \"100000001\",\n  \"title\": \"Laundry Detergent, 92 fl oz\",\n  \"price\": 11.97,\n  \"was_price\": 13.44,\n  \"currency\": \"USD\",\n  \"unit_price\": 0.13,\n  \"unit\": \"fl oz\",\n  \"sold_by\": \"Walmart\",\n  \"zip\": \"75001\",\n  \"pickup\": true,\n  \"rating\": 4.6\n}"
 ---
-
-<main>
-    <!-- Hero -->
-    <section class="min-h-[90vh] flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-orange-50">
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/10 blur-[120px] animate-pulse"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange-600/10 blur-[120px] animate-pulse" style="animation-delay: 1s;"></div>
-        </div>
-        <div class="container mx-auto px-6 max-w-7xl relative z-10">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-6">Walmart Data</div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-gray-900 mb-8 leading-[1.05] tracking-tight">
-                    Walmart Product Data,<br/>
-                    <span class="bg-gradient-to-r from-blue-600 to-orange-600 bg-clip-text text-transparent">Pricing & Reviews</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl leading-relaxed">
-                    Extract product listings, pricing, reviews, seller data, and category catalogues from Walmart.com and Walmart Marketplace. Track data across retail and marketplace intelligence.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
-                    <a href="https://app.getnextract.com/register" class="px-10 py-5 bg-gray-900 text-white font-bold text-lg hover:bg-blue-600 transition-all">Get started</a>
-                    <a href="/enterprise/" class="px-10 py-5 border-2 border-gray-900 text-gray-900 font-bold text-lg hover:bg-gray-900 hover:text-white transition-all">Enterprise solutions →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- What Data We Extract -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">What you get</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Walmart Data Fields</h2>
-            </div>
-            <div class="max-w-4xl mx-auto">
-                <p class="text-xl text-gray-600 mb-8">Product titles, prices, rollbacks, ratings, review counts, seller names, Pickup & Delivery availability, category hierarchy, Walmart Marketplace offers, stock status — structured and ready for your pipeline.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Use Cases -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Use Cases</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">How Teams Use Walmart Data</h2>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Price Intelligence & Retail Competition</h3><p class="text-gray-600">Monitor competitor pricing across Walmart categories and marketplace.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Catalogue Enrichment</h3><p class="text-gray-600">Enrich product catalogs with Walmart listing and pricing data.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Marketplace & Seller Monitoring</h3><p class="text-gray-600">Track third-party seller activity and competitive positioning on Walmart.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Retail & Market Research</h3><p class="text-gray-600">Analyze Walmart categories and assortment for market entry or expansion.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Get Started -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Get started</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Up and running in minutes</h2>
-            </div>
-            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-                <div><div class="text-6xl font-black text-gray-200 mb-6">01</div><h3 class="text-xl font-bold text-gray-900 mb-3">Create an account</h3><p class="text-gray-600">Create an account and buy a prepaid pack. Leftover tokens expire at cycle end.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">02</div><h3 class="text-xl font-bold text-gray-900 mb-3">Add your products</h3><p class="text-gray-600">Drop in ASINs, keywords, or categories you want to track.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">03</div><h3 class="text-xl font-bold text-gray-900 mb-3">Pick your delivery</h3><p class="text-gray-600">API, Dashboard, or scheduled Excel — your choice.</p></div>
-                <div><div class="text-6xl font-black text-blue-600 mb-6">04</div><h3 class="text-xl font-bold text-gray-900 mb-3">Data on autopilot</h3><p class="text-gray-600">Fresh data lands on your schedule, every time.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Nextract -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Why Nextract</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Built for Walmart</h2>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center"><i class="ri-store-2-line text-blue-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Retail & Marketplace Expertise</h3><p class="text-gray-600">We handle Walmart.com structure and anti-bot measures.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center"><i class="ri-database-2-line text-blue-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Clean, Structured Output</h3><p class="text-gray-600">JSON, CSV, or your preferred format.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-orange-50 flex items-center justify-center"><i class="ri-time-line text-orange-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Recurring Pipelines</h3><p class="text-gray-600">Daily, weekly, or on-demand delivery.</p></div></div>
-            </div>
-        </div>
-    </section>
-
-    {% include contact-section.html %}
-</main>

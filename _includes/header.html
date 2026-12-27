@@ -202,15 +202,15 @@ html.nx-mob-lock, html.nx-mob-lock body {
         <!-- Desktop nav -->
         <nav class="nx-nav-links" aria-label="Main navigation">
 
-            <!-- Solutions mega menu -->
+            <!-- Platform mega menu -->
             <div class="nx-nav-item">
                 <button class="nx-nav-btn" type="button">
-                    Solutions <i class="ri-arrow-down-s-line nx-chevron"></i>
+                    Platform <i class="ri-arrow-down-s-line nx-chevron"></i>
                 </button>
-                <div class="nx-drop xl nx-drop-grid3" id="nx-solutions-drop">
-                    <!-- Col 1: SaaS use cases -->
+                <div class="nx-drop wide nx-drop-grid" id="nx-solutions-drop">
+                    <!-- Col 1: Platform use cases -->
                     <div class="nx-drop-col" style="border-right:1px solid #f0f0f0;">
-                        <div class="nx-drop-col-head">SaaS Platform</div>
+                        <div class="nx-drop-col-head">Platform</div>
                         <a href="{{ '/buy-box-monitoring/' | relative_url }}" class="nx-drop-link">
                             <span class="nx-di" style="background:rgba(59,130,246,0.1);color:#3b82f6;"><i class="ri-price-tag-3-line"></i></span>
                             <span><span class="nx-dt">Price Intelligence</span><span class="nx-ds">Buy Box, competitor prices, alerts</span></span>
@@ -241,18 +241,42 @@ html.nx-mob-lock, html.nx-mob-lock body {
                         <a href="{{ '/etsy/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Etsy</a>
                         <hr class="nx-drop-divider">
                         <a href="{{ '/e-commerce/' | relative_url }}" class="nx-drop-flat" style="color:#3b82f6;font-weight:700;font-size:11.5px;">All e-commerce <i class="ri-arrow-right-line" style="font-size:10px;"></i></a>
+                        <a href="{{ '/apis/' | relative_url }}" class="nx-drop-flat" style="color:#52525b;font-size:11.5px;">API reference <i class="ri-arrow-right-line" style="font-size:10px;"></i></a>
+                        <a href="{{ '/pricing/' | relative_url }}" class="nx-drop-flat" style="color:#52525b;font-size:11.5px;">Pricing <i class="ri-arrow-right-line" style="font-size:10px;"></i></a>
                     </div>
-                    <!-- Col 3: Data & Custom -->
-                    <div class="nx-drop-col">
-                        <div class="nx-drop-col-head">Data &amp; Custom</div>
-                        <a href="{{ '/intelligence/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#3b82f6;"></span>Commerce Intelligence</a>
-                        <a href="{{ '/datasets/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#8b5cf6;"></span>Datasets</a>
-                        <a href="{{ '/web-scraping-services/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#71717a;"></span>Web Scraping</a>
-                        <a href="{{ '/ai-training-data/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#22c55e;"></span>AI Training Data</a>
-                        <a href="{{ '/mobile-app-data-extraction/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Mobile App Data</a>
-                        <hr class="nx-drop-divider">
-                        <a href="{{ '/enterprise/' | relative_url }}" class="nx-drop-flat" style="color:#b45309;font-weight:700;font-size:11.5px;"><i class="ri-building-line" style="font-size:12px;"></i> Enterprise solutions <i class="ri-arrow-right-line" style="font-size:10px;"></i></a>
-                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Solutions dropdown -->
+            <div class="nx-nav-item">
+                <button class="nx-nav-btn" type="button">
+                    Custom Solutions <i class="ri-arrow-down-s-line nx-chevron"></i>
+                </button>
+                <div class="nx-drop" style="min-width:300px;">
+                    <div class="nx-drop-col-head">Built for you</div>
+                    <a href="{{ '/enterprise/' | relative_url }}" class="nx-drop-link">
+                        <span class="nx-di" style="background:rgba(249,115,22,0.1);color:#f97316;"><i class="ri-tools-line"></i></span>
+                        <span><span class="nx-dt">Custom Solutions</span><span class="nx-ds">Any website, app, or vertical — built to spec</span></span>
+                    </a>
+                    <a href="{{ '/custom-api-development/' | relative_url }}" class="nx-drop-link">
+                        <span class="nx-di" style="background:rgba(249,115,22,0.1);color:#f97316;"><i class="ri-code-s-slash-line"></i></span>
+                        <span><span class="nx-dt">Custom APIs</span><span class="nx-ds">Endpoints &amp; schemas built to spec</span></span>
+                    </a>
+                    <a href="{{ '/datasets/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#8b5cf6;"></span>Datasets &amp; bulk delivery</a>
+                    <a href="{{ '/ai-data-solutions/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#22c55e;"></span>AI-ready datasets</a>
+                    <a href="{{ '/ai-training-data/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#22c55e;"></span>AI training data</a>
+                    <a href="{{ '/mobile-app-data-extraction/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Mobile app data</a>
+                    <a href="{{ '/services/restaurant-scraping/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Food delivery</a>
+                    <a href="{{ '/services/travel-scraping/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Travel and flights</a>
+                    <a href="{{ '/services/hotel-scraping/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Hotels</a>
+                    <a href="{{ '/services/real-estate-scraping/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Real estate</a>
+                    <a href="{{ '/services/finance-scraping/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Finance and cards</a>
+                    <a href="{{ '/services/automotive-scraping/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#f97316;"></span>Automotive</a>
+                    <a href="{{ '/services/' | relative_url }}" class="nx-drop-flat" style="color:#c2410c;font-weight:700;">All industries <i class="ri-arrow-right-line" style="font-size:10px;"></i></a>
+                    <a href="{{ '/web-scraping-services/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#71717a;"></span>Web scraping services</a>
+                    <a href="{{ '/intelligence/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#3b82f6;"></span>Commerce intelligence</a>
+                    <hr class="nx-drop-divider">
+                    <a href="{{ '/contact/' | relative_url }}" class="nx-drop-flat" style="color:#f97316;font-weight:700;font-size:11.5px;"><i class="ri-chat-3-line" style="font-size:12px;"></i> Discuss your project <i class="ri-arrow-right-line" style="font-size:10px;"></i></a>
                 </div>
             </div>
 
@@ -262,12 +286,6 @@ html.nx-mob-lock, html.nx-mob-lock body {
             <!-- API -->
             <a href="{{ '/apis/' | relative_url }}" class="nx-nav-btn">API</a>
 
-            <!-- Blog -->
-            <a href="{{ '/blog/' | relative_url }}" class="nx-nav-btn">Blog</a>
-
-            <!-- Enterprise -->
-            <a href="{{ '/enterprise/' | relative_url }}" class="nx-ent-link">Enterprise</a>
-
             <!-- Company -->
             <div class="nx-nav-item">
                 <button class="nx-nav-btn" type="button">
@@ -276,7 +294,7 @@ html.nx-mob-lock, html.nx-mob-lock body {
                 <div class="nx-drop" style="min-width:220px;">
                     <a href="{{ '/about/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#a1a1aa;"></span>About</a>
                     <a href="{{ '/industries/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#a1a1aa;"></span>Who uses Nextract</a>
-                    <a href="{{ '/case-studies/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#3b82f6;"></span>Case studies</a>
+                    <a href="{{ '/case-studies/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#3b82f6;"></span>Example workflows</a>
                     <a href="{{ '/blog/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#8b5cf6;"></span>Blog</a>
                     <a href="{{ '/contact/' | relative_url }}" class="nx-drop-flat"><span class="dot" style="background:#a1a1aa;"></span>Contact</a>
                     <hr class="nx-drop-divider">
@@ -306,7 +324,7 @@ html.nx-mob-lock, html.nx-mob-lock body {
     <!-- Mobile menu -->
     <div id="nx-mob" role="dialog" aria-label="Mobile navigation">
         <div class="nx-mob-section">
-            <div class="nx-mob-head">SaaS Platform</div>
+            <div class="nx-mob-head">Platform</div>
             <a href="{{ '/buy-box-monitoring/' | relative_url }}" class="nx-mob-link"><i class="ri-price-tag-3-line" style="color:#3b82f6;font-size:15px;"></i> Price Intelligence</a>
             <a href="{{ '/catalogue-monitoring/' | relative_url }}" class="nx-mob-link"><i class="ri-store-line" style="color:#f97316;font-size:15px;"></i> Catalogue Monitoring</a>
             <a href="{{ '/share-of-search/' | relative_url }}" class="nx-mob-link"><i class="ri-search-line" style="color:#8b5cf6;font-size:15px;"></i> Share of Search</a>
@@ -321,19 +339,27 @@ html.nx-mob-lock, html.nx-mob-lock body {
             <a href="{{ '/e-commerce/' | relative_url }}" class="nx-mob-link" style="color:#3b82f6;font-weight:700;">All e-commerce →</a>
         </div>
         <div class="nx-mob-section">
-            <div class="nx-mob-head">Data &amp; Custom</div>
-            <a href="{{ '/intelligence/' | relative_url }}" class="nx-mob-link"><i class="ri-bar-chart-grouped-line" style="color:#3b82f6;font-size:15px;"></i> Commerce Intelligence</a>
-            <a href="{{ '/datasets/' | relative_url }}" class="nx-mob-link"><i class="ri-database-2-line" style="color:#8b5cf6;font-size:15px;"></i> Datasets</a>
-            <a href="{{ '/web-scraping-services/' | relative_url }}" class="nx-mob-link"><i class="ri-code-s-slash-line" style="color:#71717a;font-size:15px;"></i> Web Scraping</a>
+            <div class="nx-mob-head">Custom Solutions</div>
+            <a href="{{ '/enterprise/' | relative_url }}" class="nx-mob-link" style="color:#f97316;font-weight:700;"><i class="ri-tools-line" style="color:#f97316;font-size:15px;"></i> Custom Solutions →</a>
+            <a href="{{ '/services/restaurant-scraping/' | relative_url }}" class="nx-mob-link"><i class="ri-arrow-right-s-line" style="color:#f97316;font-size:15px;"></i> Food delivery</a>
+            <a href="{{ '/services/travel-scraping/' | relative_url }}" class="nx-mob-link"><i class="ri-arrow-right-s-line" style="color:#f97316;font-size:15px;"></i> Travel and flights</a>
+            <a href="{{ '/services/hotel-scraping/' | relative_url }}" class="nx-mob-link"><i class="ri-arrow-right-s-line" style="color:#f97316;font-size:15px;"></i> Hotels</a>
+            <a href="{{ '/services/real-estate-scraping/' | relative_url }}" class="nx-mob-link"><i class="ri-arrow-right-s-line" style="color:#f97316;font-size:15px;"></i> Real estate</a>
+            <a href="{{ '/services/' | relative_url }}" class="nx-mob-link" style="color:#f97316;font-weight:700;">All industries →</a>
+            <a href="{{ '/custom-api-development/' | relative_url }}" class="nx-mob-link"><i class="ri-code-s-slash-line" style="color:#f97316;font-size:15px;"></i> Custom APIs</a>
+            <a href="{{ '/datasets/' | relative_url }}" class="nx-mob-link"><i class="ri-database-2-line" style="color:#8b5cf6;font-size:15px;"></i> Datasets &amp; bulk delivery</a>
+            <a href="{{ '/ai-data-solutions/' | relative_url }}" class="nx-mob-link"><i class="ri-brain-line" style="color:#22c55e;font-size:15px;"></i> AI-ready datasets</a>
             <a href="{{ '/ai-training-data/' | relative_url }}" class="nx-mob-link"><i class="ri-brain-line" style="color:#22c55e;font-size:15px;"></i> AI Training Data</a>
-            <a href="{{ '/enterprise/' | relative_url }}" class="nx-mob-link" style="color:#b45309;font-weight:700;"><i class="ri-building-line" style="color:#b45309;font-size:15px;"></i> Enterprise solutions →</a>
+            <a href="{{ '/mobile-app-data-extraction/' | relative_url }}" class="nx-mob-link"><i class="ri-smartphone-line" style="color:#f97316;font-size:15px;"></i> Mobile App Data</a>
+            <a href="{{ '/web-scraping-services/' | relative_url }}" class="nx-mob-link"><i class="ri-code-s-slash-line" style="color:#71717a;font-size:15px;"></i> Web Scraping</a>
+            <a href="{{ '/intelligence/' | relative_url }}" class="nx-mob-link"><i class="ri-bar-chart-grouped-line" style="color:#3b82f6;font-size:15px;"></i> Commerce Intelligence</a>
         </div>
         <div class="nx-mob-section">
             <div class="nx-mob-head">Nextract</div>
             <a href="{{ '/products/' | relative_url }}" class="nx-mob-link"><i class="ri-layout-grid-line" style="color:#3b82f6;font-size:15px;"></i> Platform overview</a>
             <a href="{{ '/pricing/' | relative_url }}" class="nx-mob-link"><i class="ri-price-tag-line" style="color:#52525b;font-size:15px;"></i> Pricing</a>
             <a href="{{ '/apis/' | relative_url }}" class="nx-mob-link"><i class="ri-code-s-slash-line" style="color:#52525b;font-size:15px;"></i> API</a>
-            <a href="{{ '/case-studies/' | relative_url }}" class="nx-mob-link"><i class="ri-file-list-3-line" style="color:#52525b;font-size:15px;"></i> Case studies</a>
+            <a href="{{ '/case-studies/' | relative_url }}" class="nx-mob-link"><i class="ri-file-list-3-line" style="color:#52525b;font-size:15px;"></i> Example workflows</a>
             <a href="{{ '/blog/' | relative_url }}" class="nx-mob-link"><i class="ri-article-line" style="color:#8b5cf6;font-size:15px;"></i> Blog</a>
             <a href="{{ '/about/' | relative_url }}" class="nx-mob-link"><i class="ri-information-line" style="color:#52525b;font-size:15px;"></i> About</a>
             <a href="{{ '/faq/' | relative_url }}" class="nx-mob-link"><i class="ri-question-line" style="color:#52525b;font-size:15px;"></i> FAQ</a>

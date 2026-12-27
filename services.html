@@ -1,89 +1,50 @@
 ---
 layout: default
-title: "Commerce Data Services — Nextract"
-description: "Commerce data services for brands, D2C sellers, and FMCG teams. Price tracking, catalogue monitoring, competitor analysis — SaaS or enterprise."
-keywords: "commerce data services, ecommerce data service, product data services, price tracking service, competitor monitoring service"
+title: "Industries & Platforms We Cover | Nextract"
+description: "Web data collection for 27 industries, from e-commerce and food delivery to travel, finance, real estate and public records. Self-serve or custom."
 permalink: /services/
-og_title: "Commerce Data Services — Nextract"
-og_description: "Price tracking, catalogue monitoring, and competitor intelligence for e-commerce teams. SaaS platform or custom enterprise."
+faqs:
+  - q: "Which industries does Nextract cover?"
+    a: "Nextract covers e-commerce through its self-serve platform, and other industries through custom projects. These include quick commerce, grocery, food delivery, travel, hotels, finance, insurance, real estate, automotive, jobs, healthcare and public records."
+  - q: "What if my platform is not listed?"
+    a: "Send us the website, the fields and how often you need them. We check whether it is technically possible and legally sensible, then send a sample if it passes."
+  - q: "Do you accept every request?"
+    a: "No. We decline work that needs someone else's login, collects private or personal contact data, or bypasses access controls."
+  - q: "What is the difference between the platform and a custom project?"
+    a: "The platform is self-serve, with prepaid packs for supported marketplaces. A custom project is scoped, built and maintained by our team for your sources and format."
 ---
-
 {% include sol-styles.html %}
-
-<!-- HERO -->
-<section style="background:radial-gradient(ellipse at 80% 10%, rgba(59,130,246,0.18) 0%, transparent 55%),#111113;color:#fff;padding:7rem 0 5rem;position:relative;">
-    <div class="nx-wrap" style="position:relative;z-index:1;">
-        <div style="font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#52525b;margin-bottom:1.25rem;">Nextract / Services</div>
-        <h1 style="font-size:clamp(2.2rem,4.5vw,3.5rem);font-weight:900;line-height:1.1;letter-spacing:-0.03em;max-width:720px;margin-bottom:1.25rem;">
-            Commerce data services —<br/>
-            <span style="background:linear-gradient(135deg,#3b82f6,#f97316);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">platform or custom.</span>
-        </h1>
-        <p style="font-size:1.05rem;color:#d4d4d8;max-width:600px;line-height:1.8;margin-bottom:2.5rem;">
-            Nextract delivers structured commerce data across 30+ marketplaces. Use the self-serve SaaS platform for price tracking, catalogue monitoring, and share of search — or work with us on a custom enterprise data contract.
-        </p>
-        <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
-            <a href="https://app.getnextract.com/register" class="btn-dk-primary">Get started <i class="ri-arrow-right-line"></i></a>
-            <a href="{{ '/enterprise/' | relative_url }}" class="btn-dk-ghost">Enterprise solutions →</a>
-        </div>
-        <p style="font-size:11.5px;color:#52525b;">Prepaid packs from ₹249 · leftover tokens expire at cycle end</p>
+<style>
+.hub-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:1.25rem; }
+.hub-card { border:1px solid #e4e4e7; background:#fff; padding:1.5rem; }
+.hub-card h3 { font-size:1.02rem; font-weight:800; margin:0 0 0.6rem; }
+.hub-card h3 a { color:#09090b; }
+.hub-card h3 a:hover { color:#3b82f6; }
+.hub-card p { font-size:0.86rem; line-height:1.8; color:#52525b; margin:0; }
+.hub-card p a { color:#2563eb; font-weight:600; }
+</style>
+<main>
+<section style="background:radial-gradient(ellipse at 80% 10%,rgba(59,130,246,0.2) 0%,transparent 55%),radial-gradient(ellipse at 65% 95%,rgba(249,115,22,0.13) 0%,transparent 50%),#09090b;padding:6rem 0 5rem;">
+  <div class="nx-wrap">
+    <h1 style="font-size:clamp(2.2rem,4.8vw,3.7rem);font-weight:900;line-height:1.08;letter-spacing:-0.035em;color:#f4f4f5;max-width:50rem;margin-bottom:1.25rem;">Web data for {{ site.data.verticals | size }} industries, <span class="nx-grad">self-serve or custom.</span></h1>
+    <p style="font-size:1.08rem;color:#d4d4d8;max-width:43rem;line-height:1.75;margin-bottom:2rem;">Choose your industry to see the fields, a sample record and the common problems to plan for. If a source is missing, ask us. New sources are reviewed as custom projects.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+      <a href="{{ '/contact/' | relative_url }}" class="btn-dk-primary">Request a sample <i class="ri-arrow-right-line"></i></a>
+      <a href="{{ '/pricing/' | relative_url }}" class="btn-dk-ghost">See platform pricing</a>
     </div>
+  </div>
 </section>
-
-<!-- SERVICES -->
-<section style="background:#fff;padding:5rem 0;">
-    <div class="nx-wrap">
-        <div class="nx-label">What Nextract covers</div>
-        <h2 class="nx-h2" style="max-width:480px;margin-bottom:2.5rem;">Four core data services. One platform.</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem;">
-            <div style="padding:1.5rem;border:1px solid #e4e4e7;border-radius:10px;">
-                <i class="ri-price-tag-3-line" style="font-size:1.4rem;color:#3b82f6;margin-bottom:0.75rem;display:block;"></i>
-                <div style="font-weight:700;margin-bottom:0.4rem;">Price Intelligence</div>
-                <div style="font-size:0.85rem;color:#71717a;line-height:1.6;">Track competitor prices and your own across Amazon, Flipkart, and other e-commerce storefronts. Get alerted on changes instantly.</div>
-                <a href="{{ '/buy-box-monitoring/' | relative_url }}" style="font-size:0.8rem;font-weight:700;color:#3b82f6;text-decoration:none;display:inline-flex;align-items:center;gap:0.3rem;margin-top:0.75rem;">Learn more <i class="ri-arrow-right-line"></i></a>
-            </div>
-            <div style="padding:1.5rem;border:1px solid #e4e4e7;border-radius:10px;">
-                <i class="ri-store-line" style="font-size:1.4rem;color:#f97316;margin-bottom:0.75rem;display:block;"></i>
-                <div style="font-weight:700;margin-bottom:0.4rem;">Catalogue Monitoring</div>
-                <div style="font-size:0.85rem;color:#71717a;line-height:1.6;">Monitor product listing quality, image changes, description edits, and category shifts across all your platforms.</div>
-                <a href="{{ '/catalogue-monitoring/' | relative_url }}" style="font-size:0.8rem;font-weight:700;color:#3b82f6;text-decoration:none;display:inline-flex;align-items:center;gap:0.3rem;margin-top:0.75rem;">Learn more <i class="ri-arrow-right-line"></i></a>
-            </div>
-            <div style="padding:1.5rem;border:1px solid #e4e4e7;border-radius:10px;">
-                <i class="ri-search-line" style="font-size:1.4rem;color:#8b5cf6;margin-bottom:0.75rem;display:block;"></i>
-                <div style="font-weight:700;margin-bottom:0.4rem;">Share of Search</div>
-                <div style="font-size:0.85rem;color:#71717a;line-height:1.6;">See exactly how much of the search results your brand owns — and where competitors are gaining ground.</div>
-                <a href="{{ '/share-of-search/' | relative_url }}" style="font-size:0.8rem;font-weight:700;color:#3b82f6;text-decoration:none;display:inline-flex;align-items:center;gap:0.3rem;margin-top:0.75rem;">Learn more <i class="ri-arrow-right-line"></i></a>
-            </div>
-            <div style="padding:1.5rem;border:1px solid #e4e4e7;border-radius:10px;">
-                <i class="ri-flashlight-line" style="font-size:1.4rem;color:#22c55e;margin-bottom:0.75rem;display:block;"></i>
-                <div style="font-weight:700;margin-bottom:0.4rem;">Amazon Digital Shelf</div>
-                <div style="font-size:0.85rem;color:#71717a;line-height:1.6;">Search rank, A+ content, listing health, and Buy Box coverage on Amazon and Flipkart.</div>
-                <a href="{{ '/fmcg-digital-shelf/' | relative_url }}" style="font-size:0.8rem;font-weight:700;color:#3b82f6;text-decoration:none;display:inline-flex;align-items:center;gap:0.3rem;margin-top:0.75rem;">Learn more <i class="ri-arrow-right-line"></i></a>
-            </div>
-        </div>
+<section style="background:#fafafa;padding:4.5rem 0;">
+  <div class="nx-wrap">
+    <h2 class="nx-h2" style="margin-bottom:2rem;">Industries with platform pages</h2>
+    <div class="hub-grid">
+      {% for v in site.data.verticals %}{% if v.platforms %}<div class="hub-card"><h3><a href="{{ v.url | relative_url }}">{{ v.name }}</a></h3><p>{% for p in v.platforms %}<a href="{{ p.url | relative_url }}">{{ p.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p></div>{% endif %}{% endfor %}
     </div>
-</section>
-
-<!-- ENTERPRISE NOTE -->
-<section style="background:#111113;padding:3.5rem 0;">
-    <div class="nx-wrap">
-        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem;">
-            <div>
-                <div style="font-size:10px;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:#52525b;margin-bottom:0.5rem;">Custom requirements?</div>
-                <div style="font-size:1.05rem;font-weight:700;color:#f4f4f5;max-width:480px;line-height:1.5;">Need custom schemas, managed delivery, or a specific platform not in the standard coverage? Enterprise contracts are available.</div>
-            </div>
-            <a href="{{ '/enterprise/' | relative_url }}" class="btn-dk-primary" style="flex-shrink:0;">Enterprise solutions <i class="ri-arrow-right-line"></i></a>
-        </div>
+    <h2 class="nx-h2" style="margin:4rem 0 2rem;">More industries</h2>
+    <div class="hub-grid">
+      {% for v in site.data.verticals %}{% unless v.platforms %}{% assign doc = site.services | where: "url", v.url | first %}<div class="hub-card"><h3><a href="{{ v.url | relative_url }}">{{ v.name }}</a></h3><p>{{ doc.description }}</p></div>{% endunless %}{% endfor %}
     </div>
+    <div style="margin-top:2rem;">{% include trademark-note.html %}</div>
+  </div>
 </section>
-
-<!-- CTA -->
-<section style="background:#fafafa;padding:5rem 0;border-top:1px solid #e4e4e7;">
-    <div class="nx-wrap" style="text-align:center;">
-        <h2 style="font-size:clamp(1.8rem,3.5vw,2.5rem);font-weight:900;letter-spacing:-0.03em;color:#18181b;margin-bottom:1rem;">Start with the platform.</h2>
-        <p style="color:#71717a;font-size:0.95rem;margin-bottom:2rem;max-width:400px;margin-left:auto;margin-right:auto;line-height:1.7;">Prepaid packs from ₹249. Leftover tokens expire at cycle end.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
-            <a href="https://app.getnextract.com/register" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.9rem 2rem;background:#18181b;color:#fff;font-weight:700;font-size:0.95rem;border-radius:6px;text-decoration:none;transition:background 0.2s;" onmouseover="this.style.background='#3b82f6'" onmouseout="this.style.background='#18181b'">Get started <i class="ri-arrow-right-line"></i></a>
-            <a href="{{ '/pricing/' | relative_url }}" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.9rem 2rem;background:#fff;color:#18181b;border:1.5px solid #e4e4e7;font-weight:700;font-size:0.95rem;border-radius:6px;text-decoration:none;">View pricing</a>
-        </div>
-    </div>
-</section>
+</main>

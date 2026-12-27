@@ -1,62 +1,18 @@
 ---
-layout: product-page
-title: "Social Media Data Extraction: Posts, Profiles & Engagement"
-description: "Extract posts, profiles, and engagement from LinkedIn, Twitter, Instagram, TikTok. Track 1B+ posts, trending hashtags. Real-time JSON format."
-keywords: "social media scraping, social data extraction, social media intelligence, profile scraping, engagement metrics, social analytics"
-order: 6
+layout: "solution"
+title: "Public Conversation & Brand Mention Data | Nextract"
+description: "Brand and topic monitoring from news, forums, reviews, podcasts and official platform APIs. No logged-in scraping and no personal profiles."
+h1: "Public conversation data, collected carefully"
+short_name: "Public conversations"
+answer: "Nextract helps brands follow public discussion through news, blogs, forums, review totals and official platform APIs. We do not scrape behind logins, use fake accounts or build profiles of individuals."
+fields_title: "What can be included?"
+watch_title: "How we keep this work responsible"
+boundary: "private or logged-in content, personal profiles, follower lists, direct messages, contact details or data about children."
+fields: [{"name": "Brand mentions", "detail": "Topic, source, date, link and a short excerpt where reuse is allowed."}, {"name": "Themes and sentiment", "detail": "Topics and sentiment summarised by brand, product and week."}, {"name": "Video and channel statistics", "detail": "Public counts from official APIs, within their terms."}, {"name": "Review trends", "detail": "Rating distribution and common themes at product level."}, {"name": "News coverage", "detail": "Headline, publisher, date, topic and link."}, {"name": "Your own accounts", "detail": "Performance data from channels you own and authorise."}]
+uses: [{"name": "Launch tracking", "detail": "See what people praise or question after a product release."}, {"name": "Issue detection", "detail": "Notice a sudden rise in complaints about a feature or batch."}, {"name": "Share of voice", "detail": "Compare how often brands appear in a defined set of sources."}, {"name": "Content planning", "detail": "Find questions that customers ask repeatedly."}]
+watch: [{"name": "Official access first", "detail": "If a platform offers an API or licence for the use, that is the route we recommend."}, {"name": "Totals over individuals", "detail": "Reports focus on themes and counts. Usernames are removed unless there is a clear lawful need."}, {"name": "Some requests are declined", "detail": "We turn down people search, contact harvesting, follower lists and private groups."}]
+faqs: [{"q": "Do you scrape Instagram, Facebook or LinkedIn?", "a": "No. For those networks we work with official APIs, licensed providers or accounts you own and authorise."}, {"q": "Is scraping public social media legal?", "a": "It depends on the country, the platform, how the data is accessed and whether it is personal. Courts have reached different results, so we review each request and suggest legal advice for sensitive uses."}, {"q": "Can you measure brand sentiment without usernames?", "a": "Yes. Sentiment and themes can be reported in total, without identifying who wrote each post."}, {"q": "Can I connect my own social accounts?", "a": "Yes, through the platform's official authorisation process."}]
+related: [{"name": "News and media", "url": "/services/news-media-scraping/"}, {"name": "Review intelligence", "url": "/review-intelligence/"}, {"name": "Data collection policy", "url": "/compliance/"}]
+sources: ["News sites", "Blogs", "Public forums", "Podcast directories", "Official platform APIs"]
+sample: "{\n  \"brand\": \"Sample Audio\",\n  \"topic\": \"Battery life\",\n  \"source_type\": \"forum\",\n  \"published\": \"2026-12-18\",\n  \"sentiment\": \"negative\",\n  \"mentions_this_week\": 42,\n  \"change_vs_last_week\": 0.31,\n  \"source_url\": \"https://example.com/thread/1204\"\n}"
 ---
-
-## Social Media Data Scraping Services
-
-**Transform social conversations into actionable brand intelligence and market insights.**
-
-Extract comprehensive social media data including posts, comments, profiles, engagement metrics, trends, and audience insights from major social platforms.
-
-## Intelligence Categories
-
-### Content Intelligence
-- **Posts & Content**: Text, images, videos, hashtags, timestamps, engagement metrics
-- **Content Performance**: Engagement rates, reach, impressions, viral content analysis
-- **Trends & Hashtags**: Trending topics, hashtag performance, viral content patterns
-
-### Audience Intelligence
-- **User Profiles**: Bio, followers, following, posts count, verification status, account type
-- **Influencer Data**: Influencer profiles, engagement rates, audience demographics, authenticity scores
-- **Audience Insights**: Follower growth, engagement patterns, audience interests
-
-### Engagement Intelligence
-- **Comments & Interactions**: Comments, likes, shares, reactions, replies, engagement quality
-- **Conversation Analysis**: Thread depth, reply patterns, community engagement
-- **Sentiment Analysis**: Brand mentions, sentiment scores, conversation tone, crisis detection
-
-## Who is this for?
-
-> **Brand Managers** - Track brand mentions, monitor reputation in real-time, and respond to conversations to protect and enhance brand image across social platforms.
-
-> **Marketing Agencies** - Monitor competitor activity, analyze strategies, benchmark performance, and identify trending content to optimize client campaigns.
-
-> **Influencer Marketers** - Find authentic influencers, analyze engagement rates, identify collaboration opportunities, and verify audience demographics for better campaign ROI.
-
-> **Market Researchers** - Understand audience preferences, track trends, analyze conversations, and gain consumer insights to inform business decisions.
-
-## Tech Call-out
-
-**Account Rotation & Session Handling**: We manage multiple authenticated accounts and handle complex session management for platforms like Instagram and TikTok that require login. Our infrastructure rotates accounts and maintains sessions to ensure continuous data access while avoiding detection.
-
-## Platforms We Support
-
-LinkedIn, Twitter/X, Instagram, Facebook, TikTok, YouTube, Reddit, Pinterest, and social media platforms globally.
-
-## Why Choose Nextract
-
-- **Comprehensive Coverage**: Extract all relevant social media data in structured format
-- **Real-time Updates**: Get posts and engagement metrics as they happen
-- **Scalable**: Handle millions of posts and profiles across platforms
-- **Ethical**: Compliant scraping practices, respects platform terms of service
-- **Custom Solutions**: Tailored extraction workflows for your social media intelligence needs
-
-[Contact us](/contact/) to discuss your social media data requirements.
-
-
-
-

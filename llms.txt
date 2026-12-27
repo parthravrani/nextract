@@ -1,0 +1,26 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# Nextract
+
+> Nextract is an e-commerce data platform and custom data collection company. It offers self-serve product, price, seller, stock and ranking data by dashboard, Excel or API, and custom data projects for other industries.
+
+Self-serve platforms: Amazon, Flipkart, Walmart, eBay, Etsy and Croma. Other sources are custom projects, reviewed for feasibility and legal risk before work starts. Nextract is independent of the platforms named here.
+
+## Main pages
+- [Platform](https://nextract.dev/products/)
+- [Custom Solutions](https://nextract.dev/enterprise/)
+- [Pricing](https://nextract.dev/pricing/)
+- [API](https://nextract.dev/apis/)
+- [FAQ](https://nextract.dev/faq/)
+- [Data collection policy](https://nextract.dev/compliance/)
+- [Terms of Service](https://nextract.dev/terms/)
+- [Privacy Policy](https://nextract.dev/privacy/)
+- [SLA](https://nextract.dev/sla/)
+- [Contact](https://nextract.dev/contact/)
+
+## Industries and platforms
+{% for v in site.data.verticals %}- [{{ v.name }}](https://nextract.dev{{ v.url }}){% if v.platforms %}: {% for p in v.platforms %}[{{ p.name }}](https://nextract.dev{{ p.url }}){% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}
+{% endfor %}

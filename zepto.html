@@ -1,97 +1,20 @@
 ---
-layout: default
-title: "Zepto Grocery Data, Pricing & Availability"
-description: "Extract Zepto product listings, pricing, inventory status, and delivery zone data. Track via the Nextract API, Dashboard, or scheduled Excel reports."
-keywords: "zepto scraper, zepto data, zepto pricing, zepto grocery data, zepto data extraction"
-og_description: "Extract Zepto product listings, pricing, inventory status, and delivery zone data. Track via the Nextract API, Dashboard, or scheduled Excel reports."
-twitter_description: "Extract Zepto product listings, pricing, inventory. Custom scraping for quick commerce competitive analysis."
-canonical_url: "https://nextract.dev/zepto/"
+layout: "solution"
+title: "Zepto Product, Price & Stock Data | Nextract"
+description: "Zepto prices, pack sizes, stock and search visibility by location, compared with other quick commerce apps. Custom data feeds for brands."
+h1: "Zepto data for quick commerce category teams"
+short_name: "Zepto"
+answer: "Access structured, publicly available Zepto data through custom feeds by location, covering price, pack size, availability and search position. The output can sit beside other quick commerce apps in the same format."
+fields_title: "What Zepto data can you get?"
+uses_title: "How teams use Zepto data"
+watch_title: "What to know about Zepto data"
+boundary: "user accounts, baskets, order data or internal store information."
+parent_url: "/quick-commerce/"
+parent_name: "Quick commerce"
+fields: [{"name": "Product", "detail": "Name, brand, variant, pack size and category."}, {"name": "Price", "detail": "MRP, selling price, discount and unit price."}, {"name": "Availability", "detail": "Stock status for each agreed location."}, {"name": "Search", "detail": "Position by keyword, with sponsored results marked."}, {"name": "Offers", "detail": "Visible product or cart offers and their conditions."}, {"name": "Assortment", "detail": "Products added or removed since the last check."}]
+uses: [{"name": "Cross-app parity", "detail": "Find products priced differently on Zepto and other apps."}, {"name": "Assortment gaps", "detail": "List competitor products sold in areas where yours are absent."}, {"name": "Search share", "detail": "Measure how much of page one your brand holds."}, {"name": "Pack strategy", "detail": "Compare which sizes each brand offers for fast delivery."}]
+watch: [{"name": "Prices can differ by area", "detail": "Averages hide local differences, so location is kept in every row."}, {"name": "Pass or member prices", "detail": "They are stored apart from the standard price when publicly visible."}, {"name": "Search results shift", "detail": "Rank is best read as a weekly average, not from one check."}]
+faqs: [{"q": "Can Zepto prices be compared with Blinkit and Instamart?", "a": "Yes. We match products and pack sizes, then compare price and availability in the same locations."}, {"q": "Can I track search ranking on Zepto?", "a": "Yes. Provide your keywords and locations. We record organic and sponsored placement where labels are visible."}, {"q": "Is Zepto included in the self-serve platform?", "a": "Treat it as a custom source for now. Contact us and we will confirm feasibility and send a sample."}]
+related: [{"name": "Blinkit", "url": "/blinkit/"}, {"name": "BigBasket", "url": "/bigbasket/"}, {"name": "Quick commerce", "url": "/quick-commerce/"}]
+sample: "{\n  \"product\": \"Sample Oats 1 kg\",\n  \"mrp\": 210,\n  \"price\": 179,\n  \"unit_price\": 179,\n  \"unit\": \"INR/kg\",\n  \"keyword\": \"oats\",\n  \"search_rank\": 3,\n  \"sponsored\": false,\n  \"in_stock\": true,\n  \"pincode\": \"400076\"\n}"
 ---
-
-<main>
-    <!-- Hero -->
-    <section class="min-h-[90vh] flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-orange-50 via-white to-blue-50">
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-orange-600/10 blur-[120px] animate-pulse"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-600/10 blur-[120px] animate-pulse" style="animation-delay: 1s;"></div>
-        </div>
-        <div class="container mx-auto px-6 max-w-7xl relative z-10">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-6">Zepto Data</div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-gray-900 mb-8 leading-[1.05] tracking-tight">
-                    Zepto Grocery Data,<br/>
-                    <span class="bg-gradient-to-r from-orange-600 to-blue-600 bg-clip-text text-transparent">Pricing & Availability</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl leading-relaxed">
-                    Extract product listings, pricing, inventory status, and delivery zone data. Track via the Nextract API, Dashboard, or scheduled Excel reports.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
-                    <a href="https://app.getnextract.com/register" class="px-10 py-5 bg-gray-900 text-white font-bold text-lg hover:bg-blue-600 transition-all">Get started</a>
-                    <a href="/enterprise/" class="px-10 py-5 border-2 border-gray-900 text-gray-900 font-bold text-lg hover:bg-gray-900 hover:text-white transition-all">Enterprise solutions →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- What Data We Extract -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">What you get</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Zepto Data Fields</h2>
-            </div>
-            <div class="max-w-4xl mx-auto">
-                <p class="text-xl text-gray-600 mb-8">Product listings, prices, discount offers, availability, delivery ETA, dark store coverage, category data, brand-level data — for FMCG pricing benchmarks and quick commerce competitive analysis.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Use Cases -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Use Cases</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">How Teams Use Zepto Data</h2>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">FMCG Brand Pricing Benchmarks</h3><p class="text-gray-600">Compare pricing vs Blinkit and Instamart.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Availability Monitoring</h3><p class="text-gray-600">Track stock across zones.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Quick Commerce Competitive Analysis</h3><p class="text-gray-600">Benchmark against Blinkit and others.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Zone Expansion Research</h3><p class="text-gray-600">Analyze delivery coverage.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Get Started -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Get started</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Up and running in minutes</h2>
-            </div>
-            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-                <div><div class="text-6xl font-black text-gray-200 mb-6">01</div><h3 class="text-xl font-bold text-gray-900 mb-3">Create an account</h3><p class="text-gray-600">Create an account and buy a prepaid pack. Leftover tokens expire at cycle end.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">02</div><h3 class="text-xl font-bold text-gray-900 mb-3">Add your products</h3><p class="text-gray-600">Drop in ASINs, keywords, or categories you want to track.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">03</div><h3 class="text-xl font-bold text-gray-900 mb-3">Pick your delivery</h3><p class="text-gray-600">API, Dashboard, or scheduled Excel — your choice.</p></div>
-                <div><div class="text-6xl font-black text-blue-600 mb-6">04</div><h3 class="text-xl font-bold text-gray-900 mb-3">Data on autopilot</h3><p class="text-gray-600">Fresh data lands on your schedule, every time.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Nextract -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Why Nextract</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Built for Zepto</h2>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-orange-50 flex items-center justify-center"><i class="ri-timer-flash-line text-orange-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Quick Commerce Focus</h3><p class="text-gray-600">We extract from Zepto's app and web.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center"><i class="ri-database-2-line text-blue-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Structured Output</h3><p class="text-gray-600">JSON, CSV, or your format.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-orange-50 flex items-center justify-center"><i class="ri-line-chart-line text-orange-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Competitive Benchmarking</h3><p class="text-gray-600">Compare with Blinkit, Instamart.</p></div></div>
-            </div>
-        </div>
-    </section>
-
-    {% include contact-section.html %}
-</main>

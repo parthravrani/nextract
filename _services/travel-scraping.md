@@ -1,46 +1,16 @@
 ---
-layout: product-page
-title: "Travel Data Extraction: Flights, Hotels & Rentals"
-description: "Extract flight prices, hotel rates (700K+ properties), car rentals from Expedia, Booking.com, Airbnb. Real-time dynamic pricing and availability."
-keywords: "travel scraping, flight data extraction, travel deals scraping, car rental scraping, travel intelligence, booking data"
-order: 8
+layout: "solution"
+title: "Flight & Travel Price Data Collection | Nextract"
+description: "Public fares, routes, baggage rules and package prices for travel teams, collected by route, travel date and point of sale. Sample before you commit."
+h1: "Travel and fare data for pricing teams"
+short_name: "Travel and flights"
+answer: "Monitor publicly available fares, schedules, baggage rules and holiday package prices from airline and travel sites. Every fare is stored with its route, travel date, search date and currency, so you can see how prices move as departure approaches."
+boundary: "passenger details, booking references, seat holds or fares behind an agent or member login."
+fields: [{"name": "Fares", "detail": "Base fare, taxes and total when shown separately, with currency and cabin."}, {"name": "Routes and schedules", "detail": "Origin, destination, departure and arrival times, stops, duration and operating carrier."}, {"name": "Fare rules", "detail": "Cabin and checked baggage, change fees and refund terms displayed with the fare."}, {"name": "Packages and activities", "detail": "Inclusions, duration, start dates, price per person and rating."}, {"name": "Bus and rail listings", "detail": "Operator, seat type, timings and fare, where publicly searchable."}, {"name": "Search context", "detail": "Days before departure, trip type, passenger count and point of sale."}]
+uses: [{"name": "Fare benchmarking", "detail": "Compare your price with other sellers on the same route and date."}, {"name": "Booking curves", "detail": "Learn how fares change from 90 days out to the day before travel."}, {"name": "Package comparison", "detail": "Break packages into nights, meals and transfers before comparing price."}, {"name": "Route planning", "detail": "Watch new routes, frequency changes and typical fare levels."}]
+watch: [{"name": "Fares depend on the search", "detail": "Date, trip type, passenger count and country all change the result, so each is stored with the price."}, {"name": "Volume grows quickly", "detail": "50 routes across 30 dates is 1,500 searches per run. We help choose the dates that matter."}, {"name": "Cheapest is not comparable", "detail": "A bare fare and one with baggage are different products, so inclusions are captured too."}]
+faqs: [{"q": "Can you track fares for specific routes?", "a": "Yes. Give us the origin and destination pairs, the travel dates or booking windows, and the currency or country to search from."}, {"q": "Do you make bookings or hold seats?", "a": "No. We only read publicly displayed information. We do not start bookings or hold inventory."}, {"q": "Can I get historical fares?", "a": "History builds from the day collection starts. We do not present estimated past fares as collected data."}, {"q": "Can baggage and refund rules be included?", "a": "Yes, when the site displays them with the fare."}]
+related: [{"name": "Hotels", "url": "/services/hotel-scraping/"}, {"name": "Car rental", "url": "/services/car-rental-scraping/"}]
+sources: ["Airline websites", "Online travel agencies", "Fare comparison sites", "Tour operators", "Bus and rail operators"]
+sample: "{\n  \"origin\": \"BLR\",\n  \"destination\": \"DXB\",\n  \"depart_date\": \"2027-02-14\",\n  \"days_to_departure\": 56,\n  \"carrier\": \"Sample Air\",\n  \"stops\": 0,\n  \"cabin\": \"Economy\",\n  \"fare\": 14850,\n  \"taxes\": 3120,\n  \"total\": 17970,\n  \"currency\": \"INR\",\n  \"checked_bag_kg\": 25,\n  \"collected_at\": \"2026-12-20T06:00:00Z\"\n}"
 ---
-
-## Travel Data Scraping Services
-
-Extract comprehensive travel data including flight prices, hotel rates, car rental prices, travel deals, and booking information from major travel platforms.
-
-## What We Extract
-
-- **Flight Data**: Routes, prices, schedules, airlines, availability, baggage fees
-- **Hotel Data**: Rates, availability, amenities, reviews, location, booking policies
-- **Car Rental Data**: Prices, vehicle types, availability, rental terms, insurance options
-- **Travel Deals**: Promotions, discounts, package deals, seasonal offers
-- **Destination Data**: Destination information, attractions, weather, travel guides
-- **Booking Data**: Booking policies, cancellation terms, payment options
-
-## Use Cases
-
-- **Price Intelligence**: Monitor competitor pricing, optimize rates, dynamic pricing strategies
-- **Travel Aggregation**: Power metasearch engines, travel aggregators, booking platforms
-- **Market Research**: Analyze travel trends, seasonal patterns, demand forecasting
-- **Deal Monitoring**: Track promotions, identify best deals, optimize travel costs
-- **Travel Tech Platforms**: Power travel apps, booking engines, travel management systems
-
-## Platforms We Support
-
-Expedia, Booking.com, Kayak, Skyscanner, Google Flights, Airbnb, TripAdvisor, MakeMyTrip, and travel platforms globally.
-
-## Why Choose Nextract
-
-- **Real-time Pricing**: Get price updates as they change on platforms
-- **Comprehensive Coverage**: Extract all relevant travel data in structured format
-- **Scalable**: Handle thousands of routes, hotels, and rentals across platforms
-- **Reliable**: High uptime commitment ensures continuous data flow for your travel tech
-- **Custom Solutions**: Tailored extraction workflows for your travel platform needs
-
-[Contact us](/contact/) to discuss your travel data requirements.
-
-
-
-

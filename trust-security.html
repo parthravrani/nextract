@@ -1,148 +1,40 @@
 ---
-layout: default
-title: "Trust & Security — Nextract"
-description: "How Nextract handles data security, privacy, and ethical data practices. AWS and Cloudflare infrastructure. GDPR-aligned. Public marketplace data only."
-keywords: "nextract security, data privacy nextract, gdpr commerce data api, ethical data extraction india"
-og_description: "Nextract's commitment to security, privacy, compliance, and ethical data practices."
+layout: legal
+title: "Trust and Security | Nextract"
+description: "How Nextract Data Solutions Private Limited protects accounts, handles public business data, and points to the privacy, terms, SLA and compliance documents."
 permalink: /trust-security/
+kicker: "Company"
+heading: "Trust and security"
+summary: "A short account of how we protect customer accounts and what we will not claim. The binding rules are in the legal documents linked below."
+updated: "27 December 2026"
+toc:
+  - {id: account, label: "Accounts and access"}
+  - {id: data, label: "What we collect from sources"}
+  - {id: privacy, label: "Customer personal data"}
+  - {id: reliability, label: "Reliability"}
+  - {id: claims, label: "What we do not claim"}
+  - {id: contact, label: "Contact"}
 ---
+<h2 id="account">Accounts and access</h2>
+<p>The website and application are served over HTTPS. Access to production systems is limited to people who need it to operate the service. Treat API keys as secrets. If a key or password may have been exposed, email us and we will help you secure the account.</p>
+<p>We do not publish a detailed infrastructure diagram. If a custom agreement requires a security questionnaire, we answer it under confidentiality.</p>
 
-<style>
-:root {
-  --dk:#09090b; --dk1:#0f0f12; --dk-b:rgba(255,255,255,0.07);
-  --dk-txt:#f4f4f5; --dk-mut:#71717a;
-  --lt:#ffffff; --lt1:#fafafa; --lt-b:#e4e4e7;
-  --lt-txt:#09090b; --lt-mut:#71717a;
-  --blue:#3b82f6; --orange:#f97316; --green:#22c55e;
-}
-.nx-wrap  { max-width:1280px; margin:0 auto; padding:0 1.5rem; }
-.nx-label { font-size:10px; font-weight:800; letter-spacing:0.18em; text-transform:uppercase; }
-.nx-grad  { background:linear-gradient(110deg,var(--blue) 0%,#8b5cf6 48%,var(--orange) 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
-.orb { position:absolute; border-radius:50%; pointer-events:none; filter:blur(80px); }
-.orb-blue { background:radial-gradient(circle,rgba(59,130,246,0.2) 0%,transparent 70%); }
-.nx-grid-bg { background-image:linear-gradient(rgba(255,255,255,0.024) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.024) 1px,transparent 1px); background-size:80px 80px; }
+<h2 id="data">What we collect from sources</h2>
+<p>The platform and custom projects focus on publicly visible business information, such as product prices, stock, rankings, menus and rates. We do not offer collection that needs someone else’s login, and we do not offer personal contact lists. The rules are set out in the <a href="{{ '/compliance/' | relative_url }}">data collection policy</a>.</p>
 
-.ts-card { background:var(--lt); border:1px solid var(--lt-b); border-radius:8px; padding:2rem 1.75rem; }
-.ts-icon { width:40px; height:40px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:18px; margin-bottom:1rem; flex-shrink:0; }
-.ts-title { font-size:1rem; font-weight:900; color:var(--lt-txt); letter-spacing:-0.02em; margin-bottom:0.5rem; }
-.ts-body  { font-size:0.83rem; color:var(--lt-mut); line-height:1.7; }
+<h2 id="privacy">Customer personal data</h2>
+<p>We collect the account, billing, support and usage data described in the <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>. We do not sell personal data. Contact forms are processed by Formspree. Website analytics are provided by Google Analytics. Payments are handled by a payment processor.</p>
 
-.ts-pill { display:inline-flex; align-items:center; gap:6px; font-size:10px; font-weight:800; padding:0.3rem 0.75rem; border-radius:4px; }
-</style>
+<h2 id="reliability">Reliability</h2>
+<p>We monitor collection jobs, retry failed fetches, and repair parsers when a supported source changes. Support commitments are in the <a href="{{ '/sla/' | relative_url }}">SLA</a>. We do not currently publish a public status page or a numeric uptime guarantee for self-serve packs.</p>
 
-<main>
+<h2 id="claims">What we do not claim</h2>
+<ul>
+<li>We do not claim ISO 27001, SOC 2, or GDPR certification.</li>
+<li>We do not claim that every public website may lawfully be collected in every country.</li>
+<li>We do not claim affiliation with the marketplaces and platforms named on this site.</li>
+</ul>
 
-<!-- ═══════════════════════════════════════════
-     HERO — DARK
-═══════════════════════════════════════════ -->
-<section style="background:var(--dk);padding:8rem 0 6rem;position:relative;overflow:hidden;">
-    <div class="orb orb-blue" style="width:700px;height:700px;top:50%;left:50%;transform:translate(-80%,-50%);opacity:0.8;"></div>
-    <div style="position:absolute;border-radius:50%;pointer-events:none;filter:blur(80px);width:500px;height:500px;top:50%;left:50%;transform:translate(15%,-50%);background:radial-gradient(circle,rgba(249,115,22,0.15) 0%,transparent 70%);"></div>
-    <div class="nx-grid-bg" style="position:absolute;inset:0;opacity:0.5;pointer-events:none;"></div>
-
-    <div class="nx-wrap" style="position:relative;z-index:1;text-align:center;">
-        <p class="nx-label" style="color:var(--dk-mut);margin-bottom:1.25rem;">Trust & Security</p>
-        <h1 style="font-size:clamp(3rem,7vw,5.5rem);font-weight:900;line-height:1;letter-spacing:-0.05em;color:var(--dk-txt);margin-bottom:1.5rem;">
-            Built to be<br/><span class="nx-grad">trusted.</span>
-        </h1>
-        <p style="font-size:1rem;color:var(--dk-mut);max-width:30rem;margin:0 auto 2rem;line-height:1.7;">
-            How we protect your account, handle data responsibly, and operate as an ethical commerce intelligence platform.
-        </p>
-        <p style="font-size:11px;color:var(--dk-mut);">Last updated: {{ 'now' | date: "%B %d, %Y" }}</p>
-    </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     STATUS PILLS — LIGHT
-═══════════════════════════════════════════ -->
-<section style="background:var(--lt1);padding:3rem 0;border-top:1px solid var(--lt-b);border-bottom:1px solid var(--lt-b);">
-    <div class="nx-wrap">
-        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:0.75rem;justify-content:center;">
-            <div class="ts-pill" style="background:rgba(34,197,94,0.08);color:var(--green);border:1px solid rgba(34,197,94,0.2);"><i class="ri-checkbox-circle-line"></i> AWS infrastructure</div>
-            <div class="ts-pill" style="background:rgba(34,197,94,0.08);color:var(--green);border:1px solid rgba(34,197,94,0.2);"><i class="ri-checkbox-circle-line"></i> Cloudflare-protected</div>
-            <div class="ts-pill" style="background:rgba(34,197,94,0.08);color:var(--green);border:1px solid rgba(34,197,94,0.2);"><i class="ri-checkbox-circle-line"></i> HTTPS everywhere</div>
-            <div class="ts-pill" style="background:rgba(34,197,94,0.08);color:var(--green);border:1px solid rgba(34,197,94,0.2);"><i class="ri-checkbox-circle-line"></i> Public data only</div>
-            <div class="ts-pill" style="background:rgba(234,179,8,0.08);color:#a16207;border:1px solid rgba(234,179,8,0.2);"><i class="ri-time-line"></i> GDPR-aligned (in progress)</div>
-        </div>
-    </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════
-     CONTENT — LIGHT
-═══════════════════════════════════════════ -->
-<section style="background:var(--lt);padding:5rem 0;">
-    <div class="nx-wrap" style="max-width:900px;">
-
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem;" class="ts-grid">
-
-            <div class="ts-card">
-                <div class="ts-icon" style="background:rgba(59,130,246,0.08);color:var(--blue);"><i class="ri-lock-line"></i></div>
-                <div class="ts-title">Account & API security</div>
-                <div class="ts-body">All API keys are scoped, rotatable, and transmitted over HTTPS only. Credentials are hashed at rest. Sessions are token-based with short expiry. You can revoke any key instantly from your dashboard.</div>
-            </div>
-
-            <div class="ts-card">
-                <div class="ts-icon" style="background:rgba(34,197,94,0.08);color:var(--green);"><i class="ri-shield-check-line"></i></div>
-                <div class="ts-title">Infrastructure</div>
-                <div class="ts-body">Nextract runs on AWS with Cloudflare in front for DDoS protection, WAF, and rate limiting. Data in transit is encrypted via TLS 1.2+. Storage is encrypted at rest using AES-256.</div>
-            </div>
-
-            <div class="ts-card">
-                <div class="ts-icon" style="background:rgba(249,115,22,0.08);color:var(--orange);"><i class="ri-eye-off-line"></i></div>
-                <div class="ts-title">Data privacy</div>
-                <div class="ts-body">We collect only what's necessary to operate the platform — your email, billing info, and API usage. We don't sell your data or share it with third parties outside of essential service providers. See our <a href="{{ '/privacy/' | relative_url }}" style="color:var(--blue);font-weight:700;">Privacy Policy</a>.</div>
-            </div>
-
-            <div class="ts-card">
-                <div class="ts-icon" style="background:rgba(139,92,246,0.08);color:#8b5cf6;"><i class="ri-scales-line"></i></div>
-                <div class="ts-title">Compliance</div>
-                <div class="ts-body">We follow GDPR principles for all user account data — lawful basis, data minimisation, and right to deletion. We are working toward full certification. For enterprise compliance questions, reach out directly. See <a href="{{ '/compliance/' | relative_url }}" style="color:var(--blue);font-weight:700;">compliance details</a>.</div>
-            </div>
-
-            <div class="ts-card">
-                <div class="ts-icon" style="background:rgba(59,130,246,0.08);color:var(--blue);"><i class="ri-database-line"></i></div>
-                <div class="ts-title">What data we collect</div>
-                <div class="ts-body">Nextract collects publicly available product data from marketplaces — prices, titles, stock status, rankings, and seller info. We do not collect personal consumer data. All sources are publicly accessible without authentication.</div>
-            </div>
-
-            <div class="ts-card">
-                <div class="ts-icon" style="background:rgba(34,197,94,0.08);color:var(--green);"><i class="ri-robot-line"></i></div>
-                <div class="ts-title">Ethical data practices</div>
-                <div class="ts-body">We respect platform guidelines, rate limits, and terms of service. Our crawlers use managed proxy rotation with human-like pacing — not brute-force scraping. We focus exclusively on publicly available commerce data for legitimate business intelligence.</div>
-            </div>
-
-        </div>
-
-        <!-- Reliability block -->
-        <div style="background:var(--lt1);border:1px solid var(--lt-b);border-radius:8px;padding:2rem 2.25rem;">
-            <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;">
-                <div style="width:40px;height:40px;border-radius:8px;background:rgba(59,130,246,0.08);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;"><i class="ri-pulse-line"></i></div>
-                <div class="ts-title" style="margin:0;">Service reliability</div>
-            </div>
-            <div class="ts-body" style="margin-bottom:1rem;">We operate 24/7 crawl infrastructure with automated retries, failover, and alerting. API uptime is monitored continuously. For service level commitments, see our <a href="{{ '/sla/' | relative_url }}" style="color:var(--blue);font-weight:700;">SLA</a>.</div>
-            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
-                <div class="ts-pill" style="background:rgba(34,197,94,0.06);color:var(--green);border:1px solid rgba(34,197,94,0.15);"><i class="ri-checkbox-circle-line"></i> 24/7 crawl monitoring</div>
-                <div class="ts-pill" style="background:rgba(34,197,94,0.06);color:var(--green);border:1px solid rgba(34,197,94,0.15);"><i class="ri-checkbox-circle-line"></i> Automated retries on failure</div>
-                <div class="ts-pill" style="background:rgba(34,197,94,0.06);color:var(--green);border:1px solid rgba(34,197,94,0.15);"><i class="ri-checkbox-circle-line"></i> Status page</div>
-            </div>
-        </div>
-
-        <!-- Contact -->
-        <div style="margin-top:2rem;padding:1.5rem 2rem;border:1px solid var(--lt-b);border-radius:8px;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:space-between;">
-            <div>
-                <div style="font-size:0.88rem;font-weight:800;color:var(--lt-txt);margin-bottom:0.25rem;">Security questions or concerns?</div>
-                <div style="font-size:0.82rem;color:var(--lt-mut);">Reach us at <a href="mailto:hello@nextract.dev" style="color:var(--blue);font-weight:700;">hello@nextract.dev</a> — we reply within 2 hours on business days.</div>
-            </div>
-            <a href="{{ '/contact/' | relative_url }}" style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--blue);letter-spacing:0.04em;white-space:nowrap;">Contact us <i class="ri-arrow-right-line"></i></a>
-        </div>
-
-    </div>
-</section>
-
-</main>
-
-<style>
-@media(max-width:640px){ .ts-grid { grid-template-columns:1fr !important; } }
-</style>
+<h2 id="contact">Contact</h2>
+<p>Security or privacy questions: <a href="mailto:hello@nextract.dev">hello@nextract.dev</a>. We reply within one business day.</p>
+<p>Nextract Data Solutions Private Limited, Emaar The Palm Square, Unit 02-007, Sector 66, Gurugram 122102, India.</p>

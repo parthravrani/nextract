@@ -1,66 +1,19 @@
 ---
-layout: product-page
-title: "Price Intelligence: Competitive Pricing & Market Monitoring"
-description: "Monitor competitor pricing, optimize pricing strategy, implement dynamic pricing. Comprehensive price intelligence solutions. Real-time monitoring. Get started."
-keywords: "price intelligence, competitive pricing, price monitoring, dynamic pricing, pricing strategy, price optimization"
-order: 2
+layout: "solution"
+title: "Price Intelligence for E-commerce Teams | Nextract"
+description: "Track competitor prices, offers and unit prices on matched products, with alerts and history your pricing team can use each week."
+h1: "Price intelligence your team can act on"
+short_name: "Price intelligence"
+answer: "Price intelligence means collecting competitor prices, matching them to your products and using the result to set prices. Nextract supplies the matched data and history. Your team keeps control of the pricing rules."
+fields_title: "What should a price record contain?"
+uses_title: "Decisions it supports"
+self_serve: true
+parent_url: "/intelligence/"
+parent_name: "Commerce intelligence"
+fields: [{"name": "Base price", "detail": "The normal selling price without conditional offers."}, {"name": "Offer price", "detail": "Coupon, bank and quantity offers stored separately."}, {"name": "Unit price", "detail": "Price per kg, litre or piece for different packs."}, {"name": "Seller", "detail": "Who is offering the price and how the order is fulfilled."}, {"name": "Availability", "detail": "Whether the product could be bought at that price."}, {"name": "Time and place", "detail": "When and where the price was seen."}]
+uses: [{"name": "Weekly repricing", "detail": "Focus on products where the gap crossed your chosen limit."}, {"name": "Promotion planning", "detail": "See rival discount patterns before you fund an offer."}, {"name": "MAP monitoring", "detail": "Build a dated list of adverts below your agreed price."}, {"name": "Margin protection", "detail": "Find products priced lower than necessary."}]
+watch: [{"name": "Ignore unavailable prices", "detail": "A low price means little when nobody can buy the item."}, {"name": "Do not follow every change", "detail": "Use a minimum gap and time limit to avoid a price war."}, {"name": "Pricing laws still apply", "detail": "Seek advice before using automated rules or agreements about resale prices."}]
+faqs: [{"q": "What is price intelligence?", "a": "It is the process of collecting and comparing market prices to support pricing decisions."}, {"q": "How often should competitor prices be checked?", "a": "Daily suits most products. Check key items more often during sales, and stable categories weekly."}, {"q": "Can Nextract change my prices automatically?", "a": "Nextract supplies the data. Your pricing tool or team applies the change using your own rules."}]
+related: [{"name": "Buy Box monitoring", "url": "/buy-box-monitoring/"}, {"name": "Promotional velocity", "url": "/promotional-velocity/"}, {"name": "Product matching guide", "url": "/blog/product-matching-guide/"}]
+sample: "{\n  \"your_sku\": \"SKU-1042\",\n  \"your_price\": 1599,\n  \"competitor_price\": 1449,\n  \"gap_pct\": 10.4,\n  \"currency\": \"INR\",\n  \"competitor_in_stock\": true,\n  \"match_confidence\": \"high\",\n  \"checked_at\": \"2026-12-20T09:00:00+05:30\"\n}"
 ---
-
-## Price Intelligence
-
-Monitor competitor pricing, optimize your pricing strategy, and implement dynamic pricing with comprehensive price intelligence solutions.
-
-## Intelligence Services
-
-### Competitor Price Monitoring
-- **Real-time Tracking**: Track competitor prices in real-time across multiple platforms
-- **Price Alerts**: Get alerts when competitors change prices
-- **Price History**: Analyze price trends, identify patterns, predict future pricing
-- **Multi-platform Coverage**: Monitor prices across Amazon, Walmart, Target, and more
-
-### Price Optimization
-- **Market-based Pricing**: Set prices based on market conditions and competitor pricing
-- **Dynamic Pricing**: Implement dynamic pricing strategies that adjust automatically
-- **Profit Optimization**: Optimize prices to maximize profit while remaining competitive
-- **A/B Testing**: Test different pricing strategies and measure results
-
-### Competitive Analysis
-- **Price Positioning**: Understand your price position relative to competitors
-- **Promotion Tracking**: Monitor competitor promotions, discounts, and deals
-- **Market Share Analysis**: Analyze market share based on pricing strategies
-- **Benchmarking**: Benchmark your pricing against industry standards
-
-### Pricing Strategy
-- **Strategy Development**: Develop pricing strategies based on market intelligence
-- **Implementation Support**: Support for implementing pricing strategies
-- **Performance Monitoring**: Monitor pricing strategy performance and adjust as needed
-- **Expert Consultation**: Expert consultation on pricing strategies and best practices
-
-## Use Cases
-
-- **E-commerce Retailers**: Optimize pricing, track competitors, maximize profit
-- **Marketplaces**: Implement dynamic pricing, monitor market conditions
-- **Brands**: Monitor unauthorized sellers, protect brand pricing integrity
-- **Investors**: Analyze pricing trends, identify investment opportunities
-- **Market Researchers**: Conduct pricing research, analyze market dynamics
-
-## Deliverables
-
-- **Price Dashboards**: Real-time dashboards with competitor pricing and market trends
-- **Price Reports**: Comprehensive reports with pricing analysis and recommendations
-- **Price Alerts**: Real-time alerts for price changes and market events
-- **APIs**: Access price intelligence data via APIs for integration with your systems
-
-## Why Choose Nextract
-
-- **Comprehensive Coverage**: Monitor prices across hundreds of platforms and competitors
-- **Real-time Updates**: Get price updates as they happen in the market
-- **Expert Analysis**: Expert analysts to help interpret pricing data and generate insights
-- **Custom Solutions**: Tailored price intelligence solutions for your specific needs
-- **Actionable Insights**: Turn pricing data into actionable business intelligence
-
-[Contact us](/contact/) to discuss your price intelligence needs.
-
-
-
-

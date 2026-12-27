@@ -1,18 +1,17 @@
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://nextract.dev/sitemap.xml
+# AI search and assistant crawlers are welcome
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
 
-# Disallow admin, private, and draft areas
-Disallow: /_site/
-Disallow: /vendor/
-Disallow: /.jekyll-cache/
-Disallow: /.sass-cache/
-Disallow: /node_modules/
-Disallow: /generate-pdfs.js
-Disallow: /*.pdf$
-Disallow: /pitch-deck/
-Disallow: /pitch-deck copy/
-Disallow: /pitch-deck copy 2/
-Disallow: /scrava/subscribe/
+Sitemap: https://nextract.dev/sitemap.xml

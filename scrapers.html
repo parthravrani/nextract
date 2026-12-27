@@ -5,7 +5,8 @@ description: "Managed e-commerce scrapers for Amazon, Flipkart, and major storef
 keywords: "ecommerce scrapers, product data scraper, Amazon scraper, Flipkart scraper, managed scrapers, web scraper API, data extraction"
 permalink: /scrapers/
 og_title: "E-commerce Data Scrapers — Nextract"
-og_description: "Managed scraper infrastructure for 30+ platforms. You get clean structured data — we handle the scrapers."
+og_description: "Managed scraper infrastructure for major e-commerce marketplaces. You get clean structured data — we handle the scrapers."
+faqs: [{"q": "Should I build a scraper or buy the data?", "a": "Build when you need a few simple pages and have time to maintain them. Buying makes sense when sources change often, volume is high or the data feeds daily decisions."}, {"q": "Which marketplaces can I use without a custom project?", "a": "The self-serve platform lists Amazon, Flipkart, Walmart, eBay, Etsy and Croma. Other sources are reviewed as custom work."}, {"q": "What does maintenance include?", "a": "Monitoring, retries, repairs after layout changes and checks for missing or unusual values."}, {"q": "Is web scraping legal?", "a": "Collecting public facts is allowed in many situations, but the answer depends on the source, the method, the data and the country. We avoid logins, personal contact data and access controls."}]
 ---
 
 {% include sol-styles.html %}
@@ -19,7 +20,7 @@ og_description: "Managed scraper infrastructure for 30+ platforms. You get clean
             <span style="background:linear-gradient(135deg,#f97316,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">managed, so you don't have to.</span>
         </h1>
         <p style="font-size:1.05rem;color:#d4d4d8;max-width:600px;line-height:1.8;margin-bottom:2.5rem;">
-            Building and maintaining scrapers for e-commerce platforms is a full-time job. Nextract is managed scraping infrastructure — you get structured, clean data from 30+ marketplaces via API or Dashboard, without writing a single scraper.
+            Building and maintaining scrapers for e-commerce platforms is a full-time job. Nextract is managed scraping infrastructure — you get structured, clean data from major e-commerce marketplaces via API or Dashboard, without writing a single scraper.
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
             <a href="https://app.getnextract.com/register" class="btn-dk-primary">Get started <i class="ri-arrow-right-line"></i></a>
@@ -34,7 +35,7 @@ og_description: "Managed scraper infrastructure for 30+ platforms. You get clean
     <div class="nx-wrap">
         <div class="nx-label">DIY scrapers vs Nextract</div>
         <h2 class="nx-h2" style="max-width:480px;margin-bottom:2.5rem;">Stop building scrapers. Start using data.</h2>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem;">
             <div style="padding:2rem;border:1px solid #fca5a5;border-radius:12px;background:#fff5f5;">
                 <div style="font-size:10px;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:#ef4444;margin-bottom:1.25rem;">DIY scrapers</div>
                 {% assign pains = "Breaks every time a platform updates~IP bans and rate limiting headaches~Parser maintenance is a full-time role~No reliability or freshness guarantees~Schema inconsistencies across platforms~You pay for infra even when nothing's running" | split: "~" %}
@@ -47,7 +48,7 @@ og_description: "Managed scraper infrastructure for 30+ platforms. You get clean
             </div>
             <div style="padding:2rem;border:1px solid rgba(59,130,246,0.3);border-radius:12px;background:rgba(59,130,246,0.03);">
                 <div style="font-size:10px;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:#3b82f6;margin-bottom:1.25rem;">Nextract managed</div>
-                {% assign wins = "Auto-adapts when platforms change~Built-in rate limiting and IP rotation~Zero maintenance on your side~Freshness SLAs with alerts~Consistent schema across all platforms~Pay only for what you extract" | split: "~" %}
+                {% assign wins = "Auto-adapts when platforms change~Sensible request pacing and automatic retries~Zero maintenance on your side~Freshness SLAs with alerts~Consistent schema across all platforms~Pay only for what you extract" | split: "~" %}
                 {% for win in wins %}
                 <div style="display:flex;align-items:flex-start;gap:0.6rem;font-size:0.86rem;color:#1e3a5f;margin-bottom:0.6rem;line-height:1.5;">
                     <i class="ri-check-line" style="color:#3b82f6;font-size:1rem;flex-shrink:0;margin-top:0.05rem;"></i>
@@ -63,7 +64,7 @@ og_description: "Managed scraper infrastructure for 30+ platforms. You get clean
 <section style="background:#fafafa;padding:4rem 0;border-top:1px solid #e4e4e7;">
     <div class="nx-wrap">
         <div class="nx-label">Platforms covered</div>
-        <h2 class="nx-h2" style="max-width:480px;margin-bottom:1.75rem;">30+ marketplaces, one API.</h2>
+        <h2 class="nx-h2" style="max-width:480px;margin-bottom:1.75rem;">Major marketplaces, one API.</h2>
         <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
             {% assign platforms = "Amazon~Flipkart~eBay~Walmart~Etsy~Croma~Myntra~Nykaa~Meesho" | split: "~" %}
             {% for p in platforms %}

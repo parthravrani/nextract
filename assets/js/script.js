@@ -15,8 +15,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }, observerOptions);
 
-    // Observe all elements with reveal class
-    const revealElements = document.querySelectorAll('.reveal, .card-style, section > div');
+    // Only animate elements that opt in; page sections must stay visible without scrolling
+    const revealElements = document.querySelectorAll('.reveal');
     revealElements.forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(30px)';

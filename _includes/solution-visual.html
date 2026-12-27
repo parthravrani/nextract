@@ -1,0 +1,58 @@
+{% assign arch = include.arch %}
+{% if arch == 'marketplace' %}
+<div class="sv-preview">
+  <div class="sv-p-head"><span>{{ page.short_name }} · Sample view</span><span>Illustrative example</span></div>
+  <div class="sv-p-wrap">
+    <table class="sv-p-table">
+      <thead><tr><th>Product</th><th>Price</th><th>Buy Box</th><th>Stock</th></tr></thead>
+      <tbody>
+        <tr><td>Sample Earbuds</td><td>₹1,299</td><td>Sample Retail</td><td>In stock</td></tr>
+        <tr><td>Sample 4K TV 55&quot;</td><td>₹34,990</td><td>3P Seller B</td><td>In stock</td></tr>
+        <tr><td>Sample Protein 2kg</td><td>₹4,199</td><td>—</td><td>Out of stock</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% elsif arch == 'hyperlocal' %}
+<div class="sv-preview">
+  <div class="sv-p-head"><span>{{ page.short_name }} · By pincode</span><span>Illustrative example</span></div>
+  <div class="sv-p-wrap">
+    <table class="sv-p-table">
+      <thead><tr><th>Pincode</th><th>Price</th><th>ETA</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>560034 · Koramangala</td><td>₹189</td><td>11 min</td><td>In stock</td></tr>
+        <tr><td>400050 · Bandra West</td><td>₹195</td><td>14 min</td><td>In stock</td></tr>
+        <tr><td>110016 · Hauz Khas</td><td>—</td><td>16 min</td><td>Out of stock</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% elsif arch == 'food' %}
+<div class="sv-preview">
+  <div class="sv-p-head"><span>{{ page.short_name }} · Menu &amp; ratings</span><span>Illustrative example</span></div>
+  <div class="sv-p-wrap">
+    <table class="sv-p-table">
+      <thead><tr><th>Dish</th><th>Listed</th><th>Offer</th><th>ETA</th></tr></thead>
+      <tbody>
+        <tr><td>Paneer Tikka Bowl</td><td>₹299</td><td>₹249</td><td>28 min</td></tr>
+        <tr><td>Chicken Biryani (Reg)</td><td>₹329</td><td>₹279</td><td>34 min</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="sv-p-foot"><span>Delivery rating: 4.2 (4,120)</span><span>Dining rating: 3.8 (680)</span></div>
+</div>
+{% elsif arch == 'travel' %}
+<div class="sv-preview">
+  <div class="sv-p-head"><span>{{ page.short_name }} · Stay windows</span><span>Illustrative example</span></div>
+  <div class="sv-p-wrap">
+    <table class="sv-p-table">
+      <thead><tr><th>Window</th><th>Room / Fare</th><th>Terms</th><th>Total</th></tr></thead>
+      <tbody>
+        <tr><td>+7 days</td><td>Deluxe King</td><td>Free cancel</td><td>₹7,450</td></tr>
+        <tr><td>+30 days</td><td>Deluxe King</td><td>Breakfast incl.</td><td>₹6,890</td></tr>
+        <tr><td>+90 days</td><td>Deluxe King</td><td>Non-refundable</td><td>₹5,920</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Nextract — Amazon & E-commerce Data API"
+title: "Nextract: E-commerce Data Platform and Custom Web Data"
 description: "Get structured product data from Amazon and major e-commerce marketplaces. Live prices, Buy Box, stock, and listings via a single API. Prepaid packs from ₹249."
 keywords: "commerce data api, product data api, ecommerce data api, marketplace data api, amazon product api, amazon buy box api, flipkart api, real-time product data, web scraping api, data extraction api"
 og_description: "Real-time product data from Amazon and major e-commerce marketplaces. One API. Prepaid packs from ₹249. Leftover tokens expire at cycle end."
@@ -19,7 +19,7 @@ twitter_description: "Amazon & e-commerce data API — live prices, Buy Box, sto
   --dk-b:    rgba(255,255,255,0.07);
   --dk-bhi:  rgba(255,255,255,0.18);
   --dk-txt:  #f4f4f5;
-  --dk-mut:  #71717a;
+  --dk-mut:  #a1a1aa;
   --dk-dim:  #3f3f46;
   /* light palette */
   --lt:      #ffffff;
@@ -297,23 +297,26 @@ twitter_description: "Amazon & e-commerce data API — live prices, Buy Box, sto
         </h1>
 
         <p style="font-size:1rem;color:var(--dk-mut);max-width:32rem;margin:0 auto 2.5rem;line-height:1.7;">
-            Stop fighting broken scrapers and stale spreadsheets. Track prices, stock, and rankings — API, dashboard, or Excel.
+            Stop fighting broken scrapers and stale spreadsheets. Track prices, stock, and rankings — API, dashboard, or Excel. Use our ready-made platform, or let us build a custom data solution around your business.
         </p>
 
         <div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:2.5rem;">
             <a href="https://app.getnextract.com/register" class="btn-dk-primary">
-                <span>Get started</span>
+                <span>Start with the platform</span>
                 <i class="ri-arrow-right-line"></i>
             </a>
-            <a href="{{ '/pricing/' | relative_url }}" class="btn-dk-ghost">View pricing</a>
-            <a href="#api-demo" class="btn-dk-ghost">See API example</a>
+            <a href="{{ '/enterprise/' | relative_url }}" class="btn-dk-ghost">
+                <span>Discuss a custom project</span>
+                <i class="ri-arrow-right-line"></i>
+            </a>
         </div>
 
         <p style="font-size:11px;color:var(--dk-dim);text-align:center;margin-bottom:1.25rem;">Prepaid packs from ₹249. Leftover tokens expire at cycle end.</p>
 
         <div class="nx-hero-foot" style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:1.5rem;">
+            <a href="{{ '/pricing/' | relative_url }}">View pricing</a>
+            <a href="#api-demo">See API example</a>
             <a href="{{ '/apis/' | relative_url }}">API Reference</a>
-            <a href="{{ '/pricing/' | relative_url }}">Pricing</a>
             <a href="{{ '/contact/' | relative_url }}">Request a platform</a>
         </div>
     </div>
@@ -374,8 +377,75 @@ twitter_description: "Amazon & e-commerce data API — live prices, Buy Box, sto
         </div>
     </div>
 
-    <p style="text-align:center;font-size:10px;color:rgba(255,255,255,0.1);padding:0.6rem 0;letter-spacing:0.06em;font-weight:700;text-transform:uppercase;">Hover to pause · Live data via Nextract API</p>
+    <p style="text-align:center;font-size:10px;color:#8b8b94;padding:0.6rem 0;letter-spacing:0.06em;font-weight:700;text-transform:uppercase;">Hover to pause · Example data for illustration</p>
 </section>
+
+
+<!-- ═══════════════════════════════════════════
+     01c · TWO WAYS TO WORK WITH NEXTRACT — DARK
+     (Platform vs Custom, given equal weight right after the hero)
+═══════════════════════════════════════════ -->
+<section style="background:var(--dk);padding:6rem 0;border-top:1px solid var(--dk-b);">
+    <div class="nx-wrap">
+        <div style="margin-bottom:3.5rem;text-align:center;">
+            <p class="nx-label" style="color:var(--orange);margin-bottom:0.75rem;">Platform or custom — your choice</p>
+            <h2 class="nx-h2" style="color:var(--dk-txt);">Two ways to work<br/>with <span class="nx-grad">Nextract.</span></h2>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:stretch;" class="tw-grid">
+
+            <!-- Platform card -->
+            <div style="background:#0f0f12;border:1px solid rgba(59,130,246,0.35);padding:2.5rem;display:flex;flex-direction:column;">
+                <div style="display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:900;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);border:1px solid rgba(59,130,246,0.25);background:rgba(59,130,246,0.08);padding:0.3rem 0.7rem;margin-bottom:1.5rem;align-self:flex-start;">Platform</div>
+                <h3 style="font-size:1.45rem;font-weight:900;letter-spacing:-0.03em;color:var(--dk-txt);margin-bottom:0.75rem;line-height:1.25;">Ready to use, from day one.</h3>
+                <p style="font-size:0.88rem;color:var(--dk-mut);line-height:1.7;margin-bottom:1.75rem;">Track prices, stock, Buy Box, and rankings across Amazon, Flipkart, and more — through the dashboard, API, or scheduled Excel.</p>
+                <div style="display:flex;flex-direction:column;gap:0.85rem;margin-bottom:2rem;flex:1;">
+                    {% assign plat = "Dashboard, REST API & scheduled Excel~Prepaid packs from ₹249 — no lock-in~Monitoring, retries and layout changes handled~Live in minutes — no build required" | split: "~" %}
+                    {% for row in plat %}
+                    <div style="display:flex;align-items:flex-start;gap:10px;">
+                        <span style="width:18px;height:18px;border-radius:50%;background:rgba(59,130,246,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;"><i class="ri-check-line" style="color:var(--blue);font-size:11px;"></i></span>
+                        <span style="font-size:0.85rem;color:#a1a1aa;line-height:1.6;">{{ row }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+                <div style="display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;">
+                    <a href="https://app.getnextract.com/register" class="btn-dk-primary">
+                        <span>Start with the platform</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </a>
+                    <a href="{{ '/pricing/' | relative_url }}" style="font-size:11px;font-weight:800;color:var(--blue);letter-spacing:0.08em;text-transform:uppercase;">View pricing</a>
+                </div>
+            </div>
+
+            <!-- Custom card -->
+            <div style="background:#0f0f12;border:1px solid rgba(249,115,22,0.45);padding:2.5rem;display:flex;flex-direction:column;position:relative;overflow:hidden;">
+                <div style="position:absolute;top:-30px;right:-30px;width:220px;height:220px;background:radial-gradient(circle,rgba(249,115,22,0.12) 0%,transparent 70%);pointer-events:none;"></div>
+                <div style="display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:900;letter-spacing:0.1em;text-transform:uppercase;color:var(--orange);border:1px solid rgba(249,115,22,0.3);background:rgba(249,115,22,0.08);padding:0.3rem 0.7rem;margin-bottom:1.5rem;align-self:flex-start;position:relative;">Custom Solutions</div>
+                <h3 style="font-size:1.45rem;font-weight:900;letter-spacing:-0.03em;color:var(--dk-txt);margin-bottom:0.75rem;line-height:1.25;position:relative;">Public web data for any industry.</h3>
+                <p style="font-size:0.88rem;color:var(--dk-mut);line-height:1.7;margin-bottom:1.75rem;position:relative;">Beyond e-commerce — food aggregators, travel &amp; hotels, finance &amp; cards, real estate, jobs, or mobile apps. We scope it, sample it, build it, and run it for you.</p>
+                <div style="display:flex;flex-direction:column;gap:0.85rem;margin-bottom:2rem;flex:1;position:relative;">
+                    {% assign cust = "Public websites and mobile apps, after a source review~Food aggregators, travel, finance, real estate & more~Custom schemas, APIs & data models built to spec~Delivery to S3, SFTP, BigQuery, webhook, or Excel~AI & LLM training datasets in your format" | split: "~" %}
+                    {% for row in cust %}
+                    <div style="display:flex;align-items:flex-start;gap:10px;">
+                        <span style="width:18px;height:18px;border-radius:50%;background:rgba(249,115,22,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;"><i class="ri-check-line" style="color:var(--orange);font-size:11px;"></i></span>
+                        <span style="font-size:0.85rem;color:#a1a1aa;line-height:1.6;">{{ row }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+                <div style="position:relative;">
+                    <a href="{{ '/enterprise/' | relative_url }}" class="btn-dk-primary" style="background:#f97316 !important;color:#ffffff !important;">
+                        <span>Discuss your project</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </a>
+                    <p style="font-size:11px;color:var(--dk-dim);margin-top:1rem;">Scoped quote — you see a sample before you commit.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<style>@media(max-width:860px){.tw-grid{grid-template-columns:1fr !important;}}</style>
+
 
 
 <!-- ═══════════════════════════════════════════
@@ -414,7 +484,7 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
   <span class="tk">"rating"</span>:        <span class="tn">4.1</span>,
   <span class="tk">"review_count"</span>:  <span class="tn">218443</span>,
   <span class="tk">"in_stock"</span>:      <span class="tb">true</span>,
-  <span class="tk">"buy_box_seller"</span>:<span class="ts">"Cloudtail India"</span>
+  <span class="tk">"buy_box_seller"</span>:<span class="ts">"Sample Retail"</span>
 }</pre></div></div>
                 <div class="npanel" id="p-fk"><div class="nx-code-body"><pre><span class="tc"># Keyword search — Flipkart</span>
 <span class="tm">GET</span> <span class="tu">https://api.getnextract.com/v1/retail/product</span>
@@ -473,7 +543,7 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
             <div style="background:var(--lt1);border:1px solid var(--lt-b);padding:2.25rem 2rem;">
                 <div style="display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:900;letter-spacing:0.1em;text-transform:uppercase;color:#dc2626;border:1px solid rgba(220,38,38,0.2);background:rgba(220,38,38,0.04);padding:0.3rem 0.7rem;margin-bottom:1.75rem;">Building it yourself</div>
                 <div style="display:flex;flex-direction:column;gap:1rem;">
-                    {% assign pains = "Marketplaces redesign HTML every few months — your parser breaks silently~Variant listings, bundles, and combos each need completely different handling~Anti-bot blocks hit production with zero warning~BSR and Buy Box are only reliable with fresh sessions and rotating proxies~Bulk ASIN lists need a parallel worker queue, retry logic, and result storage~Your engineer becomes the scraper maintainer — forever" | split: "~" %}
+                    {% assign pains = "Marketplaces redesign HTML every few months — your parser breaks silently~Variant listings, bundles, and combos each need completely different handling~Collection fails in production with zero warning~BSR and Buy Box are only useful when checked often and consistently~Bulk ASIN lists need a parallel worker queue, retry logic, and result storage~Your engineer becomes the scraper maintainer — forever" | split: "~" %}
                     {% for pain in pains %}
                     <div style="display:flex;align-items:flex-start;gap:10px;">
                         <span style="width:18px;height:18px;border-radius:50%;background:rgba(220,38,38,0.08);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;"><i class="ri-close-line" style="color:#dc2626;font-size:11px;"></i></span>
@@ -494,7 +564,7 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
             <div style="background:var(--dk);border:1px solid rgba(59,130,246,0.25);padding:2.25rem 2rem;">
                 <div style="display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:900;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);border:1px solid rgba(59,130,246,0.25);background:rgba(59,130,246,0.08);padding:0.3rem 0.7rem;margin-bottom:1.75rem;">With Nextract</div>
                 <div style="display:flex;flex-direction:column;gap:1rem;">
-                    {% assign wins = "Stable, versioned schema — never breaks on your side regardless of marketplace changes~All product types handled and normalised to flat JSON every time~Managed proxy rotation and anti-bot infrastructure — zero CAPTCHA failures~Real BSR, Buy Box seller, and current pricing in every single response~Drop thousands of ASINs in one job — parallelism and retries all handled~Your engineers ship features, not scrapers" | split: "~" %}
+                    {% assign wins = "Stable, versioned schema — we handle marketplace layout changes~All product types handled and normalised to flat JSON every time~Managed collection infrastructure with monitoring and retries~Real BSR, Buy Box seller, and current pricing in every single response~Drop thousands of ASINs in one job — parallelism and retries all handled~Your engineers ship features, not scrapers" | split: "~" %}
                     {% for win in wins %}
                     <div style="display:flex;align-items:flex-start;gap:10px;">
                         <span style="width:18px;height:18px;border-radius:50%;background:rgba(59,130,246,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;"><i class="ri-check-line" style="color:var(--blue);font-size:11px;"></i></span>
@@ -548,7 +618,7 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
                         </div>
                         <div style="display:flex;justify-content:space-between;align-items:center;padding:0.38rem 0.75rem;border-bottom:1px solid #f4f4f5;">
                             <span style="color:#52525b;">Fire TV Stick 4K</span>
-                            <span style="display:flex;align-items:center;gap:6px;"><span style="color:#ef4444;font-weight:800;">₹14</span><span style="font-size:8px;background:rgba(239,68,68,0.08);color:#ef4444;padding:1px 4px;font-weight:700;">↓ −12%</span></span>
+                            <span style="display:flex;align-items:center;gap:6px;"><span style="color:#ef4444;font-weight:800;">₹4,499</span><span style="font-size:8px;background:rgba(239,68,68,0.08);color:#ef4444;padding:1px 4px;font-weight:700;">↓ −12%</span></span>
                         </div>
                         <div style="display:flex;justify-content:space-between;align-items:center;padding:0.38rem 0.75rem;">
                             <span style="color:#52525b;">Samsung S25 Ultra</span>
@@ -674,8 +744,8 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
             <div class="cell" style="display:flex;flex-direction:column;justify-content:space-between;">
                 <p class="nx-label" style="color:var(--dk-mut);margin-bottom:1rem;">Platforms live</p>
                 <div>
-                    <div class="nx-stat nx-grad" style="margin-bottom:0.5rem;">10+</div>
-                    <p style="font-size:0.8rem;color:var(--dk-mut);line-height:1.6;">Amazon, Flipkart, Walmart, eBay, Etsy, Croma and counting.</p>
+                    <div class="nx-stat nx-grad" style="margin-bottom:0.5rem;">6</div>
+                    <p style="font-size:0.8rem;color:var(--dk-mut);line-height:1.6;">Amazon, Flipkart, Walmart, eBay, Etsy and Croma. Others by custom project.</p>
                 </div>
                 <a href="{{ '/contact/' | relative_url }}" style="margin-top:1.5rem;font-size:11px;font-weight:800;color:var(--blue);letter-spacing:0.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:4px;">
                     Request a platform <i class="ri-add-line"></i>
@@ -703,7 +773,7 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
                             <div style="background:#0f0f12;padding:0.35rem 0.4rem;color:#3f3f46;font-weight:800;text-align:center;">Buy Box</div>
                             <div style="background:#0f0f12;padding:0.35rem 0.4rem;color:#3f3f46;font-weight:800;text-align:center;">Price</div>
                             <div style="background:var(--dk);padding:0.35rem 0.5rem;color:#71717a;white-space:nowrap;overflow:hidden;">B0CM5JV8LP</div>
-                            <div style="background:var(--dk);padding:0.35rem;text-align:center;color:var(--green);font-weight:800;">Cloudtail</div>
+                            <div style="background:var(--dk);padding:0.35rem;text-align:center;color:var(--green);font-weight:800;">Sample Retail</div>
                             <div style="background:var(--dk);padding:0.35rem;text-align:center;color:var(--green);font-weight:800;">₹899</div>
                             <div style="background:var(--dk);padding:0.35rem 0.5rem;color:#71717a;white-space:nowrap;overflow:hidden;">B0CHX1W1XY</div>
                             <div style="background:var(--dk);padding:0.35rem;text-align:center;color:var(--orange);font-weight:800;">3P seller</div>
@@ -729,6 +799,92 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
         </div>
     </div>
 </section>
+
+
+<!-- ═══════════════════════════════════════════
+     04b · WHAT WE CAN BUILD — LIGHT
+     (Custom Solutions examples + process, after the platform bento)
+═══════════════════════════════════════════ -->
+<section style="background:var(--lt1);padding:6rem 0;border-top:1px solid var(--lt-b);">
+    <div class="nx-wrap">
+        <div style="margin-bottom:3.5rem;">
+            <p class="nx-label" style="color:var(--orange);margin-bottom:0.75rem;">Custom Solutions</p>
+            <h2 class="nx-h2" style="color:var(--lt-txt);margin-bottom:1rem;">What we can build<br/><span class="nx-grad">for you.</span></h2>
+            <p style="font-size:0.88rem;color:var(--lt-mut);line-height:1.7;max-width:36rem;">If your data need doesn&rsquo;t fit the platform, we&rsquo;ll build it — on the same infrastructure, delivered your way.</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-bottom:4rem;" class="build-grid">
+
+            <a href="{{ '/enterprise/' | relative_url }}" class="nx-build-card" style="background:var(--lt);border:1px solid var(--lt-b);padding:2rem 1.75rem;text-decoration:none;display:flex;flex-direction:column;">
+                <span style="width:40px;height:40px;border-radius:8px;background:rgba(249,115,22,0.1);color:var(--orange);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:1.25rem;"><i class="ri-send-plane-line"></i></span>
+                <div style="font-size:1.05rem;font-weight:900;color:var(--lt-txt);letter-spacing:-0.02em;margin-bottom:0.6rem;">Custom data pipelines</div>
+                <p style="font-size:0.83rem;color:var(--lt-mut);line-height:1.65;flex:1;margin-bottom:1.25rem;">Scheduled extraction delivered to S3, SFTP, BigQuery, webhook, or email — on your cadence.</p>
+                <span style="font-size:11px;font-weight:800;color:var(--orange);letter-spacing:0.06em;text-transform:uppercase;">Learn more <i class="ri-arrow-right-line" style="font-size:11px;"></i></span>
+            </a>
+
+            <a href="{{ '/custom-api-development/' | relative_url }}" class="nx-build-card" style="background:var(--lt);border:1px solid var(--lt-b);padding:2rem 1.75rem;text-decoration:none;display:flex;flex-direction:column;">
+                <span style="width:40px;height:40px;border-radius:8px;background:rgba(139,92,246,0.1);color:#8b5cf6;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:1.25rem;"><i class="ri-code-s-slash-line"></i></span>
+                <div style="font-size:1.05rem;font-weight:900;color:var(--lt-txt);letter-spacing:-0.02em;margin-bottom:0.6rem;">Custom APIs</div>
+                <p style="font-size:0.83rem;color:var(--lt-mut);line-height:1.65;flex:1;margin-bottom:1.25rem;">Endpoints and schemas built to your spec — with exactly the fields your systems need.</p>
+                <span style="font-size:11px;font-weight:800;color:#8b5cf6;letter-spacing:0.06em;text-transform:uppercase;">Learn more <i class="ri-arrow-right-line" style="font-size:11px;"></i></span>
+            </a>
+
+            <a href="{{ '/contact/' | relative_url }}" class="nx-build-card" style="background:var(--lt);border:1px solid var(--lt-b);padding:2rem 1.75rem;text-decoration:none;display:flex;flex-direction:column;">
+                <span style="width:40px;height:40px;border-radius:8px;background:rgba(59,130,246,0.1);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:1.25rem;"><i class="ri-global-line"></i></span>
+                <div style="font-size:1.05rem;font-weight:900;color:var(--lt-txt);letter-spacing:-0.02em;margin-bottom:0.6rem;">Any website or mobile app</div>
+                <p style="font-size:0.83rem;color:var(--lt-mut);line-height:1.65;flex:1;margin-bottom:1.25rem;">Food aggregators, travel &amp; hotels, finance &amp; cards, real estate, jobs, or any public portal — extracted and monitored for you.</p>
+                <span style="font-size:11px;font-weight:800;color:var(--blue);letter-spacing:0.06em;text-transform:uppercase;">Tell us your source <i class="ri-arrow-right-line" style="font-size:11px;"></i></span>
+            </a>
+
+            <a href="{{ '/ai-data-solutions/' | relative_url }}" class="nx-build-card" style="background:var(--lt);border:1px solid var(--lt-b);padding:2rem 1.75rem;text-decoration:none;display:flex;flex-direction:column;">
+                <span style="width:40px;height:40px;border-radius:8px;background:rgba(34,197,94,0.1);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:1.25rem;"><i class="ri-brain-line"></i></span>
+                <div style="font-size:1.05rem;font-weight:900;color:var(--lt-txt);letter-spacing:-0.02em;margin-bottom:0.6rem;">AI-ready datasets</div>
+                <p style="font-size:0.83rem;color:var(--lt-mut);line-height:1.65;flex:1;margin-bottom:1.25rem;">Clean, deduplicated product data in JSON, JSON Lines, CSV, or Parquet — ready for models and analytics.</p>
+                <span style="font-size:11px;font-weight:800;color:var(--green);letter-spacing:0.06em;text-transform:uppercase;">Learn more <i class="ri-arrow-right-line" style="font-size:11px;"></i></span>
+            </a>
+
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;padding-top:3rem;border-top:1px solid var(--lt-b);" class="build-steps">
+            <div>
+                <div style="font-size:1.6rem;font-weight:900;color:var(--orange);letter-spacing:-0.03em;margin-bottom:0.5rem;">01</div>
+                <div style="font-size:0.95rem;font-weight:800;color:var(--lt-txt);margin-bottom:0.35rem;">Discuss</div>
+                <p style="font-size:0.82rem;color:var(--lt-mut);line-height:1.65;margin:0;">Tell us your platforms, fields, and cadence. We reply within one business day.</p>
+            </div>
+            <div>
+                <div style="font-size:1.6rem;font-weight:900;color:var(--orange);letter-spacing:-0.03em;margin-bottom:0.5rem;">02</div>
+                <div style="font-size:0.95rem;font-weight:800;color:var(--lt-txt);margin-bottom:0.35rem;">Sample</div>
+                <p style="font-size:0.82rem;color:var(--lt-mut);line-height:1.65;margin:0;">You receive sample records to verify coverage and quality first.</p>
+            </div>
+            <div>
+                <div style="font-size:1.6rem;font-weight:900;color:var(--orange);letter-spacing:-0.03em;margin-bottom:0.5rem;">03</div>
+                <div style="font-size:0.95rem;font-weight:800;color:var(--lt-txt);margin-bottom:0.35rem;">Build</div>
+                <p style="font-size:0.82rem;color:var(--lt-mut);line-height:1.65;margin:0;">We set up the pipeline, schema, and delivery destination.</p>
+            </div>
+            <div>
+                <div style="font-size:1.6rem;font-weight:900;color:var(--orange);letter-spacing:-0.03em;margin-bottom:0.5rem;">04</div>
+                <div style="font-size:0.95rem;font-weight:800;color:var(--lt-txt);margin-bottom:0.35rem;">Deliver</div>
+                <p style="font-size:0.82rem;color:var(--lt-mut);line-height:1.65;margin:0;">Data lands on schedule, and we monitor freshness for you.</p>
+            </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center;margin-top:3.5rem;">
+            <a href="{{ '/enterprise/' | relative_url }}" class="btn-lt-primary">
+                <span>Discuss your project</span>
+                <i class="ri-arrow-right-line"></i>
+            </a>
+            <a href="{{ '/services/' | relative_url }}" class="btn-lt-ghost">See all industries</a>
+                <a href="{{ '/contact/' | relative_url }}" class="btn-lt-ghost">Talk to us</a>
+        </div>
+    </div>
+</section>
+<style>
+.nx-build-card { transition:border-color 0.2s, box-shadow 0.2s; }
+.nx-build-card:hover { border-color:var(--orange); box-shadow:0 4px 24px rgba(0,0,0,0.06); }
+@media(max-width:1024px){ .build-grid{grid-template-columns:1fr 1fr !important;} .build-steps{grid-template-columns:1fr 1fr !important;} }
+@media(max-width:560px){ .build-grid{grid-template-columns:1fr !important;} .build-steps{grid-template-columns:1fr !important;} }
+</style>
+
 
 
 <!-- ═══════════════════════════════════════════
@@ -769,109 +925,6 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
 .uc-row:hover i{color:var(--blue)!important;}</style>
 
 
-<!-- ═══════════════════════════════════════════
-     05b · REVIEWS
-═══════════════════════════════════════════ -->
-<section style="background:#ffffff;padding:6rem 0;border-top:1px solid var(--lt-b);">
-    <div class="nx-wrap">
-
-        <!-- Header -->
-        <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:3.5rem;">
-            <div>
-                <p class="nx-label" style="color:var(--lt-mut);margin-bottom:0.75rem;">What people say</p>
-                <h2 class="nx-h2" style="color:var(--lt-txt);">Trusted by teams who<br/><span class="nx-grad">run on market data.</span></h2>
-            </div>
-            <div style="display:flex;align-items:center;gap:6px;">
-                {% for i in (1..5) %}<i class="ri-star-fill" style="color:#f59e0b;font-size:18px;"></i>{% endfor %}
-                <span style="font-size:13px;font-weight:700;color:#71717a;margin-left:6px;">5.0 across all reviews</span>
-            </div>
-        </div>
-
-        <!-- Grid: 1 large dark featured + 2x2 right -->
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem;" class="rv-top">
-
-            <!-- FEATURED dark card -->
-            <div style="background:#09090b;padding:2.5rem;display:flex;flex-direction:column;justify-content:space-between;min-height:320px;position:relative;overflow:hidden;">
-                <div style="position:absolute;top:-20px;right:-10px;font-size:9rem;font-weight:900;color:rgba(255,255,255,0.04);line-height:1;font-family:Georgia,serif;pointer-events:none;">"</div>
-                <div>
-                    <div style="display:flex;gap:2px;margin-bottom:1.5rem;">
-                        {% for i in (1..5) %}<i class="ri-star-fill" style="color:#f59e0b;font-size:13px;"></i>{% endfor %}
-                    </div>
-                    <p style="font-size:1.1rem;color:rgba(255,255,255,0.85);line-height:1.75;font-weight:500;">"The API is genuinely solid. Clean JSON, consistent structure, never breaks. I pipe it straight into our data warehouse. We track 4,000+ ASINs daily and it handles it without a hiccup."</p>
-                </div>
-                <div style="display:flex;align-items:center;gap:12px;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);">
-                    <div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#3b82f6,#22c55e);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;color:white;flex-shrink:0;">A</div>
-                    <div>
-                        <div style="font-size:13px;font-weight:800;color:#f4f4f5;">Arjun Nair</div>
-                        <div style="font-size:11px;color:#52525b;">Data Engineer · E-commerce Analytics</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right 2x2 -->
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;" class="rv-2x2">
-
-                <div style="border:1px solid #e4e4e7;padding:1.5rem;display:flex;flex-direction:column;gap:1rem;position:relative;">
-                    <div style="position:absolute;top:12px;right:16px;font-size:3.5rem;font-weight:900;color:#f4f4f5;line-height:1;font-family:Georgia,serif;">"</div>
-                    <div style="display:flex;gap:2px;">{% for i in (1..5) %}<i class="ri-star-fill" style="color:#f59e0b;font-size:11px;"></i>{% endfor %}</div>
-                    <p style="font-size:0.82rem;color:#52525b;line-height:1.7;flex:1;">"We used to check listings manually every morning. Now it's all in our inbox before we even open the laptop."</p>
-                    <div style="border-top:1px solid #f4f4f5;padding-top:0.75rem;">
-                        <div style="font-size:12px;font-weight:800;color:#09090b;">Rahul Mehta</div>
-                        <div style="font-size:10.5px;color:#a1a1aa;">Brand Manager · Electronics</div>
-                    </div>
-                </div>
-
-                <div style="border:1px solid #e4e4e7;padding:1.5rem;display:flex;flex-direction:column;gap:1rem;position:relative;background:#fafafa;">
-                    <div style="position:absolute;top:12px;right:16px;font-size:3.5rem;font-weight:900;color:#ececec;line-height:1;font-family:Georgia,serif;">"</div>
-                    <div style="display:flex;gap:2px;">{% for i in (1..5) %}<i class="ri-star-fill" style="color:#f59e0b;font-size:11px;"></i>{% endfor %}</div>
-                    <p style="font-size:0.82rem;color:#52525b;line-height:1.7;flex:1;">"Buy Box alerts on every hero ASIN. We know the minute a 3P seller undercuts us — same day we take the offer back."</p>
-                    <div style="border-top:1px solid #e4e4e7;padding-top:0.75rem;">
-                        <div style="font-size:12px;font-weight:800;color:#09090b;">Priya Sharma</div>
-                        <div style="font-size:10.5px;color:#a1a1aa;">Growth Lead · Amazon Brand</div>
-                    </div>
-                </div>
-
-                <div style="border:1px solid #e4e4e7;padding:1.5rem;display:flex;flex-direction:column;gap:1rem;position:relative;background:#fafafa;">
-                    <div style="position:absolute;top:12px;right:16px;font-size:3.5rem;font-weight:900;color:#ececec;line-height:1;font-family:Georgia,serif;">"</div>
-                    <div style="display:flex;gap:2px;">{% for i in (1..5) %}<i class="ri-star-fill" style="color:#f59e0b;font-size:11px;"></i>{% endfor %}</div>
-                    <p style="font-size:0.82rem;color:#52525b;line-height:1.7;flex:1;">"Spark pack tested it, Growth within a week. Dashboard is simple enough my sales team uses it directly."</p>
-                    <div style="border-top:1px solid #e4e4e7;padding-top:0.75rem;">
-                        <div style="font-size:12px;font-weight:800;color:#09090b;">Siddharth Rao</div>
-                        <div style="font-size:10.5px;color:#a1a1aa;">Founder · D2C Brand</div>
-                    </div>
-                </div>
-
-                <div style="border:1px solid #e4e4e7;padding:1.5rem;display:flex;flex-direction:column;gap:1rem;position:relative;">
-                    <div style="position:absolute;top:12px;right:16px;font-size:3.5rem;font-weight:900;color:#f4f4f5;line-height:1;font-family:Georgia,serif;">"</div>
-                    <div style="display:flex;gap:2px;">{% for i in (1..5) %}<i class="ri-star-fill" style="color:#f59e0b;font-size:11px;"></i>{% endfor %}</div>
-                    <p style="font-size:0.82rem;color:#52525b;line-height:1.7;flex:1;">"Excel files land at 7am every day. Ops team loves it. Nobody had to learn a dashboard or an API."</p>
-                    <div style="border-top:1px solid #f4f4f5;padding-top:0.75rem;">
-                        <div style="font-size:12px;font-weight:800;color:#09090b;">Karan Joshi</div>
-                        <div style="font-size:10.5px;color:#a1a1aa;">Operations Head · FMCG Distributor</div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- Bottom single wide card -->
-        <div style="border:1px solid #e4e4e7;padding:2rem 2.5rem;display:flex;align-items:center;gap:3rem;flex-wrap:wrap;position:relative;overflow:hidden;">
-            <div style="position:absolute;top:-10px;right:24px;font-size:7rem;font-weight:900;color:#f4f4f5;line-height:1;font-family:Georgia,serif;pointer-events:none;">"</div>
-            <div style="flex:1;min-width:260px;">
-                <div style="display:flex;gap:2px;margin-bottom:0.75rem;">{% for i in (1..5) %}<i class="ri-star-fill" style="color:#f59e0b;font-size:12px;"></i>{% endfor %}</div>
-                <p style="font-size:0.92rem;color:#3f3f46;line-height:1.75;">"Our category team tracks 200+ competitor SKUs across Flipkart and Amazon. Nextract handles the bulk jobs overnight, we review the delta in the morning. Saves us hours every single day."</p>
-            </div>
-            <div style="display:flex;align-items:center;gap:12px;flex-shrink:0;">
-                <div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#06b6d4,#3b82f6);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:white;">N</div>
-                <div>
-                    <div style="font-size:13px;font-weight:800;color:#09090b;">Neha Gupta</div>
-                    <div style="font-size:11px;color:#a1a1aa;">Category Manager · Retail</div>
-                </div>
-            </div>
-        </div>
-
-    </div>
-</section>
 <style>
 @media(max-width:860px){ .rv-top{grid-template-columns:1fr!important;} .rv-2x2{grid-template-columns:1fr 1fr!important;} }
 @media(max-width:500px){ .rv-2x2{grid-template-columns:1fr!important;} }
@@ -913,6 +966,16 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
                     <a href="{{ '/pricing/' | relative_url }}" style="font-size:12px;font-weight:800;color:var(--blue);letter-spacing:0.04em;white-space:nowrap;">See price &rarr;</a>
                 </div>
                 {% endfor %}
+                <div style="display:flex;align-items:center;justify-content:space-between;padding:1.4rem 1rem;border:1px solid rgba(249,115,22,0.4);background:rgba(249,115,22,0.04);gap:1rem;margin-top:1.25rem;">
+                    <div>
+                        <div style="font-size:1rem;font-weight:900;color:var(--lt-txt);letter-spacing:-0.02em;display:flex;align-items:center;gap:8px;">
+                            Custom project
+                            <span style="font-size:8.5px;font-weight:900;letter-spacing:0.1em;text-transform:uppercase;background:var(--orange);color:white;padding:0.2rem 0.5rem;">Custom</span>
+                        </div>
+                        <div style="font-size:11px;color:var(--lt-mut);margin-top:2px;font-weight:600;">Any vertical, after a source review — food, travel, finance, custom schemas &amp; delivery</div>
+                    </div>
+                    <a href="{{ '/enterprise/' | relative_url }}" style="font-size:12px;font-weight:800;color:var(--orange);letter-spacing:0.04em;white-space:nowrap;">Discuss yours &rarr;</a>
+                </div>
             </div>
         </div>
     </div>
@@ -934,19 +997,21 @@ Authorization: Bearer <span class="tt">nxt_live_••••••••••�
             Start building<br/><span class="nx-grad">today.</span>
         </h2>
         <p style="font-size:1rem;color:var(--dk-mut);max-width:28rem;margin:0 auto 2.5rem;line-height:1.7;">
-            Start tracking in minutes. No setup, no engineers needed. Need a marketplace we don&rsquo;t cover yet? Request it — we&rsquo;ll reply within 48 hours.
+            Start tracking in minutes with the platform — no setup, no engineers needed. Or tell us what custom data you need, and we&rsquo;ll reply within one business day.
         </p>
         <div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:2.5rem;">
             <a href="https://app.getnextract.com/register" class="btn-dk-primary">
-                <span>Get started</span>
+                <span>Start with the platform</span>
                 <i class="ri-arrow-right-line"></i>
             </a>
-            <a href="{{ '/contact/' | relative_url }}" class="btn-dk-ghost">Talk to us</a>
-            <a href="{{ '/contact/' | relative_url }}" class="btn-dk-ghost">Request a platform</a>
+            <a href="{{ '/enterprise/' | relative_url }}" class="btn-dk-primary" style="background:#f97316 !important;color:#ffffff !important;">
+                <span>Discuss a custom project</span>
+                <i class="ri-arrow-right-line"></i>
+            </a>
         </div>
         <p style="font-size:11px;color:var(--dk-dim);text-align:center;margin-bottom:0.5rem;">Prepaid packs from ₹249. Leftover tokens expire at cycle end.</p>
         <div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:1.5rem;">
-            {% assign flinks = "Trust & Security|/trust-security/~SLA|/sla/~Compliance|/compliance/~Pricing|/pricing/~API Reference|/apis/" | split: "~" %}
+            {% assign flinks = "Trust & Security|/trust-security/~SLA|/sla/~Compliance|/compliance/~Pricing|/pricing/~API Reference|/apis/~Talk to Us|/contact/~Request a Platform|/contact/" | split: "~" %}
             {% for fl in flinks %}
                 {% assign fp = fl | split: "|" %}
             <a href="{{ fp[1] | relative_url }}" style="font-size:11px;font-weight:700;color:var(--dk-dim);letter-spacing:0.05em;text-transform:uppercase;transition:color 0.2s;" onmouseover="this.style.color='#71717a'" onmouseout="this.style.color='#3f3f46'">{{ fp[0] }}</a>

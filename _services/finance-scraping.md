@@ -1,46 +1,16 @@
 ---
-layout: product-page
-title: "Finance Data Extraction: Stocks, Banking & Market Data"
-description: "Extract stock prices, market data, loan rates from Yahoo Finance, Bloomberg, SEC EDGAR. Real-time financial data. High-frequency updates. JSON/CSV export."
-keywords: "finance scraping, banking data extraction, stock data, financial intelligence, loan rates scraping, market data extraction"
-order: 5
+layout: "solution"
+title: "Financial Product & Public Filing Data | Nextract"
+description: "Public card offers, loan and deposit rates, fund details, company filings and market indicators, structured with source links and timestamps."
+h1: "Financial product and public filing data"
+short_name: "Finance and cards"
+answer: "Track published financial product terms and public filings: card fees and rewards, loan and deposit rates, fund details and company disclosures. Each value keeps its source link and collection time for review."
+boundary: "account data, card numbers, transactions, credit scores or individual financial information."
+fields: [{"name": "Credit cards", "detail": "Joining and annual fees, reward rates, welcome offers, lounge access and eligibility shown publicly."}, {"name": "Loans and deposits", "detail": "Interest rate range, tenure, processing fee and minimum amount."}, {"name": "Insurance plans", "detail": "Plan features, cover, exclusions and illustrative premiums when displayed."}, {"name": "Funds", "detail": "Fund name, category, NAV, expense ratio and published holdings."}, {"name": "Company filings", "detail": "Filing type, date, document link and extracted figures."}, {"name": "Alternative signals", "detail": "Store counts, product prices, stock and hiring activity by company."}]
+uses: [{"name": "Product benchmarking", "detail": "Compare your card or loan with current public offers."}, {"name": "Rate monitoring", "detail": "Get an alert when a bank changes a published rate or fee."}, {"name": "Comparison sites", "detail": "Keep product tables current and linked to their source."}, {"name": "Investment research", "detail": "Add retail prices, stock or hiring trends to a company model."}]
+watch: [{"name": "Conditions sit in the small print", "detail": "Spend caps, exclusions and dates are captured with the headline offer."}, {"name": "Advertised rates are ranges", "detail": "The rate a customer receives may differ, so we label it as published."}, {"name": "Exchange data is licensed", "detail": "We do not resell live exchange prices without the right licence."}]
+faqs: [{"q": "Can you track credit card offers?", "a": "Yes. We collect published fees, reward rates, welcome offers and conditions from issuer websites. We never handle card numbers or customer accounts."}, {"q": "Do you provide real-time stock prices?", "a": "Not from scraped exchange pages. Live prices usually need an exchange or vendor licence, which we can connect if you have one."}, {"q": "Is this financial advice?", "a": "No. We supply data with sources and dates. Your team decides how to use it."}, {"q": "Can filings be converted into tables?", "a": "Yes. We can extract agreed figures from public PDF, HTML or XBRL documents."}]
+related: [{"name": "Insurance", "url": "/services/insurance-data-scraping/"}]
+sources: ["Bank websites", "Insurer websites", "Fund house websites", "Regulatory filings", "Stock exchange disclosures"]
+sample: "{\n  \"product_type\": \"credit_card\",\n  \"issuer\": \"Sample Bank\",\n  \"card\": \"Travel Plus\",\n  \"joining_fee\": 2500,\n  \"annual_fee\": 2500,\n  \"currency\": \"INR\",\n  \"fee_waiver_spend\": 300000,\n  \"lounge_visits_domestic\": 8,\n  \"source_url\": \"https://example.com/cards/travel-plus\",\n  \"collected_at\": \"2026-12-20T04:30:00Z\"\n}"
 ---
-
-## Finance & Banking Data Scraping Services
-
-Extract comprehensive financial data including stock prices, market data, loan rates, banking information, and economic indicators from financial platforms and institutions.
-
-## What We Extract
-
-- **Stock Data**: Prices, volumes, market cap, P/E ratios, dividends, historical data
-- **Market Data**: Indices, commodities, currencies, bonds, derivatives
-- **Banking Data**: Interest rates, loan rates, credit card offers, account features
-- **Financial News**: News articles, analyst reports, market commentary, sentiment
-- **Company Data**: Financial statements, earnings reports, SEC filings, corporate actions
-- **Economic Indicators**: GDP, inflation, employment data, central bank rates
-
-## Use Cases
-
-- **Investment Research**: Track stock performance, analyze market trends, portfolio optimization
-- **Price Monitoring**: Monitor loan rates, credit card offers, banking products
-- **Market Intelligence**: Analyze market movements, identify opportunities, risk assessment
-- **Regulatory Compliance**: Track regulatory changes, compliance requirements, reporting
-- **Fintech Platforms**: Power trading platforms, investment apps, financial aggregators
-
-## Platforms We Support
-
-Yahoo Finance, Bloomberg, Reuters, Financial Times, SEC EDGAR, banking websites, loan comparison sites, and financial data providers globally.
-
-## Why Choose Nextract
-
-- **Real-time Data**: Get financial data updates as they happen
-- **High Frequency**: Support for high-frequency data extraction requirements
-- **Accurate**: High data accuracy ensures reliable financial intelligence
-- **Compliant**: Adheres to financial data regulations and terms of service
-- **Custom Solutions**: Tailored extraction workflows for your fintech needs
-
-[Contact us](/contact/) to discuss your finance data requirements.
-
-
-
-

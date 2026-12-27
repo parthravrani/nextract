@@ -12,7 +12,7 @@ permalink: /pricing/
 :root {
   --dk:     #09090b; --dk1: #0f0f12;
   --dk-b:   rgba(255,255,255,0.07);
-  --dk-txt: #f4f4f5; --dk-mut: #71717a; --dk-dim: #3f3f46;
+  --dk-txt: #f4f4f5; --dk-mut: #a1a1aa; --dk-dim: #3f3f46;
   --lt:     #ffffff; --lt1: #fafafa;
   --lt-b:   #e4e4e7; --lt-txt: #09090b; --lt-mut: #71717a;
   --blue:   #3b82f6; --orange: #f97316; --green: #22c55e;
@@ -200,7 +200,7 @@ permalink: /pricing/
             <p class="nx-label" style="color:var(--lt-mut);margin-bottom:0.75rem;">Plans</p>
             <h2 class="nx-h2" style="color:var(--lt-txt);margin-bottom:1rem;">Prepaid packs. Three surfaces.</h2>
             <p style="font-size:0.88rem;color:var(--lt-mut);max-width:32rem;margin:0 auto 2rem;">
-                Switch delivery mode — prices update instantly. All plans include managed proxies, anti-blocking, and honest credits: 5 per e-commerce product fetch.
+                Switch delivery mode — prices update instantly. All plans include feed monitoring, automatic retries and clear credits: 5 per e-commerce product fetch.
             </p>
 
             <!-- Mode toggle -->
@@ -432,6 +432,30 @@ permalink: /pricing/
 
 
 <!-- ═══════════════════════════════════════════
+     CUSTOM BANNER — DARK
+═══════════════════════════════════════════ -->
+<section style="background:var(--dk);padding:4rem 0;border-top:1px solid var(--dk-b);position:relative;overflow:hidden;">
+    <div class="orb orb-orange" style="width:500px;height:500px;top:50%;right:-10%;transform:translateY(-50%);opacity:0.5;"></div>
+    <div class="nx-wrap" style="position:relative;z-index:1;">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2rem;">
+            <div style="max-width:34rem;">
+                <p class="nx-label" style="color:var(--orange);margin-bottom:0.75rem;">Custom Solutions</p>
+                <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;letter-spacing:-0.04em;color:var(--dk-txt);line-height:1.1;margin-bottom:0.6rem;">Need something the packs don&rsquo;t cover?</h2>
+                <p style="font-size:0.88rem;color:var(--dk-mut);line-height:1.7;margin:0;">Any vertical, after a source review — food aggregators, travel, finance &amp; cards, real estate, custom schemas, or managed delivery to S3, SFTP, or BigQuery. Scoped quote, with a sample first.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+                <a href="{{ '/enterprise/' | relative_url }}" class="btn-dk-primary" style="background:#f97316 !important;color:#ffffff !important;">
+                    <span>Discuss your project</span>
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+                <a href="{{ '/contact/' | relative_url }}" class="btn-dk-ghost">Talk to us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
      COMPARE TABLE — LIGHT
 ═══════════════════════════════════════════ -->
 <section id="compare" style="background:var(--lt);padding:5rem 0;border-top:1px solid var(--lt-b);">
@@ -525,7 +549,7 @@ permalink: /pricing/
 
                     <tr class="group-row"><td colspan="5">Infrastructure (all tiers)</td></tr>
                     <tr>
-                        <td>Managed proxies &amp; anti-blocking</td>
+                        <td>Feed monitoring and automatic retries</td>
                         <td colspan="4" style="text-align:center;"><i class="ri-check-line chk"></i></td>
                     </tr>
                     <tr>

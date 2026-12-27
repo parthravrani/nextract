@@ -1,97 +1,20 @@
 ---
-layout: default
-title: "BigBasket Grocery Data, Pricing & Inventory"
-description: "Extract BigBasket product listings, pricing, delivery slots, subscription data, and inventory availability across grocery categories."
-keywords: "bigbasket scraper, bigbasket data, bigbasket pricing, bigbasket grocery data, bigbasket data extraction"
-og_description: "Extract BigBasket product listings, pricing, delivery slots, subscription data. Custom scraping for grocery intelligence."
-twitter_description: "Extract BigBasket product listings, pricing, inventory. Custom scraping for grocery pricing intelligence."
-canonical_url: "https://nextract.dev/bigbasket/"
+layout: "solution"
+title: "BigBasket Grocery Price & Stock Data | Nextract"
+description: "BigBasket prices, pack sizes, unit prices, stock and private label data by city for grocery brands and category managers."
+h1: "BigBasket prices for planned grocery shopping"
+short_name: "BigBasket"
+answer: "Set up scoped, compliant custom feeds of public BigBasket listings, including price, pack size, stock and category position by city. They suit staples and larger packs, where price per kilogram matters more than delivery speed."
+fields_title: "What BigBasket data can you get?"
+uses_title: "How teams use BigBasket data"
+watch_title: "What to know about BigBasket data"
+boundary: "customer accounts, saved baskets, order histories or supplier data."
+parent_url: "/services/grocery-scraping/"
+parent_name: "Grocery and FMCG"
+fields: [{"name": "Product", "detail": "Brand, variant, pack options, category and country of origin when shown."}, {"name": "Price by pack", "detail": "MRP, selling price and unit price for every size."}, {"name": "City stock", "detail": "Availability at chosen locations."}, {"name": "Private label", "detail": "Store brands identified beside national brands."}, {"name": "Offers", "detail": "Discounts, bundles and combo packs."}, {"name": "Ratings", "detail": "Score and count where displayed."}]
+uses: [{"name": "Pack-price planning", "detail": "See whether larger packs truly offer better value."}, {"name": "Private label pressure", "detail": "Measure price gaps with store brands."}, {"name": "Staples tracking", "detail": "Follow rice, flour, oil and pulses week by week."}, {"name": "City comparison", "detail": "Find regional gaps in range and price."}]
+watch: [{"name": "Multiple packs share one page", "detail": "Every size needs its own row and price."}, {"name": "Fresh items vary", "detail": "Weight ranges for produce make unit prices approximate."}, {"name": "Delivery types differ", "detail": "Instant and scheduled ranges may not carry the same products."}]
+faqs: [{"q": "Can you compare BigBasket pack sizes?", "a": "Yes. Each pack is converted into price per kilogram, litre or piece."}, {"q": "Can you identify private label products?", "a": "Yes. We can tag store brands from an agreed list and compare them with national brands."}, {"q": "Can data be split by city?", "a": "Yes. We use fixed locations in each city so results are consistent over time."}]
+related: [{"name": "Grocery and FMCG", "url": "/services/grocery-scraping/"}, {"name": "Private label monitoring", "url": "/private-label-monitoring/"}]
+sample: "{\n  \"product\": \"Sample Sunflower Oil\",\n  \"packs\": [\n    {\n      \"size\": \"1 L\",\n      \"price\": 152,\n      \"unit_price\": 152\n    },\n    {\n      \"size\": \"5 L\",\n      \"price\": 735,\n      \"unit_price\": 147\n    }\n  ],\n  \"currency\": \"INR\",\n  \"city\": \"Bengaluru\",\n  \"in_stock\": true,\n  \"private_label\": false\n}"
 ---
-
-<main>
-    <!-- Hero -->
-    <section class="min-h-[90vh] flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-orange-50 via-white to-blue-50">
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-orange-600/10 blur-[120px] animate-pulse"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-600/10 blur-[120px] animate-pulse" style="animation-delay: 1s;"></div>
-        </div>
-        <div class="container mx-auto px-6 max-w-7xl relative z-10">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-6">BigBasket Data</div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-gray-900 mb-8 leading-[1.05] tracking-tight">
-                    BigBasket Grocery Data,<br/>
-                    <span class="bg-gradient-to-r from-orange-600 to-blue-600 bg-clip-text text-transparent">Pricing & Inventory</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl leading-relaxed">
-                    Extract product listings, pricing, delivery slots, subscription data, and inventory availability across grocery categories.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
-                    <a href="https://app.getnextract.com/register" class="px-10 py-5 bg-gray-900 text-white font-bold text-lg hover:bg-blue-600 transition-all">Get started</a>
-                    <a href="/enterprise/" class="px-10 py-5 border-2 border-gray-900 text-gray-900 font-bold text-lg hover:bg-gray-900 hover:text-white transition-all">Enterprise solutions →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- What Data We Extract -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">What you get</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">BigBasket Data Fields</h2>
-            </div>
-            <div class="max-w-4xl mx-auto">
-                <p class="text-xl text-gray-600 mb-8">Product details, prices, BB Royal vs. other brand data, delivery slot availability, subscription pricing, stock status, category data — for grocery pricing intelligence and private label benchmarking.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Use Cases -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Use Cases</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">How Teams Use BigBasket Data</h2>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Grocery Pricing Intelligence</h3><p class="text-gray-600">Monitor pricing across categories.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Private Label Benchmarking</h3><p class="text-gray-600">Compare BB Royal and other brands.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Inventory Availability Monitoring</h3><p class="text-gray-600">Track stock across cities.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Delivery Slot Analysis</h3><p class="text-gray-600">Analyze slot availability patterns.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Get Started -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Get started</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Up and running in minutes</h2>
-            </div>
-            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-                <div><div class="text-6xl font-black text-gray-200 mb-6">01</div><h3 class="text-xl font-bold text-gray-900 mb-3">Create an account</h3><p class="text-gray-600">Create an account and buy a prepaid pack. Leftover tokens expire at cycle end.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">02</div><h3 class="text-xl font-bold text-gray-900 mb-3">Add your products</h3><p class="text-gray-600">Drop in ASINs, keywords, or categories you want to track.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">03</div><h3 class="text-xl font-bold text-gray-900 mb-3">Pick your delivery</h3><p class="text-gray-600">API, Dashboard, or scheduled Excel — your choice.</p></div>
-                <div><div class="text-6xl font-black text-blue-600 mb-6">04</div><h3 class="text-xl font-bold text-gray-900 mb-3">Data on autopilot</h3><p class="text-gray-600">Fresh data lands on your schedule, every time.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Nextract -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Why Nextract</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Built for BigBasket</h2>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-orange-50 flex items-center justify-center"><i class="ri-store-2-line text-orange-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Grocery Expertise</h3><p class="text-gray-600">We understand BigBasket's catalog structure.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center"><i class="ri-database-2-line text-blue-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Structured Output</h3><p class="text-gray-600">JSON, CSV, or your format.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-orange-50 flex items-center justify-center"><i class="ri-refresh-line text-orange-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Recurring Pipelines</h3><p class="text-gray-600">Daily or weekly delivery.</p></div></div>
-            </div>
-        </div>
-    </section>
-
-    {% include contact-section.html %}
-</main>

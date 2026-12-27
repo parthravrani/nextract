@@ -1,97 +1,20 @@
 ---
-layout: default
-title: "DoorDash Restaurant, Menu & Delivery Data"
-description: "Extract DoorDash restaurant listings, menus, pricing, ratings, reviews, and delivery zone data. Track data across food delivery market intelligence."
-keywords: "doordash scraper, doordash data, doordash restaurant data, doordash menu data, doordash data extraction, food delivery data"
-og_description: "Extract DoorDash restaurant listings, menus, pricing, ratings, reviews. Track data across food delivery market intelligence."
-twitter_description: "Extract DoorDash restaurant listings, menus, pricing. Custom scraping for food delivery intelligence."
-canonical_url: "https://nextract.dev/doordash/"
+layout: "solution"
+title: "DoorDash Menu, Fee & Store Data | Nextract"
+description: "DoorDash menu prices, fees, ratings and store availability by US address or ZIP code. Custom feeds for restaurant chains and analysts."
+h1: "DoorDash menus and fees by delivery address"
+short_name: "DoorDash"
+answer: "Track publicly visible DoorDash store data through custom feeds for selected US locations. We record menu prices, visible fees, delivery estimates and ratings, so chains can compare delivery prices with their own channels."
+fields_title: "What DoorDash data can you get?"
+uses_title: "How teams use DoorDash data"
+watch_title: "What to know about DoorDash data"
+boundary: "customer accounts, checkout data, courier details or merchant portal information."
+parent_url: "/services/restaurant-scraping/"
+parent_name: "Food delivery"
+fields: [{"name": "Store", "detail": "Brand, address, category, hours and open status."}, {"name": "Menu", "detail": "Item, size, modifiers, price and dietary labels."}, {"name": "Visible fees", "detail": "Delivery and service fees displayed before checkout."}, {"name": "Delivery window", "detail": "Estimated time for the chosen address."}, {"name": "Promotions", "detail": "Spend thresholds, item offers and free delivery labels."}, {"name": "Rating", "detail": "Store rating and count."}]
+uses: [{"name": "Channel markup", "detail": "Measure how far delivery menu prices sit above in-store prices."}, {"name": "Franchise checks", "detail": "Find outlets with old menus or incorrect prices."}, {"name": "ZIP code comparison", "detail": "See how fees and choice vary across a metro area."}, {"name": "Competitor bundles", "detail": "Track family meals, combos and limited-time items."}]
+watch: [{"name": "Full fees may need checkout", "detail": "We record only what is visible before an order and label anything incomplete."}, {"name": "Modifiers change the price", "detail": "Size, sides and extras are kept as options."}, {"name": "Retail stores have different data", "detail": "Grocery and convenience listings need product fields, not menu fields."}]
+faqs: [{"q": "Can you compare delivery and in-store menu prices?", "a": "Yes. You provide your in-store menu, or we collect a public one, and calculate the difference by item."}, {"q": "Are all DoorDash fees visible?", "a": "Not always. Some appear only at checkout. We do not place orders, so those fees may be unavailable."}, {"q": "Can locations be tracked by ZIP code?", "a": "Yes. A fixed address or point is used within each ZIP code to keep results consistent."}]
+related: [{"name": "Uber Eats", "url": "/ubereats/"}, {"name": "Food delivery", "url": "/services/restaurant-scraping/"}]
+sample: "{\n  \"store\": \"Sample Burger Co\",\n  \"zip\": \"60614\",\n  \"item\": \"Classic Burger\",\n  \"price\": 9.49,\n  \"in_store_price\": 7.99,\n  \"markup_pct\": 18.8,\n  \"delivery_fee\": 2.99,\n  \"currency\": \"USD\",\n  \"eta\": \"25-35 min\",\n  \"rating\": 4.5\n}"
 ---
-
-<main>
-    <!-- Hero -->
-    <section class="min-h-[90vh] flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-red-50 via-white to-orange-50">
-        <div class="absolute inset-0 overflow-hidden">
-            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-red-600/10 blur-[120px] animate-pulse"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange-600/10 blur-[120px] animate-pulse" style="animation-delay: 1s;"></div>
-        </div>
-        <div class="container mx-auto px-6 max-w-7xl relative z-10">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-sm font-bold text-red-600 uppercase tracking-widest mb-6">DoorDash Data</div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-gray-900 mb-8 leading-[1.05] tracking-tight">
-                    DoorDash Restaurant,<br/>
-                    <span class="bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent">Menu & Delivery Data</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl leading-relaxed">
-                    Extract restaurant listings, menus, pricing, ratings, reviews, and delivery zone data from DoorDash. Track data across food delivery market intelligence in the US and beyond.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
-                    <a href="https://app.getnextract.com/register" class="px-10 py-5 bg-gray-900 text-white font-bold text-lg hover:bg-blue-600 transition-all">Get started</a>
-                    <a href="/enterprise/" class="px-10 py-5 border-2 border-gray-900 text-gray-900 font-bold text-lg hover:bg-gray-900 hover:text-white transition-all">Enterprise solutions →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- What Data We Extract -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-red-600 uppercase tracking-widest mb-4">What you get</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">DoorDash Data Fields</h2>
-            </div>
-            <div class="max-w-4xl mx-auto">
-                <p class="text-xl text-gray-600 mb-8">Restaurant names, cuisines, ratings, review counts, menus, item prices, delivery time estimates, delivery zones, DashPass and promo data, order minimums — for restaurant competitor analysis and menu pricing benchmarks.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Use Cases -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-orange-600 uppercase tracking-widest mb-4">Use Cases</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">How Teams Use DoorDash Data</h2>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Restaurant Competitor Analysis</h3><p class="text-gray-600">Monitor competitor positioning, ratings, and menu offerings on DoorDash.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Menu Pricing Benchmarks</h3><p class="text-gray-600">Compare item prices and promotions across restaurants and markets.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Delivery Zone Mapping</h3><p class="text-gray-600">Map delivery coverage and availability by area.</p></div>
-                <div class="p-10 bg-white border border-gray-200"><h3 class="text-xl font-bold text-gray-900 mb-3">Market Entry Research</h3><p class="text-gray-600">Analyze restaurant landscape for new cities or expansion.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Get Started -->
-    <section class="py-32 bg-white">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-4">Get started</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Up and running in minutes</h2>
-            </div>
-            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-                <div><div class="text-6xl font-black text-gray-200 mb-6">01</div><h3 class="text-xl font-bold text-gray-900 mb-3">Create an account</h3><p class="text-gray-600">Create an account and buy a prepaid pack. Leftover tokens expire at cycle end.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">02</div><h3 class="text-xl font-bold text-gray-900 mb-3">Add your products</h3><p class="text-gray-600">Drop in ASINs, keywords, or categories you want to track.</p></div>
-                <div><div class="text-6xl font-black text-gray-200 mb-6">03</div><h3 class="text-xl font-bold text-gray-900 mb-3">Pick your delivery</h3><p class="text-gray-600">API, Dashboard, or scheduled Excel — your choice.</p></div>
-                <div><div class="text-6xl font-black text-blue-600 mb-6">04</div><h3 class="text-xl font-bold text-gray-900 mb-3">Data on autopilot</h3><p class="text-gray-600">Fresh data lands on your schedule, every time.</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Nextract -->
-    <section class="py-32 bg-gray-50">
-        <div class="container mx-auto px-6 max-w-7xl">
-            <div class="mb-16 text-center">
-                <div class="text-sm font-bold text-red-600 uppercase tracking-widest mb-4">Why Nextract</div>
-                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 leading-tight">Built for DoorDash</h2>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-red-50 flex items-center justify-center"><i class="ri-restaurant-line text-red-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Food Delivery Focus</h3><p class="text-gray-600">We extract from DoorDash web and app data.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center"><i class="ri-database-2-line text-blue-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Structured Output</h3><p class="text-gray-600">JSON, CSV, or your format.</p></div></div>
-                <div class="flex items-start gap-6"><div class="w-12 h-12 rounded-full bg-red-50 flex items-center justify-center"><i class="ri-map-pin-line text-red-600 text-2xl"></i></div><div><h3 class="text-xl font-bold text-gray-900 mb-2">Multi-Market Coverage</h3><p class="text-gray-600">US and international DoorDash markets.</p></div></div>
-            </div>
-        </div>
-    </section>
-
-    {% include contact-section.html %}
-</main>

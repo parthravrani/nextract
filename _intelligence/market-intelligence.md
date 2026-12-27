@@ -1,66 +1,17 @@
 ---
-layout: product-page
-title: "Market Intelligence: Research & Competitive Analysis"
-description: "Transform market data into actionable insights. Market research, competitive analysis, trend identification. Strategic intelligence for decisions. Get started."
-keywords: "market intelligence, market research, competitive intelligence, market analysis, business intelligence, strategic intelligence"
-order: 3
+layout: "solution"
+title: "Market Intelligence from Public Web Data | Nextract"
+description: "Measure category size on the shelf, price bands, new brands and range gaps using public product data collected in a consistent way."
+h1: "Understand a market before you enter it"
+short_name: "Market intelligence"
+answer: "Market intelligence from web data shows which brands are present, what they sell, how they price and how shoppers rate them. It describes the visible market. It does not reveal private sales figures."
+boundary: "confidential sales, private company data or information from someone else's account."
+parent_url: "/intelligence/"
+parent_name: "Commerce intelligence"
+fields: [{"name": "Brand count", "detail": "Active brands and products in a category."}, {"name": "Price bands", "detail": "Products grouped into low, middle and premium ranges."}, {"name": "Range features", "detail": "Sizes, flavours, materials or specifications offered."}, {"name": "New entries", "detail": "Brands and products seen for the first time."}, {"name": "Ratings", "detail": "Score and rating growth by brand."}, {"name": "Visibility", "detail": "Share of category or search positions."}]
+uses: [{"name": "New product planning", "detail": "Find features or price bands with little choice."}, {"name": "Market entry", "detail": "Compare competition across countries or channels."}, {"name": "Investor research", "detail": "Track brand growth signals over time."}, {"name": "Category reviews", "detail": "Bring consistent market evidence to retailer meetings."}]
+watch: [{"name": "Products are not sales", "detail": "A brand with many listings may still sell very little."}, {"name": "Categories need clear rules", "detail": "Agree what counts before comparing totals."}, {"name": "One date is a snapshot", "detail": "Trends need repeated collection using the same method."}]
+faqs: [{"q": "Can web data show market size?", "a": "It can show the number of products, brands, prices and ratings. Sales value needs an estimate or licensed data."}, {"q": "How long should a market be tracked?", "a": "One collection is enough for a snapshot. Use at least eight to twelve weeks to see changes."}, {"q": "Can several countries be compared?", "a": "Yes. We use common categories and units while keeping local currency."}]
+related: [{"name": "Price intelligence", "url": "/intelligence/price-intelligence/"}, {"name": "Custom Solutions", "url": "/enterprise/"}]
+sample: "{\n  \"category\": \"Protein bars\",\n  \"market\": \"India\",\n  \"active_brands\": 46,\n  \"active_products\": 380,\n  \"median_price_per_100g\": 145,\n  \"currency\": \"INR\",\n  \"new_products_30d\": 21,\n  \"top_gap\": \"High protein, under INR 60\"\n}"
 ---
-
-## Market Intelligence
-
-Transform market data into actionable insights. Market research, competitive analysis, trend identification, and strategic intelligence to power your business decisions.
-
-## Intelligence Services
-
-### Market Research
-- **Trend Analysis**: Identify emerging trends, track market evolution, analyze patterns
-- **Market Size**: Estimate market size, growth rates, and potential opportunities
-- **Consumer Insights**: Understand consumer preferences, buying patterns, sentiment
-- **Market Dynamics**: Analyze market dynamics, competitive landscape, opportunities
-
-### Competitive Analysis
-- **Competitor Monitoring**: Monitor competitor activities, strategies, and performance
-- **Market Share Analysis**: Analyze market share, identify leaders, track changes
-- **Competitive Positioning**: Understand competitive positioning and differentiation
-- **Benchmarking**: Benchmark your performance against competitors and industry standards
-
-### Strategic Intelligence
-- **Opportunity Identification**: Identify market opportunities, gaps, and potential
-- **Risk Assessment**: Assess market risks, threats, and challenges
-- **Strategic Planning**: Support strategic planning with market intelligence
-- **Decision Support**: Provide intelligence to support business decisions
-
-### Industry Analysis
-- **Industry Trends**: Track industry trends, evolution, and future outlook
-- **Regulatory Analysis**: Monitor regulatory changes, compliance requirements
-- **Technology Trends**: Track technology trends, innovations, disruptions
-- **Economic Analysis**: Analyze economic factors affecting the market
-
-## Use Cases
-
-- **Business Strategy**: Support business strategy development with market intelligence
-- **Investment Decisions**: Provide intelligence for investment decisions and due diligence
-- **Product Development**: Guide product development with market insights
-- **Market Entry**: Support market entry strategies with comprehensive market analysis
-- **Competitive Strategy**: Develop competitive strategies based on market intelligence
-
-## Deliverables
-
-- **Market Reports**: Comprehensive market reports with analysis and insights
-- **Dashboards**: Real-time dashboards with key market metrics and trends
-- **Alerts**: Real-time alerts for market events, trends, and opportunities
-- **APIs**: Access market intelligence data via APIs for integration with your systems
-
-## Why Choose Nextract
-
-- **Comprehensive Data**: Access to data from multiple sources and platforms
-- **Expert Analysis**: Expert analysts to interpret data and generate insights
-- **Real-time Updates**: Get market intelligence updates as conditions change
-- **Custom Solutions**: Tailored market intelligence solutions for your specific needs
-- **Actionable Insights**: Turn market data into actionable business intelligence
-
-[Contact us](/contact/) to discuss your market intelligence needs.
-
-
-
-

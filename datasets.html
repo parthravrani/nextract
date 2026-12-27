@@ -5,7 +5,8 @@ description: "Structured e-commerce datasets from Amazon, Flipkart, and major st
 keywords: "ecommerce datasets, product data, pricing dataset, Amazon product data, Flipkart dataset, commerce data, structured product data"
 permalink: /datasets/
 og_title: "E-commerce Product Datasets — Nextract"
-og_description: "Clean structured product data from 30+ e-commerce platforms. Delivered via API or bulk export for analytics, BI tools, and AI/ML workflows."
+og_description: "Clean structured product data from major e-commerce marketplaces. Delivered via API or bulk export for analytics, BI tools, and AI/ML workflows."
+faqs: [{"q": "What is the difference between a dataset and an API?", "a": "A dataset is a file covering a defined set of records. An API returns records on request. Choose a dataset for analysis and an API for a live system."}, {"q": "Can I choose the fields?", "a": "Yes. You can remove fields you do not need and add available ones after a source review."}, {"q": "How fresh is the data?", "a": "Each record carries its collection date. You choose a one-time file or a daily, weekly or monthly refresh."}, {"q": "Which file formats are available?", "a": "Excel, CSV and JSON are standard. Parquet and cloud delivery can be arranged for custom projects."}]
 ---
 
 {% include sol-styles.html %}
@@ -19,7 +20,7 @@ og_description: "Clean structured product data from 30+ e-commerce platforms. De
             <span style="background:linear-gradient(135deg,#8b5cf6,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">structured, clean, ready to use.</span>
         </h1>
         <p style="font-size:1.05rem;color:#d4d4d8;max-width:600px;line-height:1.8;margin-bottom:2.5rem;">
-            Product titles, prices, stock levels, categories, reviews, and search rankings — collected from 30+ platforms and delivered as clean structured data. Access via API or request bulk delivery for your analytics stack.
+            Product titles, prices, stock levels, categories, reviews, and search rankings — collected from major e-commerce marketplaces and delivered as clean structured data. Access via API or request bulk delivery for your analytics stack.
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
             <a href="https://app.getnextract.com/register" class="btn-dk-primary">Get started <i class="ri-arrow-right-line"></i></a>
@@ -73,7 +74,7 @@ og_description: "Clean structured product data from 30+ e-commerce platforms. De
 <section style="background:#fafafa;padding:4rem 0;border-top:1px solid #e4e4e7;">
     <div class="nx-wrap">
         <div class="nx-label">Platforms covered</div>
-        <h2 class="nx-h2" style="max-width:480px;margin-bottom:2rem;">30+ marketplaces in one dataset.</h2>
+        <h2 class="nx-h2" style="max-width:480px;margin-bottom:2rem;">Major marketplaces in one dataset.</h2>
         <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
             {% assign platforms = "Amazon~Flipkart~Walmart~eBay~Etsy~Croma~Myntra~Nykaa~Meesho" | split: "~" %}
             {% for p in platforms %}
@@ -110,7 +111,7 @@ og_description: "Clean structured product data from 30+ e-commerce platforms. De
         <h2 style="font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;letter-spacing:-0.03em;color:#f4f4f5;margin-bottom:1rem;">Start pulling data today.</h2>
         <p style="color:#71717a;font-size:0.95rem;margin-bottom:2rem;max-width:420px;margin-left:auto;margin-right:auto;line-height:1.7;">Prepaid packs from ₹249. Leftover tokens expire at cycle end.</p>
         <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
-            <a href="https://app.getnextract.com/register" class="btn-dk-primary">Get started free <i class="ri-arrow-right-line"></i></a>
+            <a href="https://app.getnextract.com/register" class="btn-dk-primary">Get started <i class="ri-arrow-right-line"></i></a>
             <a href="{{ '/apis/' | relative_url }}" class="btn-dk-ghost">View API docs</a>
         </div>
     </div>

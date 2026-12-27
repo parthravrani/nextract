@@ -1,67 +1,17 @@
 ---
-layout: product-page
-title: "Restaurant Data Extraction: Menus, Prices & Reviews"
-description: "Extract 200K+ restaurant menus from Zomato, Swiggy, DoorDash, UberEats. Track prices, delivery zones, reviews. Menu updates every 4 hours. 500+ cities covered."
-keywords: "restaurant scraping, menu scraping, food data extraction, restaurant reviews, delivery platform scraping, food tech data, Swiggy scraping, Zomato scraping, DoorDash scraping"
-order: 2
+layout: "solution"
+title: "Food Delivery & Restaurant Data Collection | Nextract"
+description: "Menu prices, delivery fees, ratings, offers and outlet coverage from public food delivery and restaurant pages, by location and on your schedule."
+h1: "Food delivery and restaurant data, by location"
+short_name: "Food delivery"
+answer: "Monitor publicly available menu, price, fee, rating and availability data from food delivery platforms and restaurant websites. Each record is tied to a delivery location and a time, because the same dish can cost different amounts across a city."
+boundary: "customer names, order histories, rider details, or anything that needs a customer login."
+fields: [{"name": "Menus and item prices", "detail": "Item name, description, category, size or variant, add-ons, listed price and discounted price."}, {"name": "Fees and minimums", "detail": "Delivery fee, packaging or service fee and minimum order, where they are shown before login."}, {"name": "Offers", "detail": "Coupon text, percentage or flat discount, cap, minimum spend and participating outlets."}, {"name": "Ratings", "detail": "Average rating and rating count for each outlet, tracked over time."}, {"name": "Outlet details", "detail": "Restaurant name, brand, cuisines, address, opening hours and whether it is accepting orders."}, {"name": "Delivery estimate", "detail": "The promised time shown for a chosen location at the time of collection."}]
+uses: [{"name": "Menu price parity", "detail": "Compare your own menu across platforms and spot outlets where prices or items have drifted."}, {"name": "Competitor pricing", "detail": "Track the same dish or combo at rival chains, city by city."}, {"name": "Outlet expansion", "detail": "Find areas where a cuisine has demand but few well-rated outlets."}, {"name": "Offer tracking", "detail": "See which brands are funding discounts, how deep they go and how long they last."}]
+watch: [{"name": "Location changes everything", "detail": "Menus, fees and outlet lists depend on the delivery address. We agree the list of pincodes or coordinates first."}, {"name": "Time of day matters", "detail": "Lunch and dinner show different offers and delivery times, so collection is scheduled around the hours you care about."}, {"name": "The same dish has many names", "detail": "Items need matching across outlets and platforms before prices can be compared."}]
+faqs: [{"q": "Can you compare menu prices across food delivery apps?", "a": "Yes. We collect public menus for the locations you choose, match equivalent items and return the price on each platform side by side."}, {"q": "How often can menu data be refreshed?", "a": "Daily or weekly suits most menu tracking. Offers and delivery times change faster, so those can be collected several times a day."}, {"q": "Do you collect customer reviews?", "a": "We usually provide ratings and counts. Review text can be scoped without reviewer names or profile details."}, {"q": "What do you need to start?", "a": "A list of brands or outlets, the cities or pincodes, the fields you need and the refresh frequency."}]
+platforms: [{"name": "Zomato", "url": "/zomato/"}, {"name": "Swiggy", "url": "/swiggy/"}, {"name": "Uber Eats", "url": "/ubereats/"}, {"name": "DoorDash", "url": "/doordash/"}, {"name": "Deliveroo", "url": "/brands/deliveroo-data/"}]
+related: [{"name": "Quick commerce", "url": "/quick-commerce/"}, {"name": "Grocery and FMCG", "url": "/services/grocery-scraping/"}]
+sources: ["Restaurant chain websites", "Table booking sites"]
+sample: "{\n  \"brand\": \"Sample Biryani Co\",\n  \"outlet\": \"Koramangala\",\n  \"item\": \"Chicken Biryani, Regular\",\n  \"price\": 289,\n  \"offer_price\": 249,\n  \"currency\": \"INR\",\n  \"delivery_fee\": 35,\n  \"eta_min\": 32,\n  \"rating\": 4.2,\n  \"rating_count\": 1840,\n  \"pincode\": \"560034\",\n  \"accepting_orders\": true,\n  \"collected_at\": \"2026-12-20T13:05:00+05:30\"\n}"
 ---
-
-## Restaurant Data Scraping Services
-
-**Power your food-tech platform with real-time menu, pricing, and review intelligence from 200+ restaurant chains.**
-
-Extract comprehensive restaurant data including menus, prices, reviews, ratings, locations, hours, and delivery information from food platforms and restaurant websites.
-
-## Intelligence Categories
-
-### Menu Engineering Data
-- **Dishes & Descriptions**: Menu items, descriptions, categories, dietary information, allergens
-- **Ingredients & Modifiers**: Ingredient lists, customization options, add-ons
-- **Menu Structure**: Categories, sections, seasonal menus, special menus
-
-### Commercial Intelligence
-- **Pricing Data**: Item prices, combo prices, delivery fees, minimum orders
-- **Promotional Data**: Discounts, offers, special deals, loyalty programs, coupon codes
-- **Operational Metrics**: Opening hours, peak times, order volumes, popularity rankings
-
-### Location & Coverage Intelligence
-- **Restaurant Information**: Name, address, phone, hours, cuisine type, ratings
-- **Delivery Coverage**: Delivery zones, coverage areas, delivery time estimates
-- **Multi-location Tracking**: Track chains across multiple locations and markets
-
-### Reputation Intelligence
-- **Reviews & Ratings**: Customer reviews, ratings, photos, review trends
-- **Sentiment Analysis**: Review sentiment scores, complaint patterns, satisfaction metrics
-- **Competitor Benchmarking**: Compare your ratings against competitors
-
-## Who is this for?
-
-> **Food Tech Platforms** - Power aggregators, delivery apps, and reservation systems with real-time restaurant data to enhance user experience and operational efficiency.
-
-> **Restaurant Chains** - Monitor competitor menus, track pricing strategies, and analyze market trends to optimize your own menu and pricing decisions.
-
-> **Investors & Analysts** - Track restaurant market trends, analyze chain performance, and identify investment opportunities in the food industry.
-
-> **Delivery Companies** - Optimize delivery routes, analyze coverage areas, and understand pricing strategies across different restaurant partners.
-
-## Tech Call-out
-
-**Session Management & Account Rotation**: We handle complex authentication flows, session management, and account rotation for platforms like DoorDash and UberEats that require login credentials. Our infrastructure manages multiple accounts to ensure continuous data access while respecting rate limits.
-
-## Platforms We Support
-
-Zomato, Swiggy, DoorDash, UberEats, Grubhub, Postmates, Yelp, OpenTable, TripAdvisor, Google Maps, and restaurant websites globally.
-
-## Why Choose Nextract
-
-- **Real-time Updates**: Get menu and price changes as they happen
-- **Comprehensive Coverage**: Extract all relevant restaurant data in one go
-- **Scalable**: Handle thousands of restaurants across multiple platforms
-- **Structured Data**: Clean, normalized data ready for your applications
-- **Custom Solutions**: Tailored extraction workflows for your specific needs
-
-[Contact us](/contact/) to discuss your restaurant data requirements.
-
-
-
-

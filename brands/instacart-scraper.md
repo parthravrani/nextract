@@ -1,141 +1,20 @@
 ---
-layout: product-page
-title: "Instacart Scraper: Grocery, Prices & Delivery Zones Data"
-description: "Extract Instacart grocery data, prices, store availability via API. Multi-store shopping data. Real-time inventory across USA and Canada. Get started."
-keywords: "Instacart scraper, Instacart data extraction, grocery delivery API, Instacart price tracking, multi-store shopping data"
-category: "Quick Commerce"
-platform: "Instacart"
-region: "USA, Canada"
-breadcrumbs:
-  - name: "Home"
-    url: "/"
-  - name: "Quick Commerce"
-    url: "/quick-commerce"
-  - name: "Instacart"
-    url: "/brands/instacart-scraper"
+layout: "solution"
+title: "Instacart Grocery Price & Retailer Data | Nextract"
+description: "Compare Instacart grocery prices, pack sizes and availability by retailer and ZIP code. Custom feeds for CPG brands and analysts."
+h1: "Instacart grocery data, retailer by retailer"
+short_name: "Instacart"
+answer: "Set up scoped, compliant custom feeds of public Instacart listings by ZIP code and retailer. The same product can carry a different price at each store, so the retailer is always part of the record."
+fields_title: "What Instacart data can you get?"
+uses_title: "How teams use Instacart data"
+watch_title: "What to know about Instacart data"
+boundary: "shopper accounts, orders, personal lists or shopper details."
+parent_url: "/services/grocery-scraping/"
+parent_name: "Grocery and FMCG"
+fields: [{"name": "Retailer", "detail": "Store name, ZIP code and available service type."}, {"name": "Product", "detail": "Brand, name, size, category and image link."}, {"name": "Price", "detail": "Listed price, sale price and unit price."}, {"name": "Availability", "detail": "Stock label or unavailable status."}, {"name": "Placement", "detail": "Search position and sponsored label."}, {"name": "Pricing note", "detail": "Whether the retailer says prices match its stores."}]
+uses: [{"name": "Retailer comparison", "detail": "Compare one product across supermarkets in a ZIP code."}, {"name": "CPG availability", "detail": "Find stores where important products are missing."}, {"name": "Search visibility", "detail": "Check brand position for grocery keywords."}, {"name": "Price gaps", "detail": "Compare delivery prices with a retailer's own website."}]
+watch: [{"name": "One platform, many retailers", "detail": "Averages across stores hide the information that matters most."}, {"name": "Delivery prices may be higher", "detail": "Retailers set their own pricing policy."}, {"name": "Replacement items are not matches", "detail": "Suggested substitutes are stored separately."}]
+faqs: [{"q": "Can prices be separated by retailer?", "a": "Yes. Retailer and ZIP code are included in every row."}, {"q": "Can you compare Instacart with in-store prices?", "a": "We can compare it with prices on a retailer's public website. Physical shelf prices need another source."}, {"q": "Can sponsored products be identified?", "a": "Yes, when the listing carries a visible sponsored label."}]
+related: [{"name": "Grocery and FMCG", "url": "/services/grocery-scraping/"}, {"name": "Walmart", "url": "/walmart/"}]
+sample: "{\n  \"retailer\": \"Sample Market\",\n  \"zip\": \"94110\",\n  \"product\": \"Greek Yogurt 32 oz\",\n  \"price\": 6.49,\n  \"unit_price\": 0.2,\n  \"unit\": \"oz\",\n  \"currency\": \"USD\",\n  \"in_stock\": true,\n  \"keyword\": \"greek yogurt\",\n  \"rank\": 4,\n  \"sponsored\": true\n}"
 ---
-
-## Instacart Data Scraping Services
-
-Extract comprehensive grocery data, pricing intelligence, inventory levels, and delivery zone information from Instacart. Real-time quick commerce intelligence.
-
-## What We Extract from Instacart
-
-### Product & Grocery Data
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Pricing & Offers
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Inventory & Stock
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Delivery Zones
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-### Dark Store Locations
-- Comprehensive data extraction
-- Real-time updates
-- Historical tracking
-
-## API Endpoints
-
-```
-GET /api/v1/instacart/product/{id}
-GET /api/v1/instacart/search?q={query}
-GET /api/v1/instacart/category/{category_id}
-GET /api/v1/instacart/reviews/{id}
-GET /api/v1/instacart/trending
-GET /api/v1/instacart/best-sellers
-```
-
-## Use Cases
-
-### For Quick Commerce Businesses
-- **Price Intelligence**: Monitor competitor pricing across categories
-- **Inventory Tracking**: Real-time stock level monitoring
-- **Delivery Zone Analysis**: Map coverage areas and optimization
-- **Demand Forecasting**: Predict inventory needs by location
-
-### For Retailers
-- **Competitive Analysis**: Track quick commerce expansion
-- **Assortment Planning**: Analyze product mix and availability
-- **Pricing Strategy**: Optimize pricing for rapid delivery
-- **Market Entry**: Research new market opportunities
-
-## Geographic Coverage
-
-- **Primary Markets**: USA, Canada
-- **Coverage**: USA, Canada, delivery zones mapped, dark store locations tracked
-- **Languages**: Multi-language support
-- **Currency**: Local currency pricing
-
-## Technical Specifications
-
-### Data Freshness
-- **Product/Restaurant Data**: Real-time updates
-- **Price Updates**: Every 15-30 minutes
-- **Inventory/Availability**: Every 30 minutes
-- **Reviews**: Hourly updates
-
-### API Performance
-- **Response Time**: <300ms average
-- **Rate Limits**: Up to 100 requests/second
-- **Uptime**: 99.9% SLA
-- **Data Formats**: JSON, CSV, XML
-
-## Code Examples
-
-### Python
-
-<div class="code-block bg-gray-900 text-gray-100 p-6 my-6 overflow-x-auto">
-<pre><code class="language-python">
-import nextract
-
-client = nextract.Client(api_key='your_api_key')
-
-# Get data
-data = client.instacart.get_product('product_id')
-print(f"Title: {data['title']}")
-print(f"Price: {data['price']}")
-print(f"Rating: {data['rating']}")
-
-# Search
-results = client.instacart.search(query='search_term')
-for item in results:
-    print(f"{item['title']} - {item['price']}")
-</code></pre>
-</div>
-
-### Node.js
-
-<div class="code-block bg-gray-900 text-gray-100 p-6 my-6 overflow-x-auto">
-<pre><code class="language-javascript">
-const Nextract = require('nextract');
-const client = new Nextract.Client('your_api_key');
-
-// Get data
-const data = await client.instacart.getProduct('product_id');
-console.log(`Title: ${data.title}`);
-console.log(`Price: ${data.price}`);
-</code></pre>
-</div>
-
-## Data Quality
-
-- **Accuracy**: 99.5%+ data accuracy
-- **Completeness**: All publicly available data captured
-- **Validation**: Automated quality checks
-- **Monitoring**: 24/7 system monitoring
-
-## Compliance
-
-- **Legal**: Fully compliant with local regulations
-- **Privacy**: GDPR and CCPA compliant
-- **Security**: SOC 2 Type II certified
-- **Fair Use**: Respectful crawling with rate limiting
-

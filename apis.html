@@ -61,8 +61,8 @@ permalink: /apis/
         <div style="display:flex;flex-wrap:wrap;gap:2rem;padding-top:1.5rem;border-top:1px solid var(--dk-b);">
             <div><div style="font-size:1.5rem;font-weight:900;color:var(--dk-txt);letter-spacing:-0.04em;">REST</div><div style="font-size:11px;color:var(--dk-mut);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Protocol</div></div>
             <div><div style="font-size:1.5rem;font-weight:900;color:var(--dk-txt);letter-spacing:-0.04em;">JSON</div><div style="font-size:11px;color:var(--dk-mut);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Response format</div></div>
-            <div><div style="font-size:1.5rem;font-weight:900;color:var(--dk-txt);letter-spacing:-0.04em;">10+</div><div style="font-size:11px;color:var(--dk-mut);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Platforms covered</div></div>
-            <div><div style="font-size:1.5rem;font-weight:900;color:var(--dk-txt);letter-spacing:-0.04em;">99.9%</div><div style="font-size:11px;color:var(--dk-mut);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Uptime SLA</div></div>
+            <div><div style="font-size:1.5rem;font-weight:900;color:var(--dk-txt);letter-spacing:-0.04em;">6+</div><div style="font-size:11px;color:var(--dk-mut);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Platforms covered</div></div>
+            <div><div style="font-size:1.5rem;font-weight:900;color:var(--dk-txt);letter-spacing:-0.04em;">HTTPS</div><div style="font-size:11px;color:var(--dk-mut);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Encrypted traffic</div></div>
         </div>
     </div>
 </section>
@@ -75,7 +75,7 @@ permalink: /apis/
                 <p class="nx-label" style="color:var(--blue);margin-bottom:1rem;">Authentication</p>
                 <h2 class="nx-h2" style="color:var(--lt-txt);margin-bottom:1.25rem;">One API key.<br/>All endpoints.</h2>
                 <p style="font-size:0.88rem;color:var(--lt-mut);line-height:1.75;margin-bottom:1rem;">Pass your key in the <code style="font-family:monospace;background:var(--lt1);padding:2px 6px;border-radius:3px;font-size:0.82rem;">Authorization</code> header on every request. Keys are scoped to your account and rate-limited by plan.</p>
-                <p style="font-size:0.88rem;color:var(--lt-mut);line-height:1.75;">Base URL: <code style="font-family:monospace;background:var(--lt1);padding:2px 6px;border-radius:3px;font-size:0.82rem;">https://api.nextract.dev/v1</code></p>
+                <p style="font-size:0.88rem;color:var(--lt-mut);line-height:1.75;">Base URL: <code style="font-family:monospace;background:var(--lt1);padding:2px 6px;border-radius:3px;font-size:0.82rem;">https://api.getnextract.com/v1</code></p>
                 <div style="margin-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;">
                     <div style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--lt-txt);"><i class="ri-check-line" style="color:var(--blue);flex-shrink:0;"></i> Keys issued within 24 h of signup</div>
                     <div style="display:flex;align-items:center;gap:8px;font-size:0.84rem;color:var(--lt-txt);"><i class="ri-check-line" style="color:var(--blue);flex-shrink:0;"></i> HTTPS only — all traffic encrypted</div>
@@ -85,7 +85,7 @@ permalink: /apis/
             </div>
             <div>
                 <div class="api-code"><span class="cmt"># Example request with API key</span>
-<span class="meth">GET</span> <span class="url">https://api.nextract.dev/v1/product?asin=B09G9HD6PD&amp;platform=amazon_in</span>
+<span class="meth">GET</span> <span class="url">https://api.getnextract.com/v1/product?asin=B09G9HD6PD&amp;platform=amazon_in</span>
 
 <span class="cmt"># Request headers</span>
 <span class="key">Authorization</span>: Bearer <span class="str">nxt_sk_live_xxxxxxxxxxxx</span>
@@ -133,7 +133,7 @@ permalink: /apis/
     <span class="key">"currency"</span>: <span class="str">"INR"</span>
   },
   <span class="key">"buy_box"</span>: {
-    <span class="key">"winner"</span>: <span class="str">"Appario Retail Pvt Ltd"</span>,
+    <span class="key">"winner"</span>: <span class="str">"Sample Retail"</span>,
     <span class="key">"is_amazon"</span>: <span class="num">false</span>,
     <span class="key">"fulfilment"</span>: <span class="str">"FBA"</span>
   },
@@ -192,7 +192,7 @@ permalink: /apis/
   <span class="key">"status"</span>: <span class="str">"queued"</span>,
   <span class="key">"item_count"</span>: <span class="num">3</span>,
   <span class="key">"estimated_seconds"</span>: <span class="num">45</span>,
-  <span class="key">"results_url"</span>: <span class="str">"https://api.nextract.dev/v1/jobs/job_8f2k9p3x"</span>
+  <span class="key">"results_url"</span>: <span class="str">"https://api.getnextract.com/v1/jobs/job_8f2k9p3x"</span>
 }</div>
             </div>
         </div>

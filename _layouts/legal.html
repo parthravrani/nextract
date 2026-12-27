@@ -1,0 +1,61 @@
+---
+layout: default
+---
+{% include sol-styles.html %}
+<style>
+.lg-hero { background:radial-gradient(ellipse at 80% 10%,rgba(59,130,246,0.18) 0%,transparent 55%),#09090b; padding:5.5rem 0 3.5rem; }
+.lg-hero h1 { font-size:clamp(2.1rem,4.6vw,3.4rem); font-weight:900; line-height:1.08; letter-spacing:-0.035em; color:#f4f4f5; max-width:46rem; margin:0 0 1rem; }
+.lg-hero p { font-size:1.02rem; color:#d4d4d8; max-width:42rem; line-height:1.75; margin:0; }
+.lg-meta { font-size:0.82rem; color:#a1a1aa; margin-top:1.25rem; }
+.lg-body { background:#fff; padding:3.5rem 0 5rem; }
+.lg-grid { display:grid; grid-template-columns:220px minmax(0,1fr); gap:3rem; align-items:start; }
+.lg-toc { position:sticky; top:6rem; }
+.lg-toc p { font-size:10px; font-weight:800; letter-spacing:0.14em; text-transform:uppercase; color:#71717a; margin:0 0 0.75rem; }
+.lg-toc a { display:block; font-size:0.82rem; line-height:1.45; color:#3f3f46; padding:0.28rem 0; text-decoration:none; }
+.lg-toc a:hover { color:#2563eb; }
+.lg-doc h2 { font-size:1.35rem; font-weight:900; letter-spacing:-0.02em; color:#09090b; margin:2.4rem 0 0.75rem; scroll-margin-top:6rem; }
+.lg-doc h2:first-child { margin-top:0; }
+.lg-doc h3 { font-size:1.02rem; font-weight:800; color:#09090b; margin:1.4rem 0 0.45rem; }
+.lg-doc p, .lg-doc li { font-size:0.95rem; line-height:1.75; color:#3f3f46; }
+.lg-doc p { margin:0 0 0.9rem; }
+.lg-doc ul, .lg-doc ol { margin:0 0 1rem; padding-left:1.25rem; }
+.lg-doc li { margin:0 0 0.4rem; }
+.lg-doc a { color:#2563eb; font-weight:600; }
+.lg-doc table { width:100%; border-collapse:collapse; margin:0 0 1.25rem; font-size:0.88rem; }
+.lg-doc th, .lg-doc td { border:1px solid #e4e4e7; padding:0.65rem 0.75rem; text-align:left; vertical-align:top; color:#3f3f46; }
+.lg-doc th { background:#fafafa; color:#09090b; font-weight:800; }
+.lg-note { border:1px solid #e4e4e7; background:#fafafa; padding:1rem 1.15rem; margin:0 0 1.5rem; }
+.lg-note p { margin:0; }
+.lg-related { display:flex; flex-wrap:wrap; gap:0.6rem; margin-top:2.5rem; padding-top:1.5rem; border-top:1px solid #e4e4e7; }
+.lg-related a { border:1px solid #d4d4d8; color:#27272a; font-size:0.82rem; font-weight:700; padding:0.45rem 0.8rem; text-decoration:none; }
+.lg-related a:hover { border-color:#2563eb; color:#2563eb; }
+@media(max-width:860px){ .lg-grid { grid-template-columns:1fr; gap:1.5rem; } .lg-toc { position:static; } }
+</style>
+<main>
+<section class="lg-hero">
+  <div class="nx-wrap">
+    <p class="nx-label" style="color:#a1a1aa;margin-bottom:1rem;">{{ page.kicker | default: 'Legal' }}</p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+    <p>{{ page.summary }}</p>
+    <p class="lg-meta">Last updated: {{ page.updated | default: '27 December 2026' }} · Nextract Data Solutions Private Limited</p>
+  </div>
+</section>
+<section class="lg-body">
+  <div class="nx-wrap lg-grid">
+    <nav class="lg-toc" aria-label="On this page">
+      <p>On this page</p>
+      {% for item in page.toc %}<a href="#{{ item.id }}">{{ item.label }}</a>{% endfor %}
+    </nav>
+    <article class="lg-doc">
+      {{ content }}
+      <div class="lg-related">
+        <a href="{{ '/terms/' | relative_url }}">Terms of Service</a>
+        <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>
+        <a href="{{ '/sla/' | relative_url }}">SLA</a>
+        <a href="{{ '/compliance/' | relative_url }}">Compliance</a>
+        <a href="{{ '/trust-security/' | relative_url }}">Trust &amp; Security</a>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
